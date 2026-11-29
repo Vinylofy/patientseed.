@@ -5277,7 +5277,7 @@ Prijs en valuta zijn vergeleken met dezelfde productvariant; EANs zijn checksumg
 | fountainrecords.co.uk | 48 | REVIEW | 1 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
 | frankiesrecords.com | 48 | REVIEW | 2 | 0 | 0/0 | ACTIVE | REPAIR_REQUIRED | market_eligibility_unknown_review |
 | freebirdrecords.com | 41 | REVIEW | 0 | 15 | 0/0 | NOT_RUN | NOT_RUN | detail_price_currency_not_proven_or_mismatch |
-| freesonrock.com | 41 | APPROVED | 0 | 19 | 2/3 | ACTIVE (run 46215665780) | ACTIVE | run 44997810130 |
+| freesonrock.com | 41 | APPROVED | 0 | 19 | 2/3 | ACTIVE (run 46215665780) | ACTIVE (run 46220213420) | run 44997810130 |
 | freshproducerecords.com | 22 | FROZEN | 3 | 7 | 0/0 | NOT_RUN | NOT_RUN | detail_price_currency_not_proven_or_mismatch |
 | friendlyrecords.co.uk | 41 | REVIEW | 0 | 2 | 0/0 | NOT_RUN | NOT_RUN | detail_price_currency_not_proven_or_mismatch |
 | frozen-records.com | 48 | FROZEN | 3 | 0 | 0/0 | INCIDENT | FROZEN | market_eligibility_unknown_review |
