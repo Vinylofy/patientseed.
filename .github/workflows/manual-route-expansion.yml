@@ -27,7 +27,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: manual-recheck-status
+  group: scraper-backlog-recovery
   cancel-in-progress: false
 
 jobs:

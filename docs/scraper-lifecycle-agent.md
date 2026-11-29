@@ -28,6 +28,15 @@ Nieuwe profielen worden automatisch ontdekt op `scraper-builds`. De bronqueue
 wordt niet gereset. Nieuwe kandidaten gaan vóór herhaalde initiële reviews;
 workers met twee opeenvolgende fouten krijgen onderhoudsprioriteit.
 
+Route-review wordt drie keer per dag opnieuw onderzocht door de route-expansion
+workflow. Tijdelijke `SOURCE_BLOCKED`-gevallen hebben daarnaast een afzonderlijke
+dagelijkse workflow `SCRAPER | Backlog | Source recovery`, met maximaal 100
+shops per run en maximaal drie pogingen per shop. Deze herstelrun verplaatst de
+hoofdqueue niet: de uitkomst wordt als recheck-bewijs opgeslagen. Alleen een
+opnieuw bewezen adapter wordt daarna als scraper-wrapper gebouwd en naar
+`scraper-builds` gepubliceerd. Bronnen die na drie pogingen geblokkeerd blijven
+worden niet eindeloos opnieuw geprobeerd.
+
 Een proef gebruikt één listingpagina (maximaal 20 records) en maximaal drie
 verschillende detailproducten. Prijs en valuta moeten overeenkomen met
 JSON-LD-aanbod van dezelfde productvariant. Shipping/organisatie/andere
