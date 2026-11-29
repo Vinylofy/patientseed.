@@ -1,0 +1,132 @@
+{
+  "fingerprint": "2d377e7aa8ec52b885dcb4e402e34de38a4eb787cb9ef0dabd3bebf17a7b8e0d",
+  "domain": "waterloorecords.com",
+  "batch": 48,
+  "repair_attempts": 3,
+  "repair_modes": [
+    "ean"
+  ],
+  "admitted": true,
+  "status": "FROZEN",
+  "run_id": "46208518907",
+  "updated_at": "2026-11-29T00:53:11.164391+00:00",
+  "evidence": {
+    "domain": "waterloorecords.com",
+    "route": "https://waterloorecords.com/products.json?limit=20&page=1",
+    "observed_at": "2026-11-29T00:53:11.164356+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 15,
+      "status": "REVIEW",
+      "reason": "detail_price_currency_not_proven_or_mismatch",
+      "run_id": "40455623960"
+    },
+    {
+      "batch": 38,
+      "status": "APPROVED",
+      "reason": null,
+      "run_id": "44482526349"
+    },
+    {
+      "batch": 46,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "45919046863"
+    },
+    {
+      "batch": 47,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46089824251"
+    },
+    {
+      "batch": 48,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46208518907"
+    }
+  ],
+  "approved_route": "https://waterloorecords.com/products.json?limit=20&page=1",
+  "admission_evidence": {
+    "domain": "waterloorecords.com",
+    "route": "https://waterloorecords.com/products.json?limit=20&page=1",
+    "observed_at": "2026-11-19T07:50:27.274895+00:00",
+    "requests": [
+      {
+        "url": "https://waterloorecords.com/products.json?limit=20&page=1",
+        "sha256": "0406acfc6769cc2afde17995b2013effe2da752e9fc5279754a824ec0e10a88a"
+      },
+      {
+        "url": "https://waterloorecords.com/products/pre-order-rico-puestel-reshape-the-astrayed-ep-12-vinyl?variant=68237106839848",
+        "sha256": "42a250509dbc46843967954d897dda5a268c08ecd61d4b05dcf47513e9c31f87"
+      },
+      {
+        "url": "https://waterloorecords.com/products/pre-order-wyatt-e-zamaru-ultu-qereb-ziqquratu-part-1-blk-colored-vinyl?variant=68237106512168",
+        "sha256": "6bb68c2cc7b52581e386b30231a9a9c2f342104547d9ef0482fc4e946374bd3f"
+      },
+      {
+        "url": "https://waterloorecords.com/products/pre-order-benny-turner-my-brothers-blues-from-texas-to-chicago-lp?variant=68237106217256",
+        "sha256": "6ffd85f6d9cb62bd360a2648fc35330d62e717d1e874f296142431099c88ac0f"
+      }
+    ],
+    "listing_records": 8,
+    "detail_checked": 3,
+    "valid_eans": 3,
+    "details": [
+      {
+        "url": "https://waterloorecords.com/products/pre-order-rico-puestel-reshape-the-astrayed-ep-12-vinyl?variant=68237106839848",
+        "price": "25.99",
+        "currency": "USD",
+        "ean": "04070209023403",
+        "condition": "new"
+      },
+      {
+        "url": "https://waterloorecords.com/products/pre-order-wyatt-e-zamaru-ultu-qereb-ziqquratu-part-1-blk-colored-vinyl?variant=68237106512168",
+        "price": "51.99",
+        "currency": "USD",
+        "ean": "00789049257506",
+        "condition": "new"
+      },
+      {
+        "url": "https://waterloorecords.com/products/pre-order-benny-turner-my-brothers-blues-from-texas-to-chicago-lp?variant=68237106217256",
+        "price": "24.99",
+        "currency": "USD",
+        "ean": "00780518514410",
+        "condition": "new"
+      }
+    ],
+    "database_write": false,
+    "price_quality": {
+      "status": "pass",
+      "flags": [],
+      "records_checked": 8,
+      "unique_prices": 8,
+      "shipping_hits": 0,
+      "currencies": [
+        "USD"
+      ]
+    },
+    "status": "APPROVED"
+  }
+}
