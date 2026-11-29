@@ -1,0 +1,105 @@
+{
+  "row": 132,
+  "name": "Angelo's CD's & Vinyl; Angelo's CD's and Vinyl",
+  "domain": "angeloscds.com",
+  "status": "STALLED",
+  "gate": "detail",
+  "platform": "woocommerce",
+  "source_url": "https://angeloscds.com/wp-json/wc/store/v1/products?per_page=20&page=1",
+  "adapter_class": "WooCommerceNewVinylAdapter",
+  "adapter_status": "REUSED_AND_RETESTED",
+  "products_seen": 9,
+  "accepted": 0,
+  "excluded": 9,
+  "pagination_complete": false,
+  "listing_gtin_valid": 0,
+  "method_candidates": [
+    {
+      "platform": "woocommerce",
+      "route": "https://angeloscds.com/wp-json/wc/store/v1/products?per_page=20&page=1",
+      "score": 0,
+      "products_seen": 9,
+      "accepted": 0,
+      "excluded": 9,
+      "status": "ADAPTER_PARSED"
+    },
+    {
+      "platform": "shopify",
+      "route": "https://angeloscds.com/products.json?limit=20&page=1",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "shopify",
+      "route": "https://angeloscds.com/collections/all/products.json?limit=20&page=1",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "JSONDecodeError"
+    },
+    {
+      "platform": "squarespace",
+      "route": "https://angeloscds.com/api/0.1/collections/products?format=json",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "squarespace",
+      "route": "https://angeloscds.com/api/0.1/collections/all/products?format=json",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "bigcommerce",
+      "route": "https://angeloscds.com/api/storefront/products?limit=20&offset=0",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "bigcommerce",
+      "route": "https://angeloscds.com/api/storefront/products?limit=20",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    }
+  ],
+  "selected_method": {
+    "platform": "woocommerce",
+    "route": "https://angeloscds.com/wp-json/wc/store/v1/products?per_page=20&page=1",
+    "score": 0,
+    "selection": "highest_bounded_adapter_score"
+  },
+  "reason": "no detail page passed the bounded recheck",
+  "attempts": 3,
+  "evidence": "no detail page passed the bounded recheck",
+  "last_attempt_at": "2026-11-29T19:21:01+00:00",
+  "catalog_pages_checked": 3,
+  "detail_checked": 0,
+  "detail_gtin_valid": 0,
+  "final_status": "STALLED",
+  "strategy_ids": [
+    "route-expansion",
+    "detail-recheck"
+  ],
+  "attempt_log": [
+    {
+      "attempt": 2,
+      "strategy_id": "route-expansion",
+      "observed_at": "2026-11-29T17:27:20+00:00",
+      "status": "DETAIL_GATE_BLOCKED",
+      "reason": "no detail page passed the bounded recheck",
+      "evidence": "https://angeloscds.com/wp-json/wc/store/v1/products?per_page=20&page=1"
+    },
+    {
+      "attempt": 3,
+      "strategy_id": "detail-recheck",
+      "observed_at": "2026-11-29T19:21:01+00:00",
+      "status": "DETAIL_GATE_BLOCKED",
+      "reason": "no detail page passed the bounded recheck",
+      "evidence": "https://angeloscds.com/wp-json/wc/store/v1/products?per_page=20&page=1"
+    }
+  ]
+}

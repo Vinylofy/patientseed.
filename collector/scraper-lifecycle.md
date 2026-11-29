@@ -5,148 +5,148 @@ Maximale beoordelingspogingen: 3
 | Shop | Rij | Pogingen | Status | Strategieën | Prijs | EAN | 2e hands | Laatste bewijs |
 |---|---:|---:|---|---|---|---|---|---|
 | 1234gorecords.shop | 9 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['1234gorecords_shop.py', '1234gorecords_shop.json'] |
-| 2ndandcharles.com | 10 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| stores.savers.com | 11 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| 2ndandcharles.com | 10 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| stores.savers.com | 11 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | 2ndavenuerecords.com | 12 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| 2ndbornerecords.com | 13 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| 2ndbornerecords.com | 13 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | a.co | 14 | 1 | SOURCE_REVIEW | — | — | — | — | SHARED_PLATFORM |
-| shop.3hive.com | 15 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| 4evermemoriesrecordstore.com | 16 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| 7artsmusic.com | 18 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| shop.3hive.com | 15 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| 4evermemoriesrecordstore.com | 16 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| 7artsmusic.com | 18 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | 10000hzrecords.com | 20 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['10000hzrecords_com.py', '10000hzrecords_com.json'] |
-| 11thstreetrecords.net | 21 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| 14arecords.com | 23 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| 11thstreetrecords.net | 21 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| 14arecords.com | 23 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | 16thstreetmercantile.com | 24 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
-| 21centurymusic.com | 25 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| 21centurymusic.com | 25 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | 22soundrecords.com | 26 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['22soundrecords_com.py', '22soundrecords_com.json'] |
-| 22mrkt.com | 28 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| rpmunderground.us | 32 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| 74kid.com | 33 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| 180gramrecordstore.com | 37 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| 503records.com | 40 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| 22mrkt.com | 28 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| rpmunderground.us | 32 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| 74kid.com | 33 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| 180gramrecordstore.com | 37 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| 503records.com | 40 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | 510books.com | 41 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
 | 606records.com | 42 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['606records_com.py', '606records_com.json'] |
 | 939records.com | 44 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_404 |
-| 4000holes.com | 46 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| adayintheliferecords.com | 48 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| scottmintondesign.com | 51 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| 4000holes.com | 46 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| adayintheliferecords.com | 48 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| scottmintondesign.com | 51 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | awalkintime.com | 52 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| a-1recordshop.com | 53 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| a2vintageypsi.com | 55 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | no detail page passed the bounded recheck |
+| a-1recordshop.com | 53 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| a2vintageypsi.com | 55 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | no detail page passed the bounded recheck |
 | abandonedantiques.com | 56 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
-| twoshopsinorange.com | 58 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | no detail page passed the bounded recheck |
+| twoshopsinorange.com | 58 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | no detail page passed the bounded recheck |
 | unleashabraxas.com | 59 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['unleashabraxas_com.py', 'unleashabraxas_com.json'] |
-| abraxaswax.com | 60 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| abraxaswax.com | 60 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | abrodosmusic.com | 61 | 2 | SCRAPER_BUILT_TESTED | — | — | — | — | ['abrodosmusic_com.py', 'abrodosmusic_com.json'] |
-| absorb-records.com | 64 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| academy-lps.com | 65 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| academy-records.com | 66 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| acmerecordsmke.com | 68 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| store.acousticsounds.com | 69 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| absorb-records.com | 64 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| academy-lps.com | 65 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| academy-records.com | 66 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| acmerecordsmke.com | 68 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| store.acousticsounds.com | 69 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | action-nerd.com | 70 | 1 | SOURCE_BLOCKED | — | — | — | — | Response size limit |
-| advunderground.com | 74 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| afkbooksandrecords.com | 77 | 2 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
+| advunderground.com | 74 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| afkbooksandrecords.com | 77 | 3 | SCRAPER_BUILT_TESTED | detail-recheck | — | — | — | ['afkbooksandrecords_com.py', 'afkbooksandrecords_com.json'] |
 | aghartarecords.com | 79 | 1 | SOURCE_BLOCKED | — | — | — | — | RemoteDisconnected |
 | agoradtla.com | 80 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
 | ags.earth | 81 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['ags_earth.py', 'ags_earth.json'] |
 | aladdinsantiquesandrecords.com | 83 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| albumaddict.com | 87 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| albumaddict.com | 87 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | algonquinrecords.com | 88 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| alienrecordsotr.com | 89 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| alienrecordsotr.com | 89 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | alisonsrecordshop.com | 90 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
 | alldayrecords.com | 92 | 2 | SCRAPER_BUILT_TESTED | — | — | — | — | ['alldayrecords_com.py', 'alldayrecords_com.json'] |
-| allsalesvinyl.com | 93 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| allthatmusic.com | 94 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| allsalesvinyl.com | 93 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| allthatmusic.com | 94 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | allthebestflorence.com | 95 | 2 | SCRAPER_BUILT_TESTED | — | — | — | — | ['allthebestflorence_com.py', 'allthebestflorence_com.json'] |
-| alleycatvintagemercantile.com | 99 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| alliedrecordexchange.com | 101 | 3 | STALLED | route-expansion | — | — | — | alternate public catalog route not proven |
-| almostanythingopelika.com | 102 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| almostreadyrecords.com | 103 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| alleycatvintagemercantile.com | 99 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| alliedrecordexchange.com | 101 | 4 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| almostanythingopelika.com | 102 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| almostreadyrecords.com | 103 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | altamiranorecords.com | 104 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| amcollectivehuntsville.com | 105 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| amazingalonzobookstore.com | 106 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| amazingbooksandrecords.com | 107 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| amazingimaginarium.com | 108 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| americanclassicsmarketplace.com | 109 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| americanpierecords.com | 112 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| amcollectivehuntsville.com | 105 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| amazingalonzobookstore.com | 106 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| amazingbooksandrecords.com | 107 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| amazingimaginarium.com | 108 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| americanclassicsmarketplace.com | 109 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| americanpierecords.com | 112 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | arcskate.com | 113 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['arcskate_com.py', 'arcskate_com.json'] |
-| amhrecordscbd.com | 114 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| amhrecordscbd.com | 114 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | amoeba.com | 116 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
-| analogarchivers.com | 119 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| analogcoffeemadison.com | 121 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| analogarchivers.com | 119 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| analogcoffeemadison.com | 121 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | analogrecordshop.com | 122 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| analogvault-cr.com | 124 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| analogvault-cr.com | 124 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | analogyourlife.com | 125 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| analoguepueblo.com | 126 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| anaphoradiscs.com | 127 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| andvinyl.com | 128 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| andysrecords.shop | 129 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| angelcitybooks.com | 130 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| angelinagargano.com | 131 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| angeloscds.com | 132 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | no detail page passed the bounded recheck |
-| angry-mom-records.com | 133 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| analoguepueblo.com | 126 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| anaphoradiscs.com | 127 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | TimeoutError |
+| andvinyl.com | 128 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| andysrecords.shop | 129 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| angelcitybooks.com | 130 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| angelinagargano.com | 131 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| angeloscds.com | 132 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | no detail page passed the bounded recheck |
+| angry-mom-records.com | 133 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | angryyoungandpoor.com | 134 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
-| animalrecordsevanston.com | 135 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| animalrecordsevanston.com | 135 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | annielauries.net | 137 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| antidoterecords.com | 139 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| antique78rpm.com | 140 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| antidoterecords.com | 139 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| antique78rpm.com | 140 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | duncansvilleantiquedepot.com | 141 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| hitiques.com | 144 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| antiquevaultandrecords.com | 146 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| hitiques.com | 144 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| antiquevaultandrecords.com | 146 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | antiquesandmore.co | 148 | 1 | SOURCE_BLOCKED | — | — | — | — | TimeoutError |
 | antonesrecordshop.com | 150 | 2 | SCRAPER_BUILT_TESTED | — | — | — | — | ['antonesrecordshop_com.py', 'antonesrecordshop_com.json'] |
 | apolloexos.com | 151 | 2 | SCRAPER_BUILT_TESTED | — | — | — | — | ['apolloexos_com.py', 'apolloexos_com.json'] |
-| apparitionsvintage.com | 155 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| arcd.com | 159 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| absolutemgmt.com | 160 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| armadillomusic.com | 161 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| armageddonshop.com | 162 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| aroundaboutbooks.com | 163 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| apparitionsvintage.com | 155 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| arcd.com | 159 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| absolutemgmt.com | 160 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| armadillomusic.com | 161 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| armageddonshop.com | 162 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| aroundaboutbooks.com | 163 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | artsoundlanguage.com | 167 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['artsoundlanguage_com.py', 'artsoundlanguage_com.json'] |
-| artifact-records.com | 169 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| artpoolrules.com | 170 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| astherecordturnsla.com | 171 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| astimegoesby.com | 173 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| artifact-records.com | 169 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| artpoolrules.com | 170 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| astherecordturnsla.com | 171 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| astimegoesby.com | 173 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | ascendentsrecords.com | 174 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
 | ashstreetmusic.com | 175 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| astrorecordstore.com | 180 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | no detail page passed the bounded recheck |
-| astrozombies.com | 181 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| asylumrecordsaz.com | 182 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| atlantadisc.com | 183 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | no detail page passed the bounded recheck |
+| astrorecordstore.com | 180 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | no detail page passed the bounded recheck |
+| astrozombies.com | 181 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| asylumrecordsaz.com | 182 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| atlantadisc.com | 183 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | no detail page passed the bounded recheck |
 | atlanticsounds.gbiz.shop | 184 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
-| atomicgeniusrecords.com | 186 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| atomicrecordsla.com | 187 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| atrtape.com | 191 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| atomicgeniusrecords.com | 186 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| atomicrecordsla.com | 187 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| atrtape.com | 191 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | atticrecordstoreinc.com | 192 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
-| audiolab.com | 196 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | no detail page passed the bounded recheck |
-| audiophilsrecords.com | 197 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| audiophileusa.com | 198 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| autumnrecordsvt.com | 200 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| aziomedia.com | 201 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| bluescentric.com | 203 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | no detail page passed the bounded recheck |
-| bsiderecordshop.com | 204 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| audiolab.com | 196 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | no detail page passed the bounded recheck |
+| audiophilsrecords.com | 197 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| audiophileusa.com | 198 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| autumnrecordsvt.com | 200 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| aziomedia.com | 201 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| bluescentric.com | 203 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | no detail page passed the bounded recheck |
+| bsiderecordshop.com | 204 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | b-sidemadison.com | 205 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
-| bsiderecordsvintage.com | 206 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| bsiderecordsvintage.com | 206 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | b-siderecordsllc.com | 208 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
-| bsmusicshop.com | 209 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| bandttrading.com | 210 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| babyrabiez.com | 211 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| bsmusicshop.com | 209 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| bandttrading.com | 210 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| babyrabiez.com | 211 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | backtothemedia.com | 215 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
-| gobacktothepast.com | 216 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| gobacktothepast.com | 216 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | backspinrecords.com | 220 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| bananasrecords.com | 228 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | no detail page passed the bounded recheck |
-| barelybrothersrecords.com | 229 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| barnaclebettys.com | 231 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | no detail page passed the bounded recheck |
-| barrettsocietyrecords.com | 232 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| bartschestertownrecords.com | 233 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
+| bananasrecords.com | 228 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | no detail page passed the bounded recheck |
+| barelybrothersrecords.com | 229 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| barnaclebettys.com | 231 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | no detail page passed the bounded recheck |
+| barrettsocietyrecords.com | 232 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| bartschestertownrecords.com | 233 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | bartkusrecords.com | 235 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| basementrecordstn.com | 236 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| basilaudio.com | 237 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| abebooks.com | 242 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| bayvinylrecords.com | 243 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| bbsrecordsnj.com | 244 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| beachsideretro.com | 248 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
-| beatlabusa.com | 253 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
+| basementrecordstn.com | 236 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| basilaudio.com | 237 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| abebooks.com | 242 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| bayvinylrecords.com | 243 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| bbsrecordsnj.com | 244 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| beachsideretro.com | 248 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
+| beatlabusa.com | 253 | 2 | SCRAPER_BUILT_TESTED | detail-recheck | — | — | — | ['beatlabusa_com.py', 'beatlabusa_com.json'] |
 | music.beatrelease.com | 254 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_404 |
 | beatsncats.com | 256 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | no detail page passed the bounded recheck |
 | philadelphiamusic.net | 257 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |

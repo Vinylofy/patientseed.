@@ -1160,15 +1160,15 @@
       "row": 77,
       "name": "AFK Books & Records",
       "domain": "afkbooksandrecords.com",
-      "status": "ADAPTER_TESTED",
-      "gate": "listing",
+      "status": "SCRAPER_BUILT_TESTED",
+      "gate": "qa",
       "platform": "shopify",
       "source_url": "https://afkbooksandrecords.com/products.json?limit=20&page=1",
       "adapter_class": "ShopifyNewVinylAdapter",
-      "adapter_status": "REUSED_AND_TESTED",
-      "products_seen": 20,
-      "accepted": 0,
-      "excluded": 20,
+      "adapter_status": "REUSED_AND_RETESTED",
+      "products_seen": 60,
+      "accepted": 2,
+      "excluded": 58,
       "pagination_complete": false,
       "listing_gtin_valid": 0,
       "method_candidates": [
@@ -1233,9 +1233,37 @@
         "selection": "highest_bounded_adapter_score"
       },
       "reason": "no confirmed new vinyl on bounded page",
-      "attempts": 2,
-      "evidence": "no confirmed new vinyl on bounded page",
-      "last_attempt_at": "2026-10-14T06:07:50+00:00"
+      "attempts": 3,
+      "evidence": [
+        "afkbooksandrecords_com.py",
+        "afkbooksandrecords_com.json"
+      ],
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "catalog_pages_checked": 3,
+      "detail_checked": 2,
+      "detail_gtin_valid": 0,
+      "generated_files": [
+        "afkbooksandrecords_com.py",
+        "afkbooksandrecords_com.json"
+      ],
+      "build_test": "wrapper_import_and_contract_passed",
+      "final_status": "READY",
+      "strategy_ids": [
+        "detail-recheck"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "SCRAPER_BUILT_TESTED",
+          "reason": null,
+          "evidence": [
+            "afkbooksandrecords_com.py",
+            "afkbooksandrecords_com.json"
+          ]
+        }
+      ]
     },
     "alliedrecordexchange.com": {
       "row": 101,
@@ -1244,7 +1272,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -1296,12 +1324,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 3,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
+      "attempts": 4,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -1311,6 +1340,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 4,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -1318,7 +1355,7 @@
       "row": 55,
       "name": "a2vintage",
       "domain": "a2vintageypsi.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "detail",
       "platform": "shopify",
       "source_url": "https://a2vintageypsi.com/products.json?limit=20&page=1",
@@ -1391,21 +1428,30 @@
         "selection": "highest_bounded_adapter_score"
       },
       "reason": "no detail page passed the bounded recheck",
-      "attempts": 2,
+      "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
-      "final_status": null,
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
           "attempt": 2,
           "strategy_id": "route-expansion",
           "observed_at": "2026-11-29T17:27:20+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "no detail page passed the bounded recheck",
+          "evidence": "https://a2vintageypsi.com/products.json?limit=20&page=1"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "no detail page passed the bounded recheck",
           "evidence": "https://a2vintageypsi.com/products.json?limit=20&page=1"
@@ -1416,7 +1462,7 @@
       "row": 58,
       "name": "Above Face Oddities and More",
       "domain": "twoshopsinorange.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "detail",
       "platform": "shopify",
       "source_url": "https://twoshopsinorange.com/products.json?limit=20&page=1",
@@ -1489,21 +1535,30 @@
         "selection": "highest_bounded_adapter_score"
       },
       "reason": "no detail page passed the bounded recheck",
-      "attempts": 2,
+      "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
-      "final_status": null,
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
           "attempt": 2,
           "strategy_id": "route-expansion",
           "observed_at": "2026-11-29T17:27:20+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "no detail page passed the bounded recheck",
+          "evidence": "https://twoshopsinorange.com/products.json?limit=20&page=1"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "no detail page passed the bounded recheck",
           "evidence": "https://twoshopsinorange.com/products.json?limit=20&page=1"
@@ -1514,10 +1569,10 @@
       "row": 23,
       "name": "14a Records",
       "domain": "14arecords.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "woocommerce",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "woocommerce",
@@ -1569,12 +1624,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -1584,6 +1640,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -1591,10 +1655,10 @@
       "row": 33,
       "name": "74 Kid Records; Vinyl Revival",
       "domain": "74kid.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "woocommerce",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "woocommerce",
@@ -1646,12 +1710,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -1661,6 +1726,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -1668,10 +1741,10 @@
       "row": 119,
       "name": "Analog Archivers",
       "domain": "analogarchivers.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "woocommerce",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "woocommerce",
@@ -1723,12 +1796,13 @@
           "reason": "HTTP_301"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -1738,6 +1812,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -1745,7 +1827,7 @@
       "row": 127,
       "name": "Anaphora Discs",
       "domain": "anaphoradiscs.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "woocommerce",
       "source_url": "https://anaphoradiscs.com/wp-json/wc/store/v1/products?per_page=20&page=1",
@@ -1815,13 +1897,14 @@
         "score": 0,
         "selection": "highest_bounded_adapter_score"
       },
-      "reason": "alternate public catalog route not proven",
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "reason": "TimeoutError",
+      "attempts": 3,
+      "evidence": "TimeoutError",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -1831,17 +1914,26 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "TimeoutError",
+          "evidence": "https://anaphoradiscs.com/wp-json/wc/store/v1/products?per_page=20&page=1"
         }
-      ]
+      ],
+      "catalog_pages_checked": 0
     },
     "11thstreetrecords.net": {
       "row": 21,
       "name": "11th Street Records",
       "domain": "11thstreetrecords.net",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -1893,12 +1985,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -1908,6 +2001,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -1915,10 +2016,10 @@
       "row": 32,
       "name": "54 Vintage Vinyl",
       "domain": "rpmunderground.us",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -1970,12 +2071,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -1985,6 +2087,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -1992,10 +2102,10 @@
       "row": 48,
       "name": "A DAY IN THE LIFE RECORDS",
       "domain": "adayintheliferecords.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -2047,12 +2157,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -2062,6 +2173,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -2069,10 +2188,10 @@
       "row": 53,
       "name": "A-1 Record Shop",
       "domain": "a-1recordshop.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -2124,12 +2243,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -2139,6 +2259,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -2146,10 +2274,10 @@
       "row": 105,
       "name": "AM Collective",
       "domain": "amcollectivehuntsville.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -2201,12 +2329,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -2216,6 +2345,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -2223,10 +2360,10 @@
       "row": 155,
       "name": "Apparitions Vintage",
       "domain": "apparitionsvintage.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -2278,12 +2415,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -2293,6 +2431,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -2300,10 +2446,10 @@
       "row": 102,
       "name": "Almost Anything",
       "domain": "almostanythingopelika.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "bigcommerce",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "bigcommerce",
@@ -2355,12 +2501,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -2370,6 +2517,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -2388,10 +2543,10 @@
       "row": 10,
       "name": "2nd & Charles",
       "domain": "2ndandcharles.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -2443,12 +2598,13 @@
           "reason": "JSONDecodeError"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -2458,6 +2614,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -2465,10 +2629,10 @@
       "row": 11,
       "name": "2nd Ave; Savers; Unique; Value Village",
       "domain": "stores.savers.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -2520,12 +2684,13 @@
           "reason": "JSONDecodeError"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -2535,6 +2700,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -2554,10 +2727,10 @@
       "row": 13,
       "name": "2nd Borne Records",
       "domain": "2ndbornerecords.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -2609,12 +2782,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -2624,6 +2798,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -2642,10 +2824,10 @@
       "row": 15,
       "name": "3hive Record Lounge",
       "domain": "shop.3hive.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -2697,12 +2879,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -2712,6 +2895,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -2719,10 +2910,10 @@
       "row": 16,
       "name": "4 Ever Memories",
       "domain": "4evermemoriesrecordstore.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -2774,12 +2965,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -2789,6 +2981,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -2796,10 +2996,10 @@
       "row": 18,
       "name": "7 Arts Music",
       "domain": "7artsmusic.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -2851,12 +3051,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -2866,6 +3067,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -2885,10 +3094,10 @@
       "row": 25,
       "name": "21st Century Music",
       "domain": "21centurymusic.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -2940,12 +3149,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -2955,6 +3165,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -3053,10 +3271,10 @@
       "row": 28,
       "name": "22mrkt Records",
       "domain": "22mrkt.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -3108,12 +3326,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -3123,6 +3342,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -3130,10 +3357,10 @@
       "row": 37,
       "name": "180 Gram Record Store",
       "domain": "180gramrecordstore.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -3185,12 +3412,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -3200,6 +3428,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -3218,10 +3454,10 @@
       "row": 40,
       "name": "503 Records",
       "domain": "503records.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -3273,12 +3509,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -3288,6 +3525,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -3330,10 +3575,10 @@
       "row": 46,
       "name": "4000 Holes Record Store",
       "domain": "4000holes.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -3385,12 +3630,13 @@
           "reason": "JSONDecodeError"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -3400,6 +3646,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -3407,10 +3661,10 @@
       "row": 51,
       "name": "A Record Shop",
       "domain": "scottmintondesign.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -3462,12 +3716,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -3477,6 +3732,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -3599,10 +3862,10 @@
       "row": 60,
       "name": "Abraxas Wax",
       "domain": "abraxaswax.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -3654,12 +3917,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -3669,6 +3933,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -3676,10 +3948,10 @@
       "row": 64,
       "name": "absorb records",
       "domain": "absorb-records.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -3731,12 +4003,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -3746,6 +4019,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -3753,10 +4034,10 @@
       "row": 65,
       "name": "Academy Record Annex; Academy Records",
       "domain": "academy-lps.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -3808,12 +4089,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -3823,6 +4105,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -3830,10 +4120,10 @@
       "row": 66,
       "name": "Academy Records & CDs",
       "domain": "academy-records.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -3885,12 +4175,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -3900,6 +4191,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -3907,10 +4206,10 @@
       "row": 68,
       "name": "Acme Records",
       "domain": "acmerecordsmke.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "woocommerce",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "woocommerce",
@@ -3962,12 +4261,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -3977,6 +4277,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -3984,10 +4292,10 @@
       "row": 69,
       "name": "Acoustic Sounds",
       "domain": "store.acousticsounds.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -4039,12 +4347,13 @@
           "reason": "JSONDecodeError"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -4054,6 +4363,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -4073,10 +4390,10 @@
       "row": 74,
       "name": "Adventures Underground",
       "domain": "advunderground.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -4128,12 +4445,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -4143,6 +4461,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -4277,10 +4603,10 @@
       "row": 87,
       "name": "AlbumAddict",
       "domain": "albumaddict.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -4332,12 +4658,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -4347,6 +4674,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -4366,10 +4701,10 @@
       "row": 89,
       "name": "Alien Records",
       "domain": "alienrecordsotr.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -4421,12 +4756,13 @@
           "reason": "JSONDecodeError"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -4436,6 +4772,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -4466,10 +4810,10 @@
       "row": 93,
       "name": "All Sales Vinyl",
       "domain": "allsalesvinyl.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -4521,12 +4865,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -4536,6 +4881,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -4543,10 +4896,10 @@
       "row": 94,
       "name": "All That Music & Video Vinyl CDs Gifts",
       "domain": "allthatmusic.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -4598,12 +4951,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -4613,6 +4967,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -4620,10 +4982,10 @@
       "row": 99,
       "name": "Alley Cat Vintage Mercantile",
       "domain": "alleycatvintagemercantile.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -4675,12 +5037,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -4690,6 +5053,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -4697,10 +5068,10 @@
       "row": 103,
       "name": "Almost Ready Records",
       "domain": "almostreadyrecords.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -4752,12 +5123,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -4767,6 +5139,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -4786,10 +5166,10 @@
       "row": 106,
       "name": "Amazing Alonzo Bookstore",
       "domain": "amazingalonzobookstore.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -4841,12 +5221,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -4856,6 +5237,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -4863,10 +5252,10 @@
       "row": 107,
       "name": "Amazing Books & Records",
       "domain": "amazingbooksandrecords.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -4918,12 +5307,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -4933,6 +5323,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -4940,10 +5338,10 @@
       "row": 108,
       "name": "Amazing Imaginarium",
       "domain": "amazingimaginarium.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -4995,12 +5393,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -5010,6 +5409,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -5017,10 +5424,10 @@
       "row": 109,
       "name": "American Classics Marketplace",
       "domain": "americanclassicsmarketplace.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -5072,12 +5479,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -5087,6 +5495,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -5094,10 +5510,10 @@
       "row": 112,
       "name": "American Pie Records; American Pie Records Coffee House",
       "domain": "americanpierecords.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -5149,12 +5565,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -5164,6 +5581,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -5262,10 +5687,10 @@
       "row": 114,
       "name": "AMH Records",
       "domain": "amhrecordscbd.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -5317,12 +5742,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -5332,6 +5758,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -5351,10 +5785,10 @@
       "row": 121,
       "name": "Analog Coffee & Records",
       "domain": "analogcoffeemadison.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -5406,12 +5840,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -5421,6 +5856,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -5452,10 +5895,10 @@
       "row": 124,
       "name": "Analog Vault",
       "domain": "analogvault-cr.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -5507,12 +5950,13 @@
           "reason": "JSONDecodeError"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -5522,6 +5966,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -5541,10 +5993,10 @@
       "row": 126,
       "name": "Analogue Books & Records",
       "domain": "analoguepueblo.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -5596,12 +6048,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -5611,6 +6064,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -5618,10 +6079,10 @@
       "row": 128,
       "name": "AndVinyl Records",
       "domain": "andvinyl.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -5673,12 +6134,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -5688,6 +6150,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -5695,10 +6165,10 @@
       "row": 129,
       "name": "Andy’s Records",
       "domain": "andysrecords.shop",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -5750,12 +6220,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -5765,6 +6236,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -5772,10 +6251,10 @@
       "row": 130,
       "name": "Angel City Books & Records",
       "domain": "angelcitybooks.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -5827,12 +6306,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -5842,6 +6322,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -5849,10 +6337,10 @@
       "row": 131,
       "name": "Angelina Gargano~Mountain River Records",
       "domain": "angelinagargano.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -5904,12 +6392,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -5919,6 +6408,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -5926,7 +6423,7 @@
       "row": 132,
       "name": "Angelo's CD's & Vinyl; Angelo's CD's and Vinyl",
       "domain": "angeloscds.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "detail",
       "platform": "woocommerce",
       "source_url": "https://angeloscds.com/wp-json/wc/store/v1/products?per_page=20&page=1",
@@ -5997,21 +6494,30 @@
         "selection": "highest_bounded_adapter_score"
       },
       "reason": "no detail page passed the bounded recheck",
-      "attempts": 2,
+      "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
-      "final_status": null,
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
           "attempt": 2,
           "strategy_id": "route-expansion",
           "observed_at": "2026-11-29T17:27:20+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "no detail page passed the bounded recheck",
+          "evidence": "https://angeloscds.com/wp-json/wc/store/v1/products?per_page=20&page=1"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "no detail page passed the bounded recheck",
           "evidence": "https://angeloscds.com/wp-json/wc/store/v1/products?per_page=20&page=1"
@@ -6022,10 +6528,10 @@
       "row": 133,
       "name": "Angry Mom Records",
       "domain": "angry-mom-records.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -6077,12 +6583,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -6092,6 +6599,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -6111,10 +6626,10 @@
       "row": 135,
       "name": "Animal Records",
       "domain": "animalrecordsevanston.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -6166,12 +6681,13 @@
           "reason": "JSONDecodeError"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -6181,6 +6697,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -6200,10 +6724,10 @@
       "row": 139,
       "name": "Antidote Books & Records",
       "domain": "antidoterecords.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -6255,12 +6779,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -6270,6 +6795,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -6277,10 +6810,10 @@
       "row": 140,
       "name": "Antique 78rpm Record Shop",
       "domain": "antique78rpm.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -6332,12 +6865,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -6347,6 +6881,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -6366,10 +6908,10 @@
       "row": 144,
       "name": "Antique Mall of Lowell",
       "domain": "hitiques.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -6421,12 +6963,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -6436,6 +6979,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -6443,10 +6994,10 @@
       "row": 146,
       "name": "Antique Vault & Records",
       "domain": "antiquevaultandrecords.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -6498,12 +7049,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -6513,6 +7065,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -6532,10 +7092,10 @@
       "row": 159,
       "name": "Arkansas Record-CD Exchange",
       "domain": "arcd.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -6587,12 +7147,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -6602,6 +7163,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -6609,10 +7178,10 @@
       "row": 160,
       "name": "Arlington Climate Controlled Storage; Leland Storage; The Storage Inn",
       "domain": "absolutemgmt.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -6664,12 +7233,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -6679,6 +7249,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -6686,10 +7264,10 @@
       "row": 161,
       "name": "Armadillo Music",
       "domain": "armadillomusic.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -6741,12 +7319,13 @@
           "reason": "JSONDecodeError"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -6756,6 +7335,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -6763,10 +7350,10 @@
       "row": 162,
       "name": "Armageddon Shop",
       "domain": "armageddonshop.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -6818,12 +7405,13 @@
           "reason": "JSONDecodeError"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -6833,6 +7421,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -6840,10 +7436,10 @@
       "row": 163,
       "name": "Around About Books",
       "domain": "aroundaboutbooks.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -6895,12 +7491,13 @@
           "reason": "JSONDecodeError"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -6910,6 +7507,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -7008,10 +7613,10 @@
       "row": 169,
       "name": "Artifact Records",
       "domain": "artifact-records.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -7063,12 +7668,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -7078,6 +7684,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -7085,10 +7699,10 @@
       "row": 170,
       "name": "ARTpool Gallery - Vintage Clothing Boutique & Vinyl Record Store; ARTpool Records",
       "domain": "artpoolrules.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -7140,12 +7754,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -7155,6 +7770,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -7162,10 +7785,10 @@
       "row": 171,
       "name": "As The Record Turns",
       "domain": "astherecordturnsla.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -7217,12 +7840,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -7232,6 +7856,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -7239,10 +7871,10 @@
       "row": 173,
       "name": "As Time Goes By Records & Collectibles",
       "domain": "astimegoesby.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -7294,12 +7926,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -7309,6 +7942,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -7434,7 +8075,7 @@
       "row": 180,
       "name": "Astro Record Store",
       "domain": "astrorecordstore.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "detail",
       "platform": "shopify",
       "source_url": "https://astrorecordstore.com/products.json?limit=20&page=1",
@@ -7507,21 +8148,30 @@
         "selection": "highest_bounded_adapter_score"
       },
       "reason": "no detail page passed the bounded recheck",
-      "attempts": 2,
+      "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
-      "final_status": null,
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
           "attempt": 2,
           "strategy_id": "route-expansion",
           "observed_at": "2026-11-29T17:27:20+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "no detail page passed the bounded recheck",
+          "evidence": "https://astrorecordstore.com/products.json?limit=20&page=1"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "no detail page passed the bounded recheck",
           "evidence": "https://astrorecordstore.com/products.json?limit=20&page=1"
@@ -7532,10 +8182,10 @@
       "row": 181,
       "name": "Astro-Zombies",
       "domain": "astrozombies.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -7587,12 +8237,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -7602,6 +8253,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -7609,10 +8268,10 @@
       "row": 182,
       "name": "Asylum Records",
       "domain": "asylumrecordsaz.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -7664,12 +8323,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -7679,6 +8339,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -7686,7 +8354,7 @@
       "row": 183,
       "name": "Atlanta Disc",
       "domain": "atlantadisc.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "detail",
       "platform": "woocommerce",
       "source_url": "https://atlantadisc.com/wp-json/wc/store/v1/products?per_page=20&page=1",
@@ -7757,21 +8425,30 @@
         "selection": "highest_bounded_adapter_score"
       },
       "reason": "no detail page passed the bounded recheck",
-      "attempts": 2,
+      "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
-      "final_status": null,
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
           "attempt": 2,
           "strategy_id": "route-expansion",
           "observed_at": "2026-11-29T17:27:20+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "no detail page passed the bounded recheck",
+          "evidence": "https://atlantadisc.com/wp-json/wc/store/v1/products?per_page=20&page=1"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "no detail page passed the bounded recheck",
           "evidence": "https://atlantadisc.com/wp-json/wc/store/v1/products?per_page=20&page=1"
@@ -7794,10 +8471,10 @@
       "row": 186,
       "name": "Atomic Genius Records and More",
       "domain": "atomicgeniusrecords.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -7849,12 +8526,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -7864,6 +8542,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -7871,10 +8557,10 @@
       "row": 187,
       "name": "Atomic Records",
       "domain": "atomicrecordsla.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -7926,12 +8612,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -7941,6 +8628,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -7948,10 +8643,10 @@
       "row": 191,
       "name": "ATR Magnetics",
       "domain": "atrtape.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -8003,12 +8698,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -8018,6 +8714,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -8037,7 +8741,7 @@
       "row": 196,
       "name": "Audiolab Stereo & Video Center Inc.",
       "domain": "audiolab.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "detail",
       "platform": "shopify",
       "source_url": "https://audiolab.com/products.json?limit=20&page=1",
@@ -8110,21 +8814,30 @@
         "selection": "highest_bounded_adapter_score"
       },
       "reason": "no detail page passed the bounded recheck",
-      "attempts": 2,
+      "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
-      "final_status": null,
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
           "attempt": 2,
           "strategy_id": "route-expansion",
           "observed_at": "2026-11-29T17:27:20+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "no detail page passed the bounded recheck",
+          "evidence": "https://audiolab.com/products.json?limit=20&page=1"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "no detail page passed the bounded recheck",
           "evidence": "https://audiolab.com/products.json?limit=20&page=1"
@@ -8135,10 +8848,10 @@
       "row": 197,
       "name": "Audiophil's Records",
       "domain": "audiophilsrecords.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -8190,12 +8903,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -8205,6 +8919,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -8212,10 +8934,10 @@
       "row": 198,
       "name": "AudiophileUSA Records",
       "domain": "audiophileusa.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -8267,12 +8989,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -8282,6 +9005,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -8289,10 +9020,10 @@
       "row": 200,
       "name": "Autumn Records Winooski",
       "domain": "autumnrecordsvt.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -8344,12 +9075,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -8359,6 +9091,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -8366,10 +9106,10 @@
       "row": 201,
       "name": "Azio Media - Books, Music & More",
       "domain": "aziomedia.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -8421,12 +9161,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -8436,6 +9177,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -8443,7 +9192,7 @@
       "row": 203,
       "name": "B Side Records",
       "domain": "bluescentric.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "detail",
       "platform": "woocommerce",
       "source_url": "https://bluescentric.com/wp-json/wc/store/v1/products?per_page=20&page=1",
@@ -8514,21 +9263,30 @@
         "selection": "highest_bounded_adapter_score"
       },
       "reason": "no detail page passed the bounded recheck",
-      "attempts": 2,
+      "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
-      "final_status": null,
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
           "attempt": 2,
           "strategy_id": "route-expansion",
           "observed_at": "2026-11-29T17:27:20+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "no detail page passed the bounded recheck",
+          "evidence": "https://bluescentric.com/wp-json/wc/store/v1/products?per_page=20&page=1"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "no detail page passed the bounded recheck",
           "evidence": "https://bluescentric.com/wp-json/wc/store/v1/products?per_page=20&page=1"
@@ -8539,10 +9297,10 @@
       "row": 204,
       "name": "B-Side Record Shop",
       "domain": "bsiderecordshop.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -8594,12 +9352,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -8609,6 +9368,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -8628,10 +9395,10 @@
       "row": 206,
       "name": "B-Side Records & Vintage",
       "domain": "bsiderecordsvintage.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -8683,12 +9450,13 @@
           "reason": "JSONDecodeError"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -8698,6 +9466,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -8717,10 +9493,10 @@
       "row": 209,
       "name": "B's Music Shop",
       "domain": "bsmusicshop.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -8772,12 +9548,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -8787,6 +9564,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -8794,10 +9579,10 @@
       "row": 210,
       "name": "B&T Trading",
       "domain": "bandttrading.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -8849,12 +9634,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -8864,6 +9650,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -8871,10 +9665,10 @@
       "row": 211,
       "name": "Baby Rabiez",
       "domain": "babyrabiez.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -8926,12 +9720,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -8941,6 +9736,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -8960,10 +9763,10 @@
       "row": 216,
       "name": "Back To The Past Collectibles",
       "domain": "gobacktothepast.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -9015,12 +9818,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -9030,6 +9834,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -9049,7 +9861,7 @@
       "row": 228,
       "name": "Bananas Records: Audio Equipment /Sales; Bananas Records: CDs, DVDs & Vinyl; Bananas Records: Vinyl Warehouse",
       "domain": "bananasrecords.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "detail",
       "platform": "woocommerce",
       "source_url": "https://bananasrecords.com/wp-json/wc/store/v1/products?per_page=20&page=1",
@@ -9120,21 +9932,30 @@
         "selection": "highest_bounded_adapter_score"
       },
       "reason": "no detail page passed the bounded recheck",
-      "attempts": 2,
+      "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
-      "final_status": null,
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
           "attempt": 2,
           "strategy_id": "route-expansion",
           "observed_at": "2026-11-29T17:27:20+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "no detail page passed the bounded recheck",
+          "evidence": "https://bananasrecords.com/wp-json/wc/store/v1/products?per_page=20&page=1"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "no detail page passed the bounded recheck",
           "evidence": "https://bananasrecords.com/wp-json/wc/store/v1/products?per_page=20&page=1"
@@ -9145,10 +9966,10 @@
       "row": 229,
       "name": "Barely Brothers Records",
       "domain": "barelybrothersrecords.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -9200,12 +10021,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -9215,6 +10037,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -9222,7 +10052,7 @@
       "row": 231,
       "name": "Barnacle Betty's Antique & Art Emporium - Cape Cod, Memorabilia, Nautical, Collectibles, Vinyl Records!",
       "domain": "barnaclebettys.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "detail",
       "platform": "shopify",
       "source_url": "https://barnaclebettys.com/products.json?limit=20&page=1",
@@ -9295,21 +10125,30 @@
         "selection": "highest_bounded_adapter_score"
       },
       "reason": "no detail page passed the bounded recheck",
-      "attempts": 2,
+      "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
-      "final_status": null,
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
           "attempt": 2,
           "strategy_id": "route-expansion",
           "observed_at": "2026-11-29T17:27:20+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "no detail page passed the bounded recheck",
+          "evidence": "https://barnaclebettys.com/products.json?limit=20&page=1"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "no detail page passed the bounded recheck",
           "evidence": "https://barnaclebettys.com/products.json?limit=20&page=1"
@@ -9320,10 +10159,10 @@
       "row": 232,
       "name": "Barrett Society Records",
       "domain": "barrettsocietyrecords.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -9375,12 +10214,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -9390,6 +10230,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -9397,10 +10245,10 @@
       "row": 233,
       "name": "Bart’s Chestertown Records",
       "domain": "bartschestertownrecords.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -9452,12 +10300,13 @@
           "reason": "JSONDecodeError"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -9467,6 +10316,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -9486,10 +10343,10 @@
       "row": 236,
       "name": "Basement Records",
       "domain": "basementrecordstn.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -9541,12 +10398,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -9556,6 +10414,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -9563,10 +10429,10 @@
       "row": 237,
       "name": "Basil Audio San Francisco Bay Area",
       "domain": "basilaudio.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "woocommerce",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "woocommerce",
@@ -9618,12 +10484,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -9633,6 +10500,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -9640,10 +10515,10 @@
       "row": 242,
       "name": "Bay View Books And Music",
       "domain": "abebooks.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -9695,12 +10570,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -9710,6 +10586,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -9717,10 +10601,10 @@
       "row": 243,
       "name": "Bay Vinyl Records",
       "domain": "bayvinylrecords.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -9772,12 +10656,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -9787,6 +10672,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -9794,10 +10687,10 @@
       "row": 244,
       "name": "BB's Records",
       "domain": "bbsrecordsnj.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -9849,12 +10742,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -9864,6 +10758,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -9871,10 +10773,10 @@
       "row": 248,
       "name": "Beachside Retro & Records",
       "domain": "beachsideretro.com",
-      "status": "DETAIL_GATE_BLOCKED",
+      "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "alternate public catalog route not proven",
+      "reason": "supported public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -9926,12 +10828,13 @@
           "reason": "HTTP_404"
         }
       ],
-      "attempts": 2,
-      "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-11-29T17:27:20+00:00",
-      "final_status": null,
+      "attempts": 3,
+      "evidence": "supported public catalog route not proven",
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "final_status": "STALLED",
       "strategy_ids": [
-        "route-expansion"
+        "route-expansion",
+        "detail-recheck"
       ],
       "attempt_log": [
         {
@@ -9941,6 +10844,14 @@
           "status": "DETAIL_GATE_BLOCKED",
           "reason": "alternate public catalog route not proven",
           "evidence": "alternate public catalog route not proven"
+        },
+        {
+          "attempt": 3,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "DETAIL_GATE_BLOCKED",
+          "reason": "supported public catalog route not proven",
+          "evidence": "supported public catalog route not proven"
         }
       ]
     },
@@ -9948,15 +10859,15 @@
       "row": 253,
       "name": "Beatlab",
       "domain": "beatlabusa.com",
-      "status": "ADAPTER_TESTED",
-      "gate": "listing",
+      "status": "SCRAPER_BUILT_TESTED",
+      "gate": "qa",
       "platform": "shopify",
       "source_url": "https://beatlabusa.com/products.json?limit=20&page=1",
       "adapter_class": "ShopifyNewVinylAdapter",
-      "adapter_status": "REUSED_AND_TESTED",
-      "products_seen": 20,
-      "accepted": 0,
-      "excluded": 20,
+      "adapter_status": "REUSED_AND_RETESTED",
+      "products_seen": 60,
+      "accepted": 1,
+      "excluded": 59,
       "pagination_complete": false,
       "listing_gtin_valid": 0,
       "method_candidates": [
@@ -10021,9 +10932,37 @@
         "selection": "highest_bounded_adapter_score"
       },
       "reason": "no confirmed new vinyl on bounded page",
-      "attempts": 1,
-      "evidence": "no confirmed new vinyl on bounded page",
-      "last_attempt_at": "2026-10-14T07:46:44+00:00"
+      "attempts": 2,
+      "evidence": [
+        "beatlabusa_com.py",
+        "beatlabusa_com.json"
+      ],
+      "last_attempt_at": "2026-11-29T19:21:01+00:00",
+      "catalog_pages_checked": 3,
+      "detail_checked": 1,
+      "detail_gtin_valid": 0,
+      "generated_files": [
+        "beatlabusa_com.py",
+        "beatlabusa_com.json"
+      ],
+      "build_test": "wrapper_import_and_contract_passed",
+      "final_status": "READY",
+      "strategy_ids": [
+        "detail-recheck"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "detail-recheck",
+          "observed_at": "2026-11-29T19:21:01+00:00",
+          "status": "SCRAPER_BUILT_TESTED",
+          "reason": null,
+          "evidence": [
+            "beatlabusa_com.py",
+            "beatlabusa_com.json"
+          ]
+        }
+      ]
     },
     "music.beatrelease.com": {
       "row": 254,
@@ -223111,5 +224050,5 @@
     }
   },
   "last_run_id": "manual",
-  "updated_at": "2026-11-29T17:27:20+00:00"
+  "updated_at": "2026-11-29T19:21:01+00:00"
 }

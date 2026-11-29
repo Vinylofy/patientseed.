@@ -1,0 +1,86 @@
+{
+  "row": 210,
+  "name": "B&T Trading",
+  "domain": "bandttrading.com",
+  "status": "STALLED",
+  "gate": "catalog_route",
+  "platform": "unknown",
+  "reason": "supported public catalog route not proven",
+  "method_candidates": [
+    {
+      "platform": "shopify",
+      "route": "https://bandttrading.com/products.json?limit=20&page=1",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "shopify",
+      "route": "https://bandttrading.com/collections/all/products.json?limit=20&page=1",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "woocommerce",
+      "route": "https://bandttrading.com/wp-json/wc/store/v1/products?per_page=20&page=1",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "squarespace",
+      "route": "https://bandttrading.com/api/0.1/collections/products?format=json",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "squarespace",
+      "route": "https://bandttrading.com/api/0.1/collections/all/products?format=json",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "bigcommerce",
+      "route": "https://bandttrading.com/api/storefront/products?limit=20&offset=0",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "bigcommerce",
+      "route": "https://bandttrading.com/api/storefront/products?limit=20",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    }
+  ],
+  "attempts": 3,
+  "evidence": "supported public catalog route not proven",
+  "last_attempt_at": "2026-11-29T19:21:01+00:00",
+  "final_status": "STALLED",
+  "strategy_ids": [
+    "route-expansion",
+    "detail-recheck"
+  ],
+  "attempt_log": [
+    {
+      "attempt": 2,
+      "strategy_id": "route-expansion",
+      "observed_at": "2026-11-29T17:27:20+00:00",
+      "status": "DETAIL_GATE_BLOCKED",
+      "reason": "alternate public catalog route not proven",
+      "evidence": "alternate public catalog route not proven"
+    },
+    {
+      "attempt": 3,
+      "strategy_id": "detail-recheck",
+      "observed_at": "2026-11-29T19:21:01+00:00",
+      "status": "DETAIL_GATE_BLOCKED",
+      "reason": "supported public catalog route not proven",
+      "evidence": "supported public catalog route not proven"
+    }
+  ]
+}

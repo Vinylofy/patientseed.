@@ -5,7 +5,7 @@
   "status": "STALLED",
   "gate": "catalog_route",
   "platform": "unknown",
-  "reason": "alternate public catalog route not proven",
+  "reason": "supported public catalog route not proven",
   "method_candidates": [
     {
       "platform": "shopify",
@@ -57,12 +57,13 @@
       "reason": "HTTP_404"
     }
   ],
-  "attempts": 3,
-  "evidence": "alternate public catalog route not proven",
-  "last_attempt_at": "2026-11-29T17:27:20+00:00",
+  "attempts": 4,
+  "evidence": "supported public catalog route not proven",
+  "last_attempt_at": "2026-11-29T19:21:01+00:00",
   "final_status": "STALLED",
   "strategy_ids": [
-    "route-expansion"
+    "route-expansion",
+    "detail-recheck"
   ],
   "attempt_log": [
     {
@@ -72,6 +73,14 @@
       "status": "DETAIL_GATE_BLOCKED",
       "reason": "alternate public catalog route not proven",
       "evidence": "alternate public catalog route not proven"
+    },
+    {
+      "attempt": 4,
+      "strategy_id": "detail-recheck",
+      "observed_at": "2026-11-29T19:21:01+00:00",
+      "status": "DETAIL_GATE_BLOCKED",
+      "reason": "supported public catalog route not proven",
+      "evidence": "supported public catalog route not proven"
     }
   ]
 }
