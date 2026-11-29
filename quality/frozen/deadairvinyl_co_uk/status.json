@@ -1,0 +1,62 @@
+{
+  "fingerprint": "8946b4bac6f2e13c625bf5e394298947f29a322438e84b96252fdf4bcdf1bfba",
+  "domain": "deadairvinyl.co.uk",
+  "batch": 48,
+  "repair_attempts": 3,
+  "repair_modes": [],
+  "admitted": false,
+  "status": "FROZEN",
+  "run_id": "46208518907",
+  "updated_at": "2026-11-29T00:53:12.156661+00:00",
+  "evidence": {
+    "domain": "deadairvinyl.co.uk",
+    "route": "https://deadairvinyl.co.uk/collections/all/products.json?limit=20&page=1",
+    "observed_at": "2026-11-29T00:53:12.156631+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 40,
+      "status": "REVIEW",
+      "reason": "invalid_detail_gtin",
+      "run_id": "44881153515"
+    },
+    {
+      "batch": 46,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "45919046863"
+    },
+    {
+      "batch": 47,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46089824251"
+    },
+    {
+      "batch": 48,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46208518907"
+    }
+  ]
+}
