@@ -5273,7 +5273,7 @@ Prijs en valuta zijn vergeleken met dezelfde productvariant; EANs zijn checksumg
 | flowrecordstore.com | 48 | REVIEW | 2 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
 | flur.pt | 48 | REVIEW | 1 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
 | fortherecordnyc.com | 3 | APPROVED | 0 | 20 | 3/3 | ACTIVE (run 46215665780) | ACTIVE | run 39373494403 |
-| fortherecordtx.com | 41 | APPROVED | 0 | 16 | 3/3 | ACTIVE | ACTIVE | run 44997810130 |
+| fortherecordtx.com | 41 | APPROVED | 0 | 16 | 3/3 | ACTIVE (run 46215665780) | ACTIVE | run 44997810130 |
 | fountainrecords.co.uk | 48 | REVIEW | 1 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
 | frankiesrecords.com | 48 | REVIEW | 2 | 0 | 0/0 | ACTIVE | REPAIR_REQUIRED | market_eligibility_unknown_review |
 | freebirdrecords.com | 41 | REVIEW | 0 | 15 | 0/0 | NOT_RUN | NOT_RUN | detail_price_currency_not_proven_or_mismatch |
