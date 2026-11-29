@@ -2,18 +2,10 @@ name: SCRAPER | Batch | Discovery and build
 
 on:
   schedule:
-    # Ten sequential queue batches per UTC day; the durable cursor advances
-    # after each successful run. Concurrency below prevents overlap.
+    # Two sequential queue batches of 100 per UTC day = 200 source reviews.
+    # The durable cursor advances after each successful run.
     - cron: "7 0 * * *"
-    - cron: "7 2 * * *"
-    - cron: "7 4 * * *"
-    - cron: "7 6 * * *"
-    - cron: "7 8 * * *"
-    - cron: "7 10 * * *"
     - cron: "7 12 * * *"
-    - cron: "7 14 * * *"
-    - cron: "7 16 * * *"
-    - cron: "7 18 * * *"
   workflow_dispatch:
     inputs:
       batch_limit:
@@ -105,7 +97,8 @@ jobs:
             --result collector-run.json \
             --state collector/scraper-lifecycle.json \
             --frozen-root collector/frozen \
-            --max-attempts 3
+            --max-attempts 3 \
+            --strategy-id collector-default
       - name: Commit central lifecycle status
         if: ${{ env.COLLECTOR_EXHAUSTED != 'true' }}
         run: |

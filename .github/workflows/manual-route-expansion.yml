@@ -66,6 +66,14 @@ jobs:
           --output route-expansion.json
       - name: Build and self-test new scraper wrappers
         run: python -m collector.build_scrapers --result route-expansion.json --output collector/generated
+      - name: Record independent route assessment attempts
+        run: |
+          python -m collector.lifecycle \
+            --result route-expansion.json \
+            --state collector/scraper-lifecycle.json \
+            --frozen-root collector/frozen \
+            --max-attempts 3 \
+            --strategy-id route-expansion
       - name: Publish generated scrapers
         env:
           GH_TOKEN: ${{ github.token }}
@@ -84,7 +92,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add scraper-status.md
+          git add scraper-status.md collector/scraper-lifecycle.json collector/scraper-lifecycle.md collector/frozen
           if git diff --cached --quiet; then
             echo "No central route status changes to commit."
           else

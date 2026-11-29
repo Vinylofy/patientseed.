@@ -25,8 +25,18 @@ Each currently published profile also has its own visible manual workflow under 
 `SCRAPER | Batch | Quality admission and repair` behandelt dagelijks maximaal
 50 kandidaten om 00:37 UTC (02:37 Nederlandse zomertijd / 01:37 wintertijd).
 Nieuwe profielen worden automatisch ontdekt op `scraper-builds`. De bronqueue
-wordt niet gereset. Nieuwe kandidaten gaan vóór herhaalde initiële reviews;
-workers met twee opeenvolgende fouten krijgen onderhoudsprioriteit.
+wordt niet gereset. De discovery/build-worker verwerkt twee batches van 100
+per UTC-dag (200 bronregels per dag). Nieuwe kandidaten gaan vóór herhaalde
+initiële reviews; workers met twee opeenvolgende fouten krijgen
+onderhoudsprioriteit.
+
+Iedere beoordeling wordt als een onafhankelijke poging met een `strategy_id`
+en immutable attempt-log opgeslagen. Dezelfde strategie telt niet opnieuw.
+De standaardcyclus, route-expansion en detail-recheck zijn drie verschillende
+herstelstrategieën. Na drie verschillende mislukte pogingen wordt de shop
+`STALLED` en wordt het bewijs onder `collector/frozen/` bewaard. Een geslaagde
+wrapper krijgt eindstatus `READY`; beide zijn terminale statussen voor de
+huidige cyclus.
 
 Route-review wordt drie keer per dag opnieuw onderzocht door de route-expansion
 workflow. Tijdelijke `SOURCE_BLOCKED`-gevallen hebben daarnaast een afzonderlijke
@@ -46,12 +56,13 @@ gelezen code onafhankelijk op de juiste detailpagina bevestigd zijn. Alleen
 vinyl zonder tweedehandsbewijs wordt toegelaten. Ontbrekend bewijs is REVIEW,
 geen succesvolle scraper. 401/403/429 stopt die shop direct als BLOCKED.
 
-De initiële proef telt apart van maximaal drie latere herstelproeven. Ondersteund
-automatisch herstel is begrensd tot alternatieve, eerder adapter-geteste routes
-van hetzelfde platform. Dit is geen algemene LLM die willekeurige parsercode
-herschrijft. Een blijvend probleem wordt na drie herstelproeven FROZEN; de
-exacte wrapper, het profiel en blokkadebewijs worden apart bewaard. Andere
-shops gaan door. Parserverbeteringen buiten dit repertoire vragen gericht werk.
+De initiële proef is de eerste poging in dezelfde onafhankelijke cyclus.
+Automatisch herstel is begrensd tot alternatieve, eerder adapter-geteste
+routes van hetzelfde platform; dit is geen algemene LLM die willekeurige
+parsercode herschrijft. Een blijvend probleem wordt na drie verschillende
+strategieën `STALLED`; de exacte wrapper, het profiel en blokkadebewijs worden
+apart bewaard. Andere shops gaan door. Parserverbeteringen buiten dit repertoire
+vragen gericht werk.
 
 Duurzame toestand staat op branch `scraper-quality` in `quality/state.json`;
 checkpoint na elke shop, publiceren ook bij normale stapfouten. De volgende

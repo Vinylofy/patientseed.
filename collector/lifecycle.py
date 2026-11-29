@@ -1,4 +1,4 @@
-"""Persist scraper lifecycle decisions and freeze exhausted shops safely."""
+"""Persist immutable per-shop assessment attempts and terminal decisions."""
 from __future__ import annotations
 
 import argparse
@@ -18,28 +18,36 @@ def now() -> str:
 
 def load(path: Path) -> dict:
     if not path.exists():
-        return {"schema_version": 1, "max_attempts": 3, "shops": {}}
+        return {"schema_version": 2, "max_attempts": 3, "shops": {}}
     value = json.loads(path.read_text(encoding="utf-8"))
-    if value.get("schema_version") != 1 or not isinstance(value.get("shops"), dict):
+    if value.get("schema_version") not in (1, 2) or not isinstance(value.get("shops"), dict):
         raise ValueError("invalid scraper lifecycle state")
+    value["schema_version"] = 2
     return value
 
 
 def render(state: dict) -> str:
     rows = sorted(state["shops"].values(), key=lambda item: (item.get("row", 0), item["domain"]))
-    lines = ["# Scraper lifecycle status", "", f"Maximale bouwpogingen: {state.get('max_attempts', 3)}", "",
-             "| Shop | Rij | Pogingen | Status | Prijs | EAN | 2e hands | Laatste bewijs |", "|---|---:|---:|---|---|---|---|---|"]
+    lines = ["# Scraper lifecycle status", "", f"Maximale beoordelingspogingen: {state.get('max_attempts', 3)}", "",
+             "| Shop | Rij | Pogingen | Status | Strategieën | Prijs | EAN | 2e hands | Laatste bewijs |", "|---|---:|---:|---|---|---|---|---|---|"]
     for item in rows:
-        lines.append("| " + " | ".join(str(item.get(key, "—")).replace("|", "\\|") for key in (
-            "domain", "row", "attempts", "status", "prices_verified", "ean_verified", "second_hand_verified", "evidence")) + " |")
+        lines.append("| " + " | ".join(str(value).replace("|", "\\|") for value in (
+            item.get("domain", "—"), item.get("row", "—"), item.get("attempts", "—"),
+            item.get("status", "—"), ", ".join(item.get("strategy_ids", [])) or "—",
+            item.get("prices_verified", "—"), item.get("ean_verified", "—"),
+            item.get("second_hand_verified", "—"), item.get("evidence", "—"))) + " |")
     return "\n".join(lines) + "\n"
 
 
-def update(result_path: Path, state_path: Path, frozen_root: Path, *, max_attempts: int = 3) -> dict:
+def update(result_path: Path, state_path: Path, frozen_root: Path, *, max_attempts: int = 3,
+           strategy_id: str = "collector-default") -> dict:
     result = json.loads(result_path.read_text(encoding="utf-8"))
     if result.get("schema_version") != 1 or result.get("complete") is not True:
         raise ValueError("only a complete collector result can update lifecycle state")
     state = load(state_path)
+    if not re.fullmatch(r"[a-z0-9][a-z0-9_-]{1,63}", strategy_id):
+        raise ValueError("unsafe strategy id")
+    state["schema_version"] = 2
     state["max_attempts"] = max_attempts
     state["last_run_id"] = result.get("run_id", "manual")
     state["updated_at"] = now()
@@ -50,13 +58,27 @@ def update(result_path: Path, state_path: Path, frozen_root: Path, *, max_attemp
             continue
         previous = state["shops"].get(domain, {})
         success = item.get("status") == "SCRAPER_BUILT_TESTED"
-        attempts = int(previous.get("attempts", 0)) + (0 if success and previous.get("status") == "SCRAPER_BUILT_TESTED" else 1)
-        status = "SCRAPER_BUILT_TESTED" if success else ("FROZEN" if attempts >= max_attempts else item.get("status", "PENDING"))
+        strategies = list(previous.get("strategy_ids", []))
+        attempt_log = list(previous.get("attempt_log", []))
+        if strategy_id in strategies:
+            # A retry with the same strategy is not a new assessment and must
+            # never consume one of the three independent attempts.
+            record = {**previous, **item, "domain": domain, "status": previous.get("status", item.get("status", "PENDING")),
+                      "duplicate_strategy": strategy_id, "last_attempt_at": now()}
+            state["shops"][domain] = record
+            continue
+        attempts = int(previous.get("attempts", 0)) + 1
+        status = "SCRAPER_BUILT_TESTED" if success else ("STALLED" if attempts >= max_attempts else item.get("status", "PENDING"))
+        attempt_log.append({"attempt": attempts, "strategy_id": strategy_id, "observed_at": now(),
+                            "status": item.get("status", "PENDING"), "reason": item.get("reason"),
+                            "evidence": item.get("generated_files") or item.get("source_url") or item.get("reason")})
         evidence = item.get("generated_files") or item.get("reason") or item.get("source_url") or ""
         record = {**previous, **item, "domain": domain, "attempts": attempts, "status": status,
+                  "final_status": "READY" if success else ("STALLED" if status == "STALLED" else None),
+                  "strategy_ids": strategies + [strategy_id], "attempt_log": attempt_log,
                   "evidence": evidence, "last_attempt_at": now()}
         state["shops"][domain] = record
-        if status == "FROZEN":
+        if status == "STALLED":
             directory = frozen_root / slug(domain)
             directory.mkdir(parents=True, exist_ok=True)
             (directory / "status.json").write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -72,10 +94,12 @@ def main() -> int:
     parser.add_argument("--state", type=Path, required=True)
     parser.add_argument("--frozen-root", type=Path, required=True)
     parser.add_argument("--max-attempts", type=int, default=3)
+    parser.add_argument("--strategy-id", default="collector-default")
     args = parser.parse_args()
     if not 1 <= args.max_attempts <= 3:
         parser.error("max-attempts must be between 1 and 3")
-    state = update(args.result, args.state, args.frozen_root, max_attempts=args.max_attempts)
+    state = update(args.result, args.state, args.frozen_root, max_attempts=args.max_attempts,
+                   strategy_id=args.strategy_id)
     print(f"Updated lifecycle state for {len(state['shops'])} shops")
     return 0
 
