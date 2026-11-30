@@ -1,56 +1,62 @@
 {
-  "fingerprint": "26bfad778386cda687c17634201f577671454bfa5ebedd0bbe731bf0f1c8492f",
+  "fingerprint": "ab597f4727e71e4d26dda159a633127d953bc6aea7552ac96782988aea91828e",
   "domain": "beatlabusa.com",
-  "batch": 19,
+  "batch": 49,
   "repair_attempts": 3,
   "repair_modes": [],
   "admitted": false,
   "status": "FROZEN",
-  "run_id": "41175596255",
-  "updated_at": "2026-10-31T06:12:06.124533+00:00",
+  "run_id": "46331637717",
+  "updated_at": "2026-11-30T00:54:18.971143+00:00",
   "evidence": {
     "domain": "beatlabusa.com",
     "route": "https://beatlabusa.com/products.json?limit=20&page=1",
-    "observed_at": "2026-10-31T06:12:05.784215+00:00",
-    "requests": [
-      {
-        "url": "https://beatlabusa.com/products.json?limit=20&page=1",
-        "sha256": "3081c89ae64ab7ad1cacb116bf83873f898b165046720315302a094748dbe2be"
-      }
-    ],
+    "observed_at": "2026-11-30T00:54:18.971093+00:00",
+    "requests": [],
     "listing_records": 0,
     "detail_checked": 0,
     "valid_eans": 0,
     "details": [],
     "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
     "status": "REVIEW",
-    "reason": "no_new_vinyl_records",
+    "reason": "market_eligibility_unknown_review",
     "error_type": "CollectionBlocked"
   },
   "history": [
     {
-      "batch": 16,
+      "batch": 46,
       "status": "REVIEW",
-      "reason": "no_new_vinyl_records",
-      "run_id": "40642431631"
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "45919046863"
     },
     {
-      "batch": 17,
+      "batch": 47,
       "status": "REVIEW",
-      "reason": "no_new_vinyl_records",
-      "run_id": "40828686930"
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46089824251"
     },
     {
-      "batch": 18,
+      "batch": 48,
       "status": "REVIEW",
-      "reason": "no_new_vinyl_records",
-      "run_id": "41013449724"
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46208518907"
     },
     {
-      "batch": 19,
+      "batch": 49,
       "status": "FROZEN",
-      "reason": "no_new_vinyl_records",
-      "run_id": "41175596255"
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46331637717"
     }
   ]
 }
