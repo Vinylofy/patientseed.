@@ -88,7 +88,7 @@ Maximale beoordelingspogingen: 3
 | angry-mom-records.com | 133 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | angryyoungandpoor.com | 134 | 2 | SCRAPER_BUILT_TESTED | source-recovery | — | — | — | ['angryyoungandpoor_com.py', 'angryyoungandpoor_com.json'] |
 | animalrecordsevanston.com | 135 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
-| annielauries.net | 137 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
+| annielauries.net | 137 | 3 | STALLED | source-recovery, route-expansion | — | — | — | alternate public catalog route not proven |
 | antidoterecords.com | 139 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | antique78rpm.com | 140 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | duncansvilleantiquedepot.com | 141 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |

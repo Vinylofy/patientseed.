@@ -1,0 +1,87 @@
+{
+  "row": 137,
+  "name": "Annie Laurie's",
+  "domain": "annielauries.net",
+  "status": "STALLED",
+  "gate": "catalog_route",
+  "reason": "alternate public catalog route not proven",
+  "source_url": "https://annielauries.net/",
+  "attempts": 3,
+  "evidence": "alternate public catalog route not proven",
+  "last_attempt_at": "2026-11-30T09:35:55+00:00",
+  "platform": "unknown",
+  "method_candidates": [
+    {
+      "platform": "shopify",
+      "route": "https://annielauries.net/products.json?limit=20&page=1",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "JSONDecodeError"
+    },
+    {
+      "platform": "shopify",
+      "route": "https://annielauries.net/collections/all/products.json?limit=20&page=1",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "JSONDecodeError"
+    },
+    {
+      "platform": "woocommerce",
+      "route": "https://annielauries.net/wp-json/wc/store/v1/products?per_page=20&page=1",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "JSONDecodeError"
+    },
+    {
+      "platform": "squarespace",
+      "route": "https://annielauries.net/api/0.1/collections/products?format=json",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "JSONDecodeError"
+    },
+    {
+      "platform": "squarespace",
+      "route": "https://annielauries.net/api/0.1/collections/all/products?format=json",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "JSONDecodeError"
+    },
+    {
+      "platform": "bigcommerce",
+      "route": "https://annielauries.net/api/storefront/products?limit=20&offset=0",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "JSONDecodeError"
+    },
+    {
+      "platform": "bigcommerce",
+      "route": "https://annielauries.net/api/storefront/products?limit=20",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "JSONDecodeError"
+    }
+  ],
+  "final_status": "STALLED",
+  "strategy_ids": [
+    "source-recovery",
+    "route-expansion"
+  ],
+  "attempt_log": [
+    {
+      "attempt": 2,
+      "strategy_id": "source-recovery",
+      "observed_at": "2026-11-30T03:46:18+00:00",
+      "status": "ROUTE_REVIEW",
+      "reason": "no public catalog route passed an adapter contract",
+      "evidence": "no public catalog route passed an adapter contract"
+    },
+    {
+      "attempt": 3,
+      "strategy_id": "route-expansion",
+      "observed_at": "2026-11-30T09:35:55+00:00",
+      "status": "DETAIL_GATE_BLOCKED",
+      "reason": "alternate public catalog route not proven",
+      "evidence": "alternate public catalog route not proven"
+    }
+  ]
+}
