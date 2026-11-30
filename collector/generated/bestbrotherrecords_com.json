@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "domain": "bestbrotherrecords.com",
+  "platform": "woocommerce",
+  "adapter_class": "WooCommerceNewVinylAdapter",
+  "catalog_route": "https://bestbrotherrecords.com/wp-json/wc/store/v1/products?per_page=20&page=1",
+  "discovery_method": {
+    "platform": "woocommerce",
+    "route": "https://bestbrotherrecords.com/wp-json/wc/store/v1/products?per_page=20&page=1",
+    "score": 25,
+    "selection": "highest_bounded_adapter_score"
+  },
+  "method_candidates": [
+    {
+      "platform": "woocommerce",
+      "route": "https://bestbrotherrecords.com/wp-json/wc/store/v1/products?per_page=20&page=1",
+      "score": 25,
+      "products_seen": 11,
+      "accepted": 2,
+      "excluded": 9,
+      "status": "ADAPTER_PARSED"
+    },
+    {
+      "platform": "shopify",
+      "route": "https://bestbrotherrecords.com/products.json?limit=20&page=1",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "shopify",
+      "route": "https://bestbrotherrecords.com/collections/all/products.json?limit=20&page=1",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "squarespace",
+      "route": "https://bestbrotherrecords.com/api/0.1/collections/products?format=json",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "squarespace",
+      "route": "https://bestbrotherrecords.com/api/0.1/collections/all/products?format=json",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "bigcommerce",
+      "route": "https://bestbrotherrecords.com/api/storefront/products?limit=20&offset=0",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "bigcommerce",
+      "route": "https://bestbrotherrecords.com/api/storefront/products?limit=20",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    }
+  ],
+  "listing_sample": 2,
+  "detail_checked": 2,
+  "detail_gtin_valid": 0,
+  "currency": null,
+  "currency_source": null,
+  "currency_source_url": null,
+  "country": null,
+  "country_source": null,
+  "shipping_countries": null,
+  "shipping_source": null,
+  "shipping_status": null,
+  "target_markets": [
+    "NL"
+  ],
+  "release_status": "SCRAPER_BUILT_TESTED"
+}
