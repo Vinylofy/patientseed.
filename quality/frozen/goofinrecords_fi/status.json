@@ -1,0 +1,125 @@
+{
+  "fingerprint": "f7dd1ca38c301bdd86d0180a3d6a38f7668fac7a512f38ba6f041d6ef8921f54",
+  "domain": "goofinrecords.fi",
+  "batch": 49,
+  "repair_attempts": 3,
+  "repair_modes": [
+    "ean"
+  ],
+  "admitted": true,
+  "status": "FROZEN",
+  "run_id": "46331637717",
+  "updated_at": "2026-11-30T00:54:18.894958+00:00",
+  "evidence": {
+    "domain": "goofinrecords.fi",
+    "route": "https://goofinrecords.fi/collections/all/products.json?limit=20&page=1",
+    "observed_at": "2026-11-30T00:54:18.894906+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 41,
+      "status": "APPROVED",
+      "reason": null,
+      "run_id": "44997810130"
+    },
+    {
+      "batch": 47,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46089824251"
+    },
+    {
+      "batch": 48,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46208518907"
+    },
+    {
+      "batch": 49,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46331637717"
+    }
+  ],
+  "admission_evidence": {
+    "domain": "goofinrecords.fi",
+    "route": "https://goofinrecords.fi/products.json?limit=20&page=1",
+    "observed_at": "2026-11-22T07:21:42.663944+00:00",
+    "requests": [
+      {
+        "url": "https://goofinrecords.fi/products.json?limit=20&page=1",
+        "sha256": "96a72920451052e9d5f682b8dcf9ef4957be3fa7590adce4a81d992a608a6f7b"
+      },
+      {
+        "url": "https://goofinrecords.fi/products/dave-lindholm-huoneet-6-14-lp?variant=68142364721437",
+        "sha256": "1669a877ca362b9d204f571c2e6c29580b5c7d5e997514eea61798165f453448"
+      },
+      {
+        "url": "https://goofinrecords.fi/products/griefton-sons-don-t-call-me-a-cowboy?variant=68067922051357",
+        "sha256": "58b197e13f2c0ee368b8a19434b19c3e7ac859f02fe21076605ad60f5705bc85"
+      },
+      {
+        "url": "https://goofinrecords.fi/products/the-flawless-ms-drake?variant=68062444224797",
+        "sha256": "75fe45e4d736dbd5034af0bf71337917e5f723d8cf93218d9c8f7065a55aada1"
+      }
+    ],
+    "listing_records": 3,
+    "detail_checked": 3,
+    "valid_eans": 2,
+    "details": [
+      {
+        "url": "https://goofinrecords.fi/products/dave-lindholm-huoneet-6-14-lp?variant=68142364721437",
+        "price": "20.00",
+        "currency": "EUR",
+        "ean": null,
+        "condition": "new"
+      },
+      {
+        "url": "https://goofinrecords.fi/products/griefton-sons-don-t-call-me-a-cowboy?variant=68067922051357",
+        "price": "27.00",
+        "currency": "EUR",
+        "ean": "06417138723918",
+        "condition": "new"
+      },
+      {
+        "url": "https://goofinrecords.fi/products/the-flawless-ms-drake?variant=68062444224797",
+        "price": "40.00",
+        "currency": "EUR",
+        "ean": "00709388054543",
+        "condition": "new"
+      }
+    ],
+    "database_write": false,
+    "price_quality": {
+      "status": "pass",
+      "flags": [],
+      "records_checked": 3,
+      "unique_prices": 3,
+      "shipping_hits": 0,
+      "currencies": [
+        "EUR"
+      ]
+    },
+    "status": "APPROVED"
+  }
+}
