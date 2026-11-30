@@ -1,12 +1,26 @@
 {
-  "row": 3334,
-  "name": "Discogs",
+  "row": 123,
+  "name": "Analog Underground",
   "domain": "discogs.com",
-  "status": "FROZEN",
+  "status": "STALLED",
   "gate": "identity",
-  "reason": "SHARED_PLATFORM",
+  "reason": "HTTP_403",
   "source_url": "https://discogs.com/",
-  "attempts": 28,
-  "evidence": "SHARED_PLATFORM",
-  "last_attempt_at": "2026-10-25T22:14:04+00:00"
+  "attempts": 29,
+  "evidence": "HTTP_403",
+  "last_attempt_at": "2026-11-30T03:46:18+00:00",
+  "final_status": "STALLED",
+  "strategy_ids": [
+    "source-recovery"
+  ],
+  "attempt_log": [
+    {
+      "attempt": 29,
+      "strategy_id": "source-recovery",
+      "observed_at": "2026-11-30T03:46:18+00:00",
+      "status": "SOURCE_BLOCKED",
+      "reason": "HTTP_403",
+      "evidence": "https://discogs.com/"
+    }
+  ]
 }
