@@ -1,56 +1,62 @@
 {
-  "fingerprint": "fc99c01cd7a2353b50cf16da0f9c481acaeb0a9c9ef16b465e82f4d55fd5b0e7",
+  "fingerprint": "a3a0e6561305a965dcdc67386a445d1996bc945209776f14b82883a80a8f4a7a",
   "domain": "afkbooksandrecords.com",
-  "batch": 35,
+  "batch": 49,
   "repair_attempts": 3,
   "repair_modes": [],
   "admitted": false,
   "status": "FROZEN",
-  "run_id": "43821932807",
-  "updated_at": "2026-11-16T07:10:44.372836+00:00",
+  "run_id": "46331637717",
+  "updated_at": "2026-11-30T00:54:18.931544+00:00",
   "evidence": {
     "domain": "afkbooksandrecords.com",
     "route": "https://afkbooksandrecords.com/products.json?limit=20&page=1",
-    "observed_at": "2026-11-16T07:10:44.197137+00:00",
-    "requests": [
-      {
-        "url": "https://afkbooksandrecords.com/products.json?limit=20&page=1",
-        "sha256": "a0c8b9dec8da3d0d3b23e3159e3c5d78c70fd1af0eccfc2f1583ea79870f78c8"
-      }
-    ],
+    "observed_at": "2026-11-30T00:54:18.931492+00:00",
+    "requests": [],
     "listing_records": 0,
     "detail_checked": 0,
     "valid_eans": 0,
     "details": [],
     "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
     "status": "REVIEW",
-    "reason": "no_new_vinyl_records",
+    "reason": "market_eligibility_unknown_review",
     "error_type": "CollectionBlocked"
   },
   "history": [
     {
-      "batch": 32,
+      "batch": 46,
       "status": "REVIEW",
-      "reason": "no_new_vinyl_records",
-      "run_id": "43383561391"
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "45919046863"
     },
     {
-      "batch": 33,
+      "batch": 47,
       "status": "REVIEW",
-      "reason": "no_new_vinyl_records",
-      "run_id": "43568700727"
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46089824251"
     },
     {
-      "batch": 34,
+      "batch": 48,
       "status": "REVIEW",
-      "reason": "no_new_vinyl_records",
-      "run_id": "43688290417"
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46208518907"
     },
     {
-      "batch": 35,
+      "batch": 49,
       "status": "FROZEN",
-      "reason": "no_new_vinyl_records",
-      "run_id": "43821932807"
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46331637717"
     }
   ]
 }
