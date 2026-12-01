@@ -588,9 +588,9 @@ Maximale beoordelingspogingen: 3
 | floweringspikes.com | 948 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | flyvintageandvinyl.com | 949 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | flyingpigmusic.com | 950 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| folkartsrarerecords.com | 952 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| folkartsrarerecords.com | 952 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | folklore-napa.com | 953 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| footworkrecords.com | 954 | 1 | SOURCE_BLOCKED | — | — | — | — | Response size limit |
+| footworkrecords.com | 954 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
 | footlight.com | 955 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | fortherecordnyc.com | 957 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['fortherecordnyc_com.py', 'fortherecordnyc_com.json'] |
 | fortherecordonline.com | 958 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
@@ -598,9 +598,9 @@ Maximale beoordelingspogingen: 3
 | foreverchangesrecords.com | 961 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | foreveryoungrecords.com | 962 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | fortwaltonvintagerecords.com | 964 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| foundinfortuna.com | 965 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| foundinfortuna.com | 965 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | found-sound-records.com | 967 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| foundationrecordsfl.com | 968 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| foundationrecordsfl.com | 968 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | fountainrecordsslc.com | 969 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | shopsatmarsbeads.com | 970 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['shopsatmarsbeads_com.py', 'shopsatmarsbeads_com.json'] |
 | frankiesrecords.com | 973 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['frankiesrecords_com.py', 'frankiesrecords_com.json'] |
@@ -610,20 +610,20 @@ Maximale beoordelingspogingen: 3
 | frenchtownrecords.com | 978 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | freshproducerecords.com | 980 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['freshproducerecords_com.py', 'freshproducerecords_com.json'] |
 | freshtopiava.com | 981 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| friedmanfound.com | 982 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| friedmanfound.com | 982 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | friendsofsoundrecords.com | 983 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | frightmarecollectibles.com | 985 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | fringerecords.com | 986 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | frontierautomuseum.com | 990 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | frugalmusebooks.com | 991 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | fruitflyrecords.com | 992 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| fullcirclerecordshop.com | 993 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| fullcirclerecordshop.com | 993 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | fullcontactrocknroll.com | 994 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | fullhausrecords.com | 995 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['fullhausrecords_com.py', 'fullhausrecords_com.json'] |
 | thefullmoonrecords.com | 996 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| fulleryon70records.com | 998 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| fungusbooks.com | 999 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
-| funkfreaks.com | 1000 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| fulleryon70records.com | 998 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| fungusbooks.com | 999 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_429 |
+| funkfreaks.com | 1000 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | funkyfindsvintage.com | 1003 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | funkygrandpastudios.com | 1004 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | funkytowncomicsvinyl.com | 1006 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -635,14 +635,14 @@ Maximale beoordelingspogingen: 3
 | galleryofsound.com | 1017 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | gogamexchange.com | 1019 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | game-xplosion.company.site | 1020 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| games4lessfl.com | 1021 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| games4lessfl.com | 1021 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | garagesalevintage.com | 1022 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | generationrecords.com | 1027 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | theoriginalgeorgessongshop.com | 1031 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | georgetownrecords.net | 1032 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | gerosarecords.com | 1033 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | gethip.com | 1034 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| grwmdallas.com | 1035 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| grwmdallas.com | 1035 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | provosvintagegroove.com | 1036 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['provosvintagegroove_com.py', 'provosvintagegroove_com.json'] |
 | giganticrecordskc.com | 1038 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | gimmegimmerecords.com | 1039 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |

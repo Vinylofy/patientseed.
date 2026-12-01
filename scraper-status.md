@@ -8,9 +8,9 @@ Een bronproef is geen volledig gebouwde scraper. EAN-cijfers zijn alleen kleine 
 
 - ADAPTER_TESTED: 379
 - DETAIL_GATE_BLOCKED: 102
-- ROUTE_REVIEW: 1974
+- ROUTE_REVIEW: 1976
 - SCRAPER_BUILT_TESTED: 530
-- SOURCE_BLOCKED: 856
+- SOURCE_BLOCKED: 854
 - SOURCE_REVIEW: 1261
 
 ## Brongroepen
@@ -121,7 +121,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 88 | 10 | 85 | Alamo Records & Sheet Music |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 89 | 10 | 86 | Albatross Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 90 |  | 87 | AlbumAddict | albumaddict.com | unknown | DETAIL_GATE_BLOCKED |  | — | detailroute of catalogus opnieuw beoordelen: supported public catalog route not proven |
-| 91 |  | 88 | Algonquin Records | algonquinrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 91 |  | 88 | Algonquin Records | algonquinrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 92 |  | 89 | Alien Records | alienrecordsotr.com | unknown | DETAIL_GATE_BLOCKED |  | — | detailroute of catalogus opnieuw beoordelen: supported public catalog route not proven |
 | 93 |  | 90 | Alison's Record Shop | alisonsrecordshop.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 94 | 10 | 91 | All About Records | ebay.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -812,7 +812,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 779 | 16 | 786 | Dumb Records; Dumber Records | dumbrecs.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 780 |  | 787 | Duncanville Bookstore | duncanvillebookstore.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 781 | 16 | 788 | Dusky Grouse Coffee | duskygrousecoffee.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 782 |  | 789 | Dusty Groove | dustygroove.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 782 |  | 789 | Dusty Groove | dustygroove.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 783 | 16 | 790 | Dyno Records | dynorecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 784 | 16 | 791 | Eagle Valley Music & Comics | eaglevail.org | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 785 | 16 | 792 | Ear Candy Music | earcandymusic.biz | bigcommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -975,9 +975,9 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 942 | 17 | 949 | Fly Vintage & Vinyl | flyvintageandvinyl.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 943 | 17 | 950 | Flying Pig Music | flyingpigmusic.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 944 | 17 | 951 | FM MUSIC Vintage Sounds |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 945 | 17 | 952 | Folk Arts Rare Records | folkartsrarerecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 945 |  | 952 | Folk Arts Rare Records | folkartsrarerecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 946 | 17 | 953 | Folklore Records+Drinks+Food | folklore-napa.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 947 | 17 | 954 | Foot Work - Record Store & Bar 21+ | footworkrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
+| 947 |  | 954 | Foot Work - Record Store & Bar 21+ | footworkrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 948 | 17 | 955 | Footlight records | footlight.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 949 | 17 | 956 | For The Record |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 950 | 17 | 957 | For The Record | fortherecordnyc.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
@@ -988,10 +988,10 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 955 | 17 | 962 | Forever Young Records | foreveryoungrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 956 | 17 | 963 | ForeverMore Record Bus |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 957 | 17 | 964 | Fort Walton Vintage Records | fortwaltonvintagerecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 958 | 17 | 965 | Found in Fortuna \| Thrift Store & Estate Sale Liquidator | foundinfortuna.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 958 |  | 965 | Found in Fortuna \| Thrift Store & Estate Sale Liquidator | foundinfortuna.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 959 | 17 | 966 | Found Sound | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 960 | 18 | 967 | Found Sound Records | found-sound-records.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 961 | 18 | 968 | Foundation | foundationrecordsfl.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 961 |  | 968 | Foundation | foundationrecordsfl.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 962 | 18 | 969 | FOUNTAIN Records | fountainrecordsslc.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 963 | 18 | 970 | Fourth Rock Records in the Shops at Mars Beads | shopsatmarsbeads.com | shopify | SCRAPER_BUILT_TESTED | 1 | 0/1 geldig | private QA en marktgate beoordelen |
 | 964 | 18 | 971 | Fox Music Company |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
@@ -1005,7 +1005,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 972 | 18 | 979 | Fresh 2 Retro |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 973 | 18 | 980 | Fresh Produce Records | freshproducerecords.com | shopify | SCRAPER_BUILT_TESTED | 13 | 0/2 geldig | private QA en marktgate beoordelen |
 | 974 | 18 | 981 | Freshtopia | freshtopiava.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 975 | 18 | 982 | Friedman Found | friedmanfound.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 975 |  | 982 | Friedman Found | friedmanfound.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 976 | 18 | 983 | Friends Of Sound Beacon Hill ( Buy Sell Trade); Friends Of Sound King William | friendsofsoundrecords.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 977 | 18 | 984 | Friends Of Sound Records Eureka |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 978 | 18 | 985 | Frightmare Collectibles | frightmarecollectibles.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
@@ -1016,14 +1016,14 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 983 | 18 | 990 | Frontier Auto Museum & Cafe | frontierautomuseum.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 984 | 18 | 991 | Frugal Muse Books, Music and Video | frugalmusebooks.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 985 | 18 | 992 | Fruit Fly Records | fruitflyrecords.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 986 | 18 | 993 | Full Circle Record Shop | fullcirclerecordshop.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 986 |  | 993 | Full Circle Record Shop | fullcirclerecordshop.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 987 | 18 | 994 | Full Contact Rock N Roll | fullcontactrocknroll.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 988 | 18 | 995 | Full Haus Records | fullhausrecords.com | shopify | SCRAPER_BUILT_TESTED | 6 | 0/2 geldig | private QA en marktgate beoordelen |
 | 989 | 18 | 996 | Full Moon Records | thefullmoonrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 990 | 18 | 997 | Full Score Music |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 991 | 18 | 998 | Fullerton70Records | fulleryon70records.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 992 | 18 | 999 | Fungus Books & Records | fungusbooks.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
-| 993 | 18 | 1000 | Funk Freak Store | funkfreaks.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 991 |  | 998 | Fullerton70Records | fulleryon70records.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 992 |  | 999 | Fungus Books & Records | fungusbooks.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_429 |
+| 993 |  | 1000 | Funk Freak Store | funkfreaks.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 994 | 18 | 1001 | Funk Zone Records | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 995 | 18 | 1002 | Funkadelphia Record Distribution | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 996 | 18 | 1003 | Funky Finds Vintage & Retro | funkyfindsvintage.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -1044,7 +1044,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 1011 | 18 | 1018 | Game Heads & Vinyl Junkies | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 1012 | 18 | 1019 | Game X Change | gogamexchange.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1013 | 18 | 1020 | Game-Xplosion TOP CA$H for Video Games, Music & Pokemon! All POKEMON on SALE! | game-xplosion.company.site | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 1014 | 18 | 1021 | Games 4 Less | games4lessfl.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 1014 |  | 1021 | Games 4 Less | games4lessfl.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 1015 | 18 | 1022 | Garage Sale Vintage | garagesalevintage.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1016 | 18 | 1023 | Garebalzi's Cds |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 1017 | 18 | 1024 | Garnick's | m.facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -1058,7 +1058,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 1025 | 18 | 1032 | Georgetown Records | georgetownrecords.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1026 | 18 | 1033 | Gerosa Records | gerosarecords.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 1027 | 18 | 1034 | Get Hip Records | gethip.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 1028 | 18 | 1035 | Get Records With Me | grwmdallas.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 1028 |  | 1035 | Get Records With Me | grwmdallas.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 1029 | 18 | 1036 | Get Thrifty / Provo's Vintage Groove; Provo's Vintage Groove | provosvintagegroove.com | shopify | SCRAPER_BUILT_TESTED | 18 | 0/2 geldig | private QA en marktgate beoordelen |
 | 1030 | 18 | 1037 | Ghost of Eastside Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 1031 | 18 | 1038 | Gigantic Records | giganticrecordskc.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
