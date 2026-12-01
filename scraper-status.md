@@ -5355,7 +5355,7 @@ Prijs en valuta zijn vergeleken met dezelfde productvariant; EANs zijn checksumg
 | loafersvinyl.co.uk | 50 | REVIEW | 2 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
 | loudpizza.com | 25 | FROZEN | 3 | 0 | 0/0 | NOT_RUN | NOT_RUN | no_new_vinyl_records |
 | lovemusicglasgow.com | 50 | REVIEW | 2 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
-| lovepeoplerecords.com | 4 | APPROVED | 0 | 12 | 3/3 | ACTIVE | ACTIVE | run 39548302912 |
+| lovepeoplerecords.com | 4 | APPROVED | 0 | 12 | 3/3 | ACTIVE (run 46561789385) | ACTIVE | run 39548302912 |
 | lucarecords.ie | 50 | REVIEW | 2 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
 | lulorecords.com | 25 | FROZEN | 3 | 0 | 0/0 | NOT_RUN | NOT_RUN | no_new_vinyl_records |
 | lunarecordshop.com | 4 | APPROVED | 0 | 17 | 3/3 | ACTIVE | ACTIVE | run 39548302912 |
