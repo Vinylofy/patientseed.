@@ -1,0 +1,64 @@
+{
+  "fingerprint": "867571bc175f614ba3922b2665153b9ddad0608ce066d58344e5070e193503d5",
+  "domain": "arcskate.com",
+  "batch": 50,
+  "repair_attempts": 3,
+  "repair_modes": [
+    "ean"
+  ],
+  "admitted": true,
+  "status": "FROZEN",
+  "run_id": "46550931022",
+  "updated_at": "2026-12-01T01:08:38.855642+00:00",
+  "evidence": {
+    "domain": "arcskate.com",
+    "route": "https://arcskate.com/collections/all/products.json?limit=20&page=1",
+    "observed_at": "2026-12-01T01:08:38.855456+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 1,
+      "status": "APPROVED",
+      "reason": null,
+      "run_id": "39155794450"
+    },
+    {
+      "batch": 48,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46208518907"
+    },
+    {
+      "batch": 49,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46331637717"
+    },
+    {
+      "batch": 50,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46550931022"
+    }
+  ]
+}
