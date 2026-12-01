@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-11-12T07:38:32.263614+00:00",
   "domain": "skeletunesrecords.com",
-  "last_run_id": "46215665780",
-  "observed_at": "2026-11-29T02:28:05.605100+00:00",
-  "records": 17,
+  "last_run_id": "46561789385",
+  "observed_at": "2026-12-01T02:35:24.488596+00:00",
+  "records": 16,
   "ean_records": 0,
   "reason": null,
-  "updated_at": "2026-11-29T02:28:06+00:00"
+  "updated_at": "2026-12-01T02:35:25+00:00"
 }
