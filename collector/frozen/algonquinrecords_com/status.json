@@ -1,0 +1,88 @@
+{
+  "row": 88,
+  "name": "Algonquin Records",
+  "domain": "algonquinrecords.com",
+  "status": "STALLED",
+  "gate": "catalog_route",
+  "reason": "alternate public catalog route not proven",
+  "source_url": "https://algonquinrecords.com/",
+  "attempts": 3,
+  "evidence": "alternate public catalog route not proven",
+  "last_attempt_at": "2026-12-01T09:39:06+00:00",
+  "final_status": "STALLED",
+  "strategy_ids": [
+    "source-recovery",
+    "route-expansion"
+  ],
+  "attempt_log": [
+    {
+      "attempt": 2,
+      "strategy_id": "source-recovery",
+      "observed_at": "2026-11-30T03:46:18+00:00",
+      "status": "SOURCE_BLOCKED",
+      "reason": "URLError",
+      "evidence": "https://algonquinrecords.com/"
+    },
+    {
+      "attempt": 3,
+      "strategy_id": "route-expansion",
+      "observed_at": "2026-12-01T09:39:06+00:00",
+      "status": "DETAIL_GATE_BLOCKED",
+      "reason": "alternate public catalog route not proven",
+      "evidence": "alternate public catalog route not proven"
+    }
+  ],
+  "platform": "unknown",
+  "method_candidates": [
+    {
+      "platform": "shopify",
+      "route": "https://algonquinrecords.com/products.json?limit=20&page=1",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "shopify",
+      "route": "https://algonquinrecords.com/collections/all/products.json?limit=20&page=1",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "woocommerce",
+      "route": "https://algonquinrecords.com/wp-json/wc/store/v1/products?per_page=20&page=1",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "squarespace",
+      "route": "https://algonquinrecords.com/api/0.1/collections/products?format=json",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "squarespace",
+      "route": "https://algonquinrecords.com/api/0.1/collections/all/products?format=json",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "bigcommerce",
+      "route": "https://algonquinrecords.com/api/storefront/products?limit=20&offset=0",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    },
+    {
+      "platform": "bigcommerce",
+      "route": "https://algonquinrecords.com/api/storefront/products?limit=20",
+      "score": 0,
+      "status": "ROUTE_REJECTED",
+      "reason": "HTTP_404"
+    }
+  ],
+  "duplicate_strategy": "source-recovery"
+}

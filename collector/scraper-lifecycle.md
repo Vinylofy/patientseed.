@@ -51,7 +51,7 @@ Maximale beoordelingspogingen: 3
 | ags.earth | 81 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['ags_earth.py', 'ags_earth.json'] |
 | aladdinsantiquesandrecords.com | 83 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | albumaddict.com | 87 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
-| algonquinrecords.com | 88 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| algonquinrecords.com | 88 | 3 | STALLED | source-recovery, route-expansion | — | — | — | alternate public catalog route not proven |
 | alienrecordsotr.com | 89 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | alisonsrecordshop.com | 90 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | alldayrecords.com | 92 | 2 | SCRAPER_BUILT_TESTED | — | — | — | — | ['alldayrecords_com.py', 'alldayrecords_com.json'] |
