@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-26T05:12:47.079099+00:00",
   "domain": "trustyspot.com",
-  "last_run_id": "46215665780",
-  "observed_at": "2026-11-29T02:29:03.051029+00:00",
+  "last_run_id": "46561789385",
+  "observed_at": "2026-12-01T02:36:13.288998+00:00",
   "records": 19,
   "ean_records": 0,
   "reason": null,
-  "updated_at": "2026-11-29T02:29:05+00:00"
+  "updated_at": "2026-12-01T02:36:14+00:00"
 }
