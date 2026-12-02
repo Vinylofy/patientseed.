@@ -1,0 +1,62 @@
+{
+  "fingerprint": "9cbbb7d4de762ef77f73038c69bff517e0047ec66eec46667f988817dc0a6f22",
+  "domain": "goodrecordstogo.com",
+  "batch": 51,
+  "repair_attempts": 3,
+  "repair_modes": [],
+  "admitted": false,
+  "status": "FROZEN",
+  "run_id": "46979874334",
+  "updated_at": "2026-12-02T21:57:28.806513+00:00",
+  "evidence": {
+    "domain": "goodrecordstogo.com",
+    "route": "https://goodrecordstogo.com/products.json?limit=20&page=1",
+    "observed_at": "2026-12-02T21:57:28.806472+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 41,
+      "status": "REVIEW",
+      "reason": "detail_price_currency_not_proven_or_mismatch",
+      "run_id": "44997810130"
+    },
+    {
+      "batch": 49,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46331637717"
+    },
+    {
+      "batch": 50,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46550931022"
+    },
+    {
+      "batch": 51,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46979874334"
+    }
+  ]
+}
