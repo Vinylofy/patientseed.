@@ -1,0 +1,62 @@
+{
+  "fingerprint": "ab40c09247ee09ff287897a46c70e7ab26ffd8407f4a5ffb6a1239d9a1c21492",
+  "domain": "hificabinetcompany.com",
+  "batch": 51,
+  "repair_attempts": 3,
+  "repair_modes": [],
+  "admitted": false,
+  "status": "FROZEN",
+  "run_id": "46979874334",
+  "updated_at": "2026-12-02T21:57:29.314063+00:00",
+  "evidence": {
+    "domain": "hificabinetcompany.com",
+    "route": "https://hificabinetcompany.com/collections/all/products.json?limit=20&page=1",
+    "observed_at": "2026-12-02T21:57:29.314016+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 42,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "45135850149"
+    },
+    {
+      "batch": 49,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46331637717"
+    },
+    {
+      "batch": 50,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46550931022"
+    },
+    {
+      "batch": 51,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46979874334"
+    }
+  ]
+}
