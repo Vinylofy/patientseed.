@@ -1,16 +1,16 @@
 {
-  "status": "ACTIVE",
-  "consecutive_failures": 0,
+  "status": "INCIDENT",
+  "consecutive_failures": 1,
   "repair_attempts": 0,
   "last_known_good": "2026-10-24T04:57:52.805335+00:00",
   "last_good_run_id": "40064351096",
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-24T04:57:52.805339+00:00",
   "domain": "soldoutvinylrecords.com",
-  "last_run_id": "46569414229",
-  "observed_at": "2026-12-01T03:38:51.616408+00:00",
-  "records": 20,
-  "ean_records": 20,
-  "reason": null,
-  "updated_at": "2026-12-01T03:39:12+00:00"
+  "last_run_id": "47019443806",
+  "observed_at": "2026-12-03T02:29:36.466022+00:00",
+  "records": 0,
+  "ean_records": 0,
+  "reason": "bounded_worker_quality_failed",
+  "updated_at": "2026-12-03T02:29:36+00:00"
 }
