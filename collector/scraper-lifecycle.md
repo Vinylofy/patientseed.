@@ -646,7 +646,7 @@ Maximale beoordelingspogingen: 3
 | provosvintagegroove.com | 1036 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['provosvintagegroove_com.py', 'provosvintagegroove_com.json'] |
 | giganticrecordskc.com | 1038 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | gimmegimmerecords.com | 1039 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| gneisssounds.com | 1043 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| gneisssounds.com | 1043 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | gorecordsspokane.com | 1044 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | goblinsharkemporium.com | 1047 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | goingundergroundrecords.com | 1048 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['goingundergroundrecords_com.py', 'goingundergroundrecords_com.json'] |
@@ -668,7 +668,7 @@ Maximale beoordelingspogingen: 3
 | grailsonchapel.com | 1070 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | gramaphonerecords.com | 1071 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['gramaphonerecords_com.py', 'gramaphonerecords_com.json'] |
 | grandaverecords.com | 1072 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| psychic-hotline.net | 1074 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| psychic-hotline.net | 1074 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
 | grandrapidsvinyl.com | 1075 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
 | clumsyorc.com | 1076 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | grandaddyrecords.com | 1077 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |

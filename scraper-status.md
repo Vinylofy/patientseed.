@@ -8,9 +8,9 @@ Een bronproef is geen volledig gebouwde scraper. EAN-cijfers zijn alleen kleine 
 
 - ADAPTER_TESTED: 379
 - DETAIL_GATE_BLOCKED: 104
-- ROUTE_REVIEW: 1975
+- ROUTE_REVIEW: 1976
 - SCRAPER_BUILT_TESTED: 529
-- SOURCE_BLOCKED: 854
+- SOURCE_BLOCKED: 853
 - SOURCE_REVIEW: 1261
 
 ## Brongroepen
@@ -367,7 +367,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 334 | 11 | 341 | Blue Moon Discs |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 335 | 11 | 342 | Blue Moon Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 336 | 11 | 343 | Blue Raven Records | blueravenrecordshop.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 337 |  | 344 | Blue Shark Antiques & Collectibles | bluesharkantiques.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 337 |  | 344 | Blue Shark Antiques & Collectibles | bluesharkantiques.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 338 | 11 | 345 | Blue Village Vinyl Records | bluevillagevinyl.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 339 | 11 | 346 | Blue Vinyl | bluevinylandgifts.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 340 | 11 | 347 | Boardwalk Vintage | shopboardwalkvintage.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
@@ -812,7 +812,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 779 | 16 | 786 | Dumb Records; Dumber Records | dumbrecs.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 780 |  | 787 | Duncanville Bookstore | duncanvillebookstore.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 781 | 16 | 788 | Dusky Grouse Coffee | duskygrousecoffee.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 782 |  | 789 | Dusty Groove | dustygroove.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 782 |  | 789 | Dusty Groove | dustygroove.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 783 | 16 | 790 | Dyno Records | dynorecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 784 | 16 | 791 | Eagle Valley Music & Comics | eaglevail.org | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 785 | 16 | 792 | Ear Candy Music | earcandymusic.biz | bigcommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -1016,7 +1016,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 983 | 18 | 990 | Frontier Auto Museum & Cafe | frontierautomuseum.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 984 | 18 | 991 | Frugal Muse Books, Music and Video | frugalmusebooks.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 985 | 18 | 992 | Fruit Fly Records | fruitflyrecords.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 986 |  | 993 | Full Circle Record Shop | fullcirclerecordshop.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 986 |  | 993 | Full Circle Record Shop | fullcirclerecordshop.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 987 | 18 | 994 | Full Contact Rock N Roll | fullcontactrocknroll.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 988 | 18 | 995 | Full Haus Records | fullhausrecords.com | shopify | SCRAPER_BUILT_TESTED | 6 | 0/2 geldig | private QA en marktgate beoordelen |
 | 989 | 18 | 996 | Full Moon Records | thefullmoonrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -1066,7 +1066,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 1033 | 18 | 1040 | Ginkgo Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 1034 | 18 | 1041 | Glenn's Records | m.facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 1035 | 18 | 1042 | GMQ Collections |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 1036 | 18 | 1043 | Gneiss Sounds | gneisssounds.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 1036 |  | 1043 | Gneiss Sounds | gneisssounds.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 1037 | 18 | 1044 | Go! Records | gorecordsspokane.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1038 | 18 | 1045 | GOAT Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 1039 | 18 | 1046 | Goats Head Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -1097,7 +1097,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 1064 | 19 | 1071 | Gramaphone Records | gramaphonerecords.com | shopify | SCRAPER_BUILT_TESTED | 4 | 0/2 geldig | private QA en marktgate beoordelen |
 | 1065 | 19 | 1072 | Grand Avenue Records | grandaverecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1066 | 19 | 1073 | Grand Emporium Music-Books-Movies |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 1067 | 19 | 1074 | Grand Opening: Psychic Hotline Mailroom Outlet & Newsstand | psychic-hotline.net |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 1067 |  | 1074 | Grand Opening: Psychic Hotline Mailroom Outlet & Newsstand | psychic-hotline.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1068 | 19 | 1075 | Grand Rapids Vinyl | grandrapidsvinyl.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 1069 | 19 | 1076 | Grand Slam Games & Comics | clumsyorc.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 1070 | 19 | 1077 | Grandaddy Records & Vintage | grandaddyrecords.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
