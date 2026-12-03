@@ -1,16 +1,16 @@
 {
-  "status": "ACTIVE",
-  "consecutive_failures": 0,
+  "status": "INCIDENT",
+  "consecutive_failures": 1,
   "repair_attempts": 0,
   "last_known_good": "2026-11-12T07:38:32.263803+00:00",
   "last_good_run_id": "43176655069",
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-11-12T07:38:32.263806+00:00",
   "domain": "skeletunesrecords.com",
-  "last_run_id": "46569414229",
-  "observed_at": "2026-12-01T03:38:56.494414+00:00",
-  "records": 16,
-  "ean_records": 13,
-  "reason": null,
-  "updated_at": "2026-12-01T03:39:13+00:00"
+  "last_run_id": "47019443806",
+  "observed_at": "2026-12-03T02:29:27.089976+00:00",
+  "records": 1,
+  "ean_records": 0,
+  "reason": "bounded_worker_quality_failed",
+  "updated_at": "2026-12-03T02:29:28+00:00"
 }
