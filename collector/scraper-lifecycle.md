@@ -669,7 +669,7 @@ Maximale beoordelingspogingen: 3
 | gramaphonerecords.com | 1071 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['gramaphonerecords_com.py', 'gramaphonerecords_com.json'] |
 | grandaverecords.com | 1072 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | psychic-hotline.net | 1074 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
-| grandrapidsvinyl.com | 1075 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| grandrapidsvinyl.com | 1075 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | clumsyorc.com | 1076 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | grandaddyrecords.com | 1077 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | granitemountainrecords.com | 1079 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -677,11 +677,11 @@ Maximale beoordelingspogingen: 3
 | grapefruitrecordclub.com | 1081 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['grapefruitrecordclub_com.py', 'grapefruitrecordclub_com.json'] |
 | grassrootsmusicstore.com | 1082 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['grassrootsmusicstore_com.py', 'grassrootsmusicstore_com.json'] |
 | gravityrecordsnc.square.site | 1084 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| tuneportals.graycatmusic.com | 1085 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| grayskullvinyl.com | 1086 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| tuneportals.graycatmusic.com | 1085 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| grayskullvinyl.com | 1086 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | graywhaleslc.com | 1087 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| grerecordsandcoffee.com | 1088 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
-| greatcircles.net | 1089 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| grerecordsandcoffee.com | 1088 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
+| greatcircles.net | 1089 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
 | greatesthitsofficial.com | 1091 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['greatesthitsofficial_com.py', 'greatesthitsofficial_com.json'] |
 | ghmusicandbooks.com | 1092 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | greenlightmusickalamazoo.com | 1094 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -691,7 +691,7 @@ Maximale beoordelingspogingen: 3
 | grindsandgroovescafe.com | 1100 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | groovedamagerecords.com | 1103 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | groovedis.com | 1104 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| groovemerchantsf.com | 1106 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_404 |
+| groovemerchantsf.com | 1106 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_404 |
 | grooveland.rocks | 1108 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | groovesrecords.com | 1109 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | groovesriverfalls.com | 1111 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -708,26 +708,26 @@ Maximale beoordelingspogingen: 3
 | halfmoonvinyl.com | 1131 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | hobrf.com | 1132 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | handshakeantiques.com | 1134 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| hansonrecords.net | 1135 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| hansonrecords.net | 1135 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | happydazerecords.com | 1136 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | hardcopiesbg.com | 1139 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | hardy-boys-records-comics.square.site | 1141 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| gamma.app | 1142 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| gamma.app | 1142 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | harvestmusicsalem.com | 1144 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | harvest-records.com | 1145 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | harwichantiquecenter.com | 1146 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | haskinshouserecords.com | 1147 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| hawleyspindepot.com | 1151 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| hawleyspindepot.com | 1151 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | retrorecordsvinyl.com | 1152 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | headlinerecords.com | 1153 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['headlinerecords_com.py', 'headlinerecords_com.json'] |
-| thetaoshum.com | 1154 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
-| headstone-friends.websy.me | 1155 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| thetaoshum.com | 1154 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
+| headstone-friends.websy.me | 1155 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | healingforcerecords.com | 1156 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | heavyheadsrecords.com | 1158 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | hellogoodbyemusic.com | 1159 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | hellorecordsdetroit.com | 1160 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | hellsheadbangers.com | 1161 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| herculesrecords.com | 1163 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| herculesrecords.com | 1163 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
 | hexenduction.com | 1165 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | hexagonrecords.com | 1166 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | heysuburbiarecords.com | 1167 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -739,19 +739,19 @@ Maximale beoordelingspogingen: 3
 | myhiddentracks.com | 1175 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | hideawaymusic.org | 1178 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | hifirecords.org | 1179 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| highfidelitycds.com | 1181 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| highfidelitycds.com | 1181 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | highfidelityla.com | 1182 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | funkylittlerecordstore.com | 1183 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | highrhodesrecords.com | 1184 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | highvoltagevinyl.com | 1185 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['highvoltagevinyl_com.py', 'highvoltagevinyl_com.json'] |
 | hionfi.com | 1186 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| hiphopphilosophy.com | 1188 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| hiphopphilosophy.com | 1188 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | hiphoprecordsbeatsfromthestreets.com | 1189 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | historichippie.com | 1193 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | hittrecords.com | 1194 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | hizz.me | 1195 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | hoarderstradingpostil.com | 1196 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| hodgsonsantiques.com | 1197 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| hodgsonsantiques.com | 1197 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | hollowbonerecords.com | 1201 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['hollowbonerecords_com.py', 'hollowbonerecords_com.json'] |
 | pikeplacemarket.org | 1203 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | thehomecourtdmv.com | 1205 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -775,9 +775,9 @@ Maximale beoordelingspogingen: 3
 | hvvintage.com | 1231 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | hudsonvalleyvinyl.com | 1232 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | hudsonvinyl.com | 1233 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| hularecords.com | 1234 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| hularecords.com | 1234 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | humanheadnyc.com | 1235 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| hungryearrecords.com | 1236 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| hungryearrecords.com | 1236 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | hunkydoryvinyl.com | 1237 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | hunkydoryrecordsidy.com | 1238 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | countrynesters.com | 1239 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -793,29 +793,29 @@ Maximale beoordelingspogingen: 3
 | indieearthllc.com | 1254 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | indiereadery.com | 1255 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | indycdandvinyl.com | 1256 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| infinitespinradio.com | 1257 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| infinitespinradio.com | 1257 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | infinityrecordsusa.com | 1258 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| inherentrecords.com | 1260 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| innergrooverecords.com | 1262 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| inherentrecords.com | 1260 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| innergrooverecords.com | 1262 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | innercatmusic.com | 1266 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| inquiringbooks.com | 1269 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| inquiringbooks.com | 1269 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | inretrospectoc.com | 1270 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | instantkarmarecords.com | 1271 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['instantkarmarecords_com.py', 'instantkarmarecords_com.json'] |
 | intavintage.com | 1273 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | intersectvinyl.com | 1274 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| interstellarspacerecords.com | 1275 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_404 |
+| interstellarspacerecords.com | 1275 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_404 |
 | invinciblevinyl.com | 1276 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | irisrecordsjc.com | 1277 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | ironhorseantiquesva.com | 1278 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | vanburenchamber.org | 1279 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | ironheadrecords.com | 1280 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| ironsiderecordsmaine.com | 1281 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| ironsiderecordsmaine.com | 1281 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | irvingplacerecords.com | 1282 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | irvingtonvinylandbooks.com | 1283 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | niagararecords.net | 1284 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| islandsplashent.com | 1285 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| islandsplashent.com | 1285 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | jacksguitarcheology.com | 1289 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| jacksmusicshoppe.com | 1290 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| jacksmusicshoppe.com | 1290 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | jackpotrecords.com | 1294 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['jackpotrecords_com.py', 'jackpotrecords_com.json'] |
 | jakesrecords.com | 1296 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | jakesmainstreetmusic.com | 1297 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
@@ -824,8 +824,8 @@ Maximale beoordelingspogingen: 3
 | jaystoysandgames.com | 1304 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['jaystoysandgames_com.py', 'jaystoysandgames_com.json'] |
 | jazzrecordcenter.com | 1305 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | jbsrecordlounge.com | 1306 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| jdcrecords.com | 1307 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
-| jerkdogrecords.com | 1309 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| jdcrecords.com | 1307 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
+| jerkdogrecords.com | 1309 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | jerrysrecords.com | 1311 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | jessecarlvinyl.com | 1312 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | jetagerecords.com | 1313 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -833,21 +833,21 @@ Maximale beoordelingspogingen: 3
 | jiggyjamz.com | 1315 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | jimreedbooks.com | 1316 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | jitterbugcatskills.com | 1319 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| jivetimerecords.com | 1320 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| jivetimerecords.com | 1320 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | jmoodrecords.com | 1322 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | joesalbums.com | 1325 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | joesrecordparadise.com | 1327 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | joesrecords.com | 1328 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | johnscameraandrecords.com | 1331 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | johnnysrecords.com | 1332 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| johnsroadantiquemall.com | 1333 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| johnsroadantiquemall.com | 1333 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | jointcustodydc.com | 1334 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | shop.jollyspawn.com | 1335 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | jonesantiques.com | 1336 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | jonesboogie.com | 1337 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | whatnot.com | 1338 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | joseyrecords.com | 1339 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['joseyrecords_com.py', 'joseyrecords_com.json'] |
-| hyperfollow.com | 1343 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| hyperfollow.com | 1343 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | justpressplayonline.com | 1346 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['justpressplayonline_com.py', 'justpressplayonline_com.json'] |
 | kplaceshop.com | 1347 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | kpopwonderlandwi.com | 1348 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
@@ -855,17 +855,17 @@ Maximale beoordelingspogingen: 3
 | k-up.us | 1350 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | kafekerouac.com | 1352 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | kaijurecordssby.square.site | 1353 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| kanesvillekollectibles.com | 1354 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| kanesvillekollectibles.com | 1354 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | kcgoldct.com | 1363 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | kebsrecords.com | 1366 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| keepersantiqueshop.com | 1368 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| keepersantiqueshop.com | 1368 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | keltyaudio.com | 1370 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| kevinsrecords.com | 1372 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| kevinsrecords.com | 1372 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | keytothepastantiquecenter.com | 1373 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | kicksvilleshop.com | 1375 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | kilgortrouts.com | 1376 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | king-theodore-records.square.site | 1381 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| kingfishrecords.com | 1383 | 1 | SOURCE_BLOCKED | — | — | — | — | Response size limit |
+| kingfishrecords.com | 1383 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Response size limit |
 | kismetrecordsstl.com | 1384 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | kissthesky.net | 1385 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | kitschyspirit.square.site | 1386 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -874,20 +874,20 @@ Maximale beoordelingspogingen: 3
 | knowname.com | 1389 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | korkstl.com | 1391 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | kosmosmusichanover.com | 1392 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| kowabungacomics.com | 1393 | 1 | SOURCE_BLOCKED | — | — | — | — | RemoteDisconnected |
+| kowabungacomics.com | 1393 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | RemoteDisconnected |
 | shop.kpopnara.com | 1395 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | krakenrecordstore.com | 1396 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | lagniapperecords.com | 1405 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| lakecountrybooks.com | 1406 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| lakecountrybooks.com | 1406 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | landfillrescueunit.com | 1408 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | landlockedmusic.com | 1409 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| lanternrecords.art | 1410 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| lanternrecords.art | 1410 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | laststoponline.com | 1417 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| lastvestige.com | 1418 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| lastvestige.com | 1418 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | latchkeyrecords.com | 1419 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['latchkeyrecords_com.py', 'latchkeyrecords_com.json'] |
 | lathecutvinylrecords.com | 1421 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['lathecutvinylrecords_com.py', 'lathecutvinylrecords_com.json'] |
 | lavendervinyl.com | 1426 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| leaveyourmarksac.com | 1427 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| leaveyourmarksac.com | 1427 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | homegrownmusic.net | 1428 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | leftroundrecords.com | 1429 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | recordsleftofthedial.com | 1430 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -911,13 +911,13 @@ Maximale beoordelingspogingen: 3
 | lloydsrecords.com | 1466 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | loadiomusic.com | 1468 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | lonelycrabrecords.com | 1469 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| lonesomefrogrecords.com | 1470 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_404 |
+| lonesomefrogrecords.com | 1470 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_404 |
 | longlivevinylrecords.com | 1472 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | longhairrecords.com | 1473 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | lookout-music-media.edan.io | 1474 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| looneytunesrecordstore.com | 1477 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| looneytunesrecordstore.com | 1477 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | lostandfoundrecordstore.com | 1479 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| bookshop.org | 1481 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| bookshop.org | 1481 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | lostpadrerecords.com | 1484 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | lostweekendrecords.com | 1485 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | lousrecords.com | 1487 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
@@ -925,7 +925,7 @@ Maximale beoordelingspogingen: 3
 | louisianamusicfactory.com | 1489 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | lovegardensounds.com | 1490 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | lovepeoplerecords.com | 1491 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['lovepeoplerecords_com.py', 'lovepeoplerecords_com.json'] |
-| lovevinylrecords.com | 1492 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| lovevinylrecords.com | 1492 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | lovewheelrecords.com | 1493 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | lovedagainmedia.com | 1494 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | lovelightrecordsandart.com | 1495 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -938,15 +938,15 @@ Maximale beoordelingspogingen: 3
 | lunchboxrecords.com | 1510 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['lunchboxrecords_com.py', 'lunchboxrecords_com.json'] |
 | mtheorymusic.com | 1515 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | madjacks.net | 1518 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| rasputinmusic.com | 1519 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| rasputinmusic.com | 1519 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | madradio.co | 1521 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | madcitymusic.net | 1522 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | maemusic.com | 1525 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['maemusic_com.py', 'maemusic_com.json'] |
 | stuffgenieonline.com | 1526 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | magnetictaperecorder.com | 1530 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | thunderpussy.com | 1531 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| magnoliasnc.com | 1532 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| maidenwaxrecords.com | 1534 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| magnoliasnc.com | 1532 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| maidenwaxrecords.com | 1534 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | mainstreetaudiovideo.com | 1536 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | mainstreetbeat.com | 1537 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | mainstreetjukebox.com | 1539 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -954,17 +954,17 @@ Maximale beoordelingspogingen: 3
 | 112-main-street-revolution.square.site | 1541 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | mainstreetvinyl.com | 1542 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | majestymusic.com | 1544 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| majorleaguecollect.wixsite.com | 1545 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_404 |
-| majorsrecordsny.com | 1546 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| majorleaguecollect.wixsite.com | 1545 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_404 |
+| majorsrecordsny.com | 1546 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | manhattan45.com | 1549 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | mantiquesbayarea.com | 1550 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | maplecitymusic.com | 1551 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['maplecitymusic_com.py', 'maplecitymusic_com.json'] |
 | marsrecordshop.com | 1557 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| masspooldigital.com | 1558 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| masspooldigital.com | 1558 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | matonesmusic.com | 1560 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| maxjrecords.com | 1562 | 1 | SOURCE_BLOCKED | — | — | — | — | Response size limit |
+| maxjrecords.com | 1562 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Response size limit |
 | may23online.com | 1565 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| mccarthymercantile.com | 1567 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_404 |
+| mccarthymercantile.com | 1567 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
 | mckayusedbooks.com | 1568 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | mckaybooks.com | 1569 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | meanrecords.com | 1571 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -972,7 +972,7 @@ Maximale beoordelingspogingen: 3
 | mediareload.net | 1575 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | mediumrarevinyl.com | 1576 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | megamediax.com | 1578 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| melsrecordshop.com | 1579 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| melsrecordshop.com | 1579 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | mellowmatts.com | 1580 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | cvillemelodysupreme.com | 1584 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | merlesrecordrack.com | 1593 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -981,8 +981,8 @@ Maximale beoordelingspogingen: 3
 | metrocityrecords.com | 1596 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | metrorecordscf.com | 1597 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | mi-ruralrecords.com | 1598 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| midnitemoon.shop | 1602 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| milelongrecords.com | 1606 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| midnitemoon.shop | 1602 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| milelongrecords.com | 1606 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | millcitysound.com | 1608 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | millvalleymusic.com | 1609 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | millerschoolshops.com | 1610 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -991,37 +991,37 @@ Maximale beoordelingspogingen: 3
 | milwaukeevintage.com | 1613 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | mintgalleryrecords.com | 1616 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['mintgalleryrecords_com.py', 'mintgalleryrecords_com.json'] |
 | missruthstimebomb.com | 1617 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| mississippirecords.net | 1618 | 1 | SOURCE_BLOCKED | — | — | — | — | Response size limit |
+| mississippirecords.net | 1618 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Response size limit |
 | mbtlrecords.com | 1619 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | misterbazaar.com | 1620 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | miyagirecords.com | 1621 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | morecordssd.com | 1622 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | mobiusrecordshop.com | 1624 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| modlang.com | 1625 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| modlang.com | 1625 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
 | modern-legend.com | 1626 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['modern_legend_com.py', 'modern_legend_com.json'] |
 | modernsoundsvinyl.com | 1627 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | moesrecordshop1.com | 1630 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | mojotampa.com | 1631 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| mojosislandrecords.com | 1633 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| mojosislandrecords.com | 1633 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | mojos.rocks | 1635 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | mojomala.shoplightspeed.com | 1636 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | mojogaming.com | 1637 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | monadrecords.com | 1639 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| bookandmusicexchange.net | 1640 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| bookandmusicexchange.net | 1640 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | moneyuprecords.com | 1641 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | monktofunkrecords.com | 1642 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | monkeyfeetmusicokc.com | 1643 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | monstermusicsc.com | 1646 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | monstersinmotion.com | 1647 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| mtbookco.com | 1648 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
-| montclairbookcenter.com | 1649 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_429 |
+| mtbookco.com | 1648 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
+| montclairbookcenter.com | 1649 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_429 |
 | monumentalmarket.com | 1650 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | moodringrecordsslc.com | 1651 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['moodringrecordsslc_com.py', 'moodringrecordsslc_com.json'] |
 | moodsmusic.net | 1653 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | moondogrecordslv.com | 1659 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| mooniganmusic.com | 1660 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_404 |
+| mooniganmusic.com | 1660 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_404 |
 | moonshotemporium.com | 1662 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| moonstruckfleamarket.com | 1663 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| moonstruckfleamarket.com | 1663 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | morganscomics.com | 1666 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | morphogallery.com | 1667 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | morrowrecords.com | 1668 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['morrowrecords_com.py', 'morrowrecords_com.json'] |
@@ -1030,7 +1030,7 @@ Maximale beoordelingspogingen: 3
 | climbmountanalog.com | 1672 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | mountainmusicvt.com | 1676 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | movietradingcompany.com | 1679 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| mrcheapocds.com | 1682 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| mrcheapocds.com | 1682 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
 | mrvinyl.net | 1683 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | mrzeros.com | 1684 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | muscleshoalsrecordshop.com | 1689 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -1040,8 +1040,8 @@ Maximale beoordelingspogingen: 3
 | musicconnectionrecordstore.com | 1698 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | musiccooponline.com | 1699 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | musichealsinc.com | 1703 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| music-history.org | 1704 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
-| musicmattersny.com | 1706 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| music-history.org | 1704 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
+| musicmattersny.com | 1706 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | musicmillennium.com | 1708 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | musicnon-stop.com | 1709 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | musiconmainstreetga.com | 1710 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -1052,13 +1052,13 @@ Maximale beoordelingspogingen: 3
 | musicologyco.com | 1721 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['musicologyco_com.py', 'musicologyco_com.json'] |
 | musique-plastique.com | 1722 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | mymamasdania.com | 1724 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| mymindseyerecords.com | 1725 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
-| myvinyloffer.com | 1730 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
-| myvinylunderground.com | 1731 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| mymindseyerecords.com | 1725 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
+| myvinyloffer.com | 1730 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| myvinylunderground.com | 1731 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | mysterytrainrecords.com | 1732 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | nailcityrecord.com | 1737 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['nailcityrecord_com.py', 'nailcityrecord_com.json'] |
 | 78rpm.com | 1739 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| needfulthingsky.com | 1740 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| needfulthingsky.com | 1740 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | needlengroove.com | 1741 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | needleandbean.com | 1742 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | needleandgrooverecords.com | 1743 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -1067,15 +1067,15 @@ Maximale beoordelingspogingen: 3
 | needlesandfins.com | 1746 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['needlesandfins_com.py', 'needlesandfins_com.json'] |
 | neighborhoodcomics.com | 1747 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['neighborhoodcomics_com.py', 'neighborhoodcomics_com.json'] |
 | nerdbombers.com | 1749 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| nerdcoremaine.com | 1750 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| neuserecords.com | 1751 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| nerdcoremaine.com | 1750 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| neuserecords.com | 1751 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
 | newstylerecords.com | 1753 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | newburycomics.com | 1754 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['newburycomics_com.py', 'newburycomics_com.json'] |
 | newtownbookandrecord.com | 1755 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| nextleveldjservice.wixsite.com | 1756 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_404 |
+| nextleveldjservice.wixsite.com | 1756 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_404 |
 | nhvintagevinyl.com | 1758 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['nhvintagevinyl_com.py', 'nhvintagevinyl_com.json'] |
-| nicepricebooksandrecords.com | 1759 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
-| nickelodeonrecords.com | 1760 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| nicepricebooksandrecords.com | 1759 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
+| nickelodeonrecords.com | 1760 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | nilerecordsaz.com | 1761 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | nivessa.com | 1762 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | nonoiserecs.com | 1767 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
@@ -1084,7 +1084,7 @@ Maximale beoordelingspogingen: 3
 | noblerecordstore.com | 1770 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | nocturnalmusic.net | 1771 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | sanfrancisconoise.com | 1772 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| nolamix.com | 1774 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| nolamix.com | 1774 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
 | nomadlaconner.com | 1775 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | noriegarecords.com | 1776 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | normalrecordssd.com | 1777 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -1096,20 +1096,20 @@ Maximale beoordelingspogingen: 3
 | nothingbutanightmare.com | 1784 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | ntxvinyl.com | 1789 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | nudierecords.com | 1790 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['nudierecords_com.py', 'nudierecords_com.json'] |
-| nuggetsrecords.com | 1791 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| nuggetsrecords.com | 1791 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | nxvinyl.com | 1794 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['nxvinyl_com.py', 'nxvinyl_com.json'] |
 | oakleafcomics.com | 1795 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| ccc.org | 1797 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| ccc.org | 1797 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | obsessionrecords.com | 1798 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | oceanbeachpalletco.com | 1799 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['oceanbeachpalletco_com.py', 'oceanbeachpalletco_com.json'] |
 | octopusgardenfl.com | 1800 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | octopusrecords.nyc | 1801 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| oddbobs.com | 1802 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| oddbobs.com | 1802 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | oddcab.net | 1803 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | myoddballstore.com | 1804 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| oddballvintagenj.com | 1805 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| oddballvintagenj.com | 1805 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | odyssey-records.edan.io | 1806 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| otrgh.com | 1807 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| otrgh.com | 1807 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | offtherecordmusicshop.com | 1808 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | offtherecordvinylvintage.com | 1809 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | offcenterrecords.com | 1810 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -1117,36 +1117,36 @@ Maximale beoordelingspogingen: 3
 | offbeatmusicstore.com | 1813 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | offshoresounds.com | 1815 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | ojatamahal.com | 1817 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| theoldchapelmarket.com | 1819 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| theoldchapelmarket.com | 1819 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
 | olddogvinylrecords.com | 1820 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | oldmanvinylrecordsllc.com | 1821 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| oldpaintrecords.com | 1822 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| oldpaintrecords.com | 1822 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | johnstoncountync.org | 1823 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | old-skools.edan.io | 1824 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| oldtownrecords.com | 1825 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| oldtownrecords.com | 1825 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | oldtownskates.com | 1826 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | oldtownvinyl.com | 1827 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| oldies.com | 1829 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| oldies.com | 1829 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | omegamusicdayton.com | 1832 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['omegamusicdayton_com.py', 'omegamusicdayton_com.json'] |
 | onmaritimerecords.square.site | 1833 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | ontherecordnj.com | 1835 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | business.facebook.com | 1836 | 1 | SOURCE_REVIEW | — | — | — | — | SHARED_PLATFORM |
 | oneoffrecordsllc.com | 1838 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['oneoffrecordsllc_com.py', 'oneoffrecordsllc_com.json'] |
-| oneshotrecords.com | 1839 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
-| northgaterecords.com | 1840 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| openmindmusic.org | 1843 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| oneshotrecords.com | 1839 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
+| northgaterecords.com | 1840 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| openmindmusic.org | 1843 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | orangerecordsfargo.bigcartel.com | 1847 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | orbitrecords.com | 1849 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['orbitrecords_com.py', 'orbitrecords_com.json'] |
 | orbitsrecords.com | 1850 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | originalsvinyl.com | 1852 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| outofthepastrecords.myshopify.com | 1858 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| outofthepastrecords.myshopify.com | 1858 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | theouterlimitsboro.com | 1860 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | outhouserecordshop.com | 1861 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | shopoutput.com | 1862 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | ox4dmusic.com | 1863 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | hasberts.com | 1867 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | yourvinylshop.com | 1868 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['yourvinylshop_com.py', 'yourvinylshop_com.json'] |
-| oldhollywoodland.com | 1869 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| oldhollywoodland.com | 1869 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | palmetto-groove.com | 1870 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
 | palmettopeddlers.com | 1871 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | palominorecordspressing.com | 1873 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
