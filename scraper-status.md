@@ -5315,7 +5315,7 @@ Prijs en valuta zijn vergeleken met dezelfde productvariant; EANs zijn checksumg
 | highnotes.ca | 51 | FROZEN | 3 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
 | highvoltagevinyl.com | 3 | APPROVED | 0 | 19 | 3/3 | ACTIVE (run 47257070970) | ACTIVE (run 47265999615) | run 39373494403 |
 | historianuestra.com | 51 | FROZEN | 3 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
-| hivoltagerecords.com | 22 | APPROVED | 1 | 20 | 3/3 | ACTIVE (run 47257070970) | INCIDENT | run 41594566238 |
+| hivoltagerecords.com | 22 | APPROVED | 1 | 20 | 3/3 | ACTIVE (run 47257070970) | REPAIR_REQUIRED (run 47265999615) | run 41594566238 |
 | hollowbonerecords.com | 24 | FROZEN | 3 | 19 | 0/0 | NOT_RUN | NOT_RUN | detail_price_currency_not_proven_or_mismatch |
 | homerulerecords.com | 24 | FROZEN | 3 | 18 | 0/0 | NOT_RUN | NOT_RUN | detail_price_currency_not_proven_or_mismatch |
 | hybridrecordstx.com | 24 | FROZEN | 3 | 15 | 0/0 | NOT_RUN | NOT_RUN | detail_price_currency_not_proven_or_mismatch |
