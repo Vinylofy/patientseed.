@@ -45,7 +45,7 @@ Maximale beoordelingspogingen: 3
 | store.acousticsounds.com | 69 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | action-nerd.com | 70 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | advunderground.com | 74 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
-| afkbooksandrecords.com | 77 | 3 | SCRAPER_BUILT_TESTED | detail-recheck | — | — | — | ['afkbooksandrecords_com.py', 'afkbooksandrecords_com.json'] |
+| afkbooksandrecords.com | 77 | 4 | STALLED | detail-recheck, route-expansion | — | — | — | no detail page passed the bounded recheck |
 | aghartarecords.com | 79 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | RemoteDisconnected |
 | agoradtla.com | 80 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | ags.earth | 81 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['ags_earth.py', 'ags_earth.json'] |
