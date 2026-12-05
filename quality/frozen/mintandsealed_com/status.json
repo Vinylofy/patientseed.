@@ -1,0 +1,62 @@
+{
+  "fingerprint": "983d33ce2850347d8a5011a4a61df2487901de91a7b1bf084d1be09649c2d6b4",
+  "domain": "mintandsealed.com",
+  "batch": 53,
+  "repair_attempts": 3,
+  "repair_modes": [],
+  "admitted": false,
+  "status": "FROZEN",
+  "run_id": "47498475462",
+  "updated_at": "2026-12-05T08:19:24.261394+00:00",
+  "evidence": {
+    "domain": "mintandsealed.com",
+    "route": "https://mintandsealed.com/products.json?limit=20&page=1",
+    "observed_at": "2026-12-05T08:19:24.261364+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 42,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "45135850149"
+    },
+    {
+      "batch": 51,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46979874334"
+    },
+    {
+      "batch": 52,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47243226242"
+    },
+    {
+      "batch": 53,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47498475462"
+    }
+  ]
+}
