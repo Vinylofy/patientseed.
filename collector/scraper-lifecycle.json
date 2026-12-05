@@ -1235,7 +1235,7 @@
       "reason": "no detail page passed the bounded recheck",
       "attempts": 4,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
@@ -1333,7 +1333,7 @@
       ],
       "attempts": 4,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -1438,7 +1438,7 @@
       "reason": "no detail page passed the bounded recheck",
       "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
@@ -1546,7 +1546,7 @@
       "reason": "no detail page passed the bounded recheck",
       "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
@@ -1636,7 +1636,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -1723,7 +1723,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -1810,7 +1810,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -1841,7 +1841,7 @@
       "name": "Anaphora Discs",
       "domain": "anaphoradiscs.com",
       "status": "STALLED",
-      "gate": "detail",
+      "gate": "catalog_route",
       "platform": "woocommerce",
       "source_url": "https://anaphoradiscs.com/wp-json/wc/store/v1/products?per_page=20&page=1",
       "adapter_class": "WooCommerceNewVinylAdapter",
@@ -1910,10 +1910,10 @@
         "score": 0,
         "selection": "highest_bounded_adapter_score"
       },
-      "reason": "no detail page passed the bounded recheck",
+      "reason": "TimeoutError",
       "attempts": 3,
       "evidence": "TimeoutError",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -1937,7 +1937,7 @@
           "evidence": "https://anaphoradiscs.com/wp-json/wc/store/v1/products?per_page=20&page=1"
         }
       ],
-      "catalog_pages_checked": 3,
+      "catalog_pages_checked": 0,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
       "duplicate_strategy": "detail-recheck"
@@ -2003,7 +2003,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2090,7 +2090,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2177,7 +2177,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2264,7 +2264,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2351,7 +2351,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2438,7 +2438,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2525,7 +2525,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2623,7 +2623,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2710,7 +2710,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2824,7 +2824,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2922,7 +2922,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -3009,7 +3009,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -3096,7 +3096,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -3210,7 +3210,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -3388,7 +3388,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -3475,7 +3475,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -3573,7 +3573,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -3742,7 +3742,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -3829,7 +3829,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -4061,7 +4061,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -4148,7 +4148,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -4235,7 +4235,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -4322,7 +4322,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -4409,7 +4409,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -4496,7 +4496,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -4612,7 +4612,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -4871,7 +4871,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -5046,7 +5046,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -5171,7 +5171,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -5258,7 +5258,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -5345,7 +5345,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -5432,7 +5432,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -5546,7 +5546,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -5633,7 +5633,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -5720,7 +5720,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -5807,7 +5807,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -5894,7 +5894,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -6072,7 +6072,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -6186,7 +6186,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -6327,7 +6327,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -6441,7 +6441,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -6528,7 +6528,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -6615,7 +6615,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -6702,7 +6702,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -6789,7 +6789,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -6892,7 +6892,7 @@
       "reason": "no detail page passed the bounded recheck",
       "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
@@ -6982,7 +6982,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -7181,7 +7181,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -7356,7 +7356,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -7443,7 +7443,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -7557,7 +7557,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -7644,7 +7644,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -7758,7 +7758,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -7845,7 +7845,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -7932,7 +7932,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -8019,7 +8019,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -8106,7 +8106,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -8284,7 +8284,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -8371,7 +8371,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -8458,7 +8458,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -8545,7 +8545,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -8798,7 +8798,7 @@
       "reason": "no detail page passed the bounded recheck",
       "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
@@ -8888,7 +8888,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -8975,7 +8975,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -9078,7 +9078,7 @@
       "reason": "no detail page passed the bounded recheck",
       "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
@@ -9195,7 +9195,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -9282,7 +9282,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -9369,7 +9369,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -9501,7 +9501,7 @@
       "reason": "no detail page passed the bounded recheck",
       "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
@@ -9591,7 +9591,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -9678,7 +9678,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -9765,7 +9765,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -9852,7 +9852,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -9955,7 +9955,7 @@
       "reason": "no detail page passed the bounded recheck",
       "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
@@ -10045,7 +10045,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -10159,7 +10159,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -10273,7 +10273,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -10360,7 +10360,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -10447,7 +10447,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -10561,7 +10561,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -10691,7 +10691,7 @@
       "reason": "no detail page passed the bounded recheck",
       "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
@@ -10781,7 +10781,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -10886,7 +10886,7 @@
       "reason": "no detail page passed the bounded recheck",
       "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
@@ -10976,7 +10976,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -11063,7 +11063,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -11177,7 +11177,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -11264,7 +11264,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -11351,7 +11351,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -11438,7 +11438,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -11525,7 +11525,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -11612,7 +11612,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -11720,7 +11720,7 @@
         "beatlabusa_com.py",
         "beatlabusa_com.json"
       ],
-      "last_attempt_at": "2026-12-05T12:14:58+00:00",
+      "last_attempt_at": "2026-12-05T19:16:50+00:00",
       "catalog_pages_checked": 0,
       "detail_checked": 1,
       "detail_gtin_valid": 0,
@@ -228760,5 +228760,5 @@
     }
   },
   "last_run_id": "manual",
-  "updated_at": "2026-12-05T12:34:38+00:00"
+  "updated_at": "2026-12-05T19:16:50+00:00"
 }
