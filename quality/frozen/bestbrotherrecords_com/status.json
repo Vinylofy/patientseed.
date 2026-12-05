@@ -1,0 +1,62 @@
+{
+  "fingerprint": "d7298bf70e752c3fe5c27c2161ede7a589e809170c32f0a4dc37f39fb8469097",
+  "domain": "bestbrotherrecords.com",
+  "batch": 53,
+  "repair_attempts": 3,
+  "repair_modes": [],
+  "admitted": false,
+  "status": "FROZEN",
+  "run_id": "47498475462",
+  "updated_at": "2026-12-05T08:19:24.156059+00:00",
+  "evidence": {
+    "domain": "bestbrotherrecords.com",
+    "route": "https://bestbrotherrecords.com/wp-json/wc/store/v1/products?per_page=20&page=1",
+    "observed_at": "2026-12-05T08:19:24.156025+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 50,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46550931022"
+    },
+    {
+      "batch": 51,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46979874334"
+    },
+    {
+      "batch": 52,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47243226242"
+    },
+    {
+      "batch": 53,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47498475462"
+    }
+  ]
+}
