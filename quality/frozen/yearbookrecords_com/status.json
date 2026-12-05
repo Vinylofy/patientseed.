@@ -1,0 +1,103 @@
+{
+  "fingerprint": "38937896897eca78be19bc686c1090bf1f0693c6ccf86f5503cd9976be08bc01",
+  "domain": "yearbookrecords.com",
+  "batch": 53,
+  "repair_attempts": 3,
+  "repair_modes": [
+    "ean"
+  ],
+  "admitted": true,
+  "status": "FROZEN",
+  "run_id": "47498475462",
+  "updated_at": "2026-12-05T08:19:23.993351+00:00",
+  "evidence": {
+    "domain": "yearbookrecords.com",
+    "route": "https://yearbookrecords.com/collections/all/products.json?limit=20&page=1",
+    "observed_at": "2026-12-05T08:19:23.993322+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 16,
+      "status": "APPROVED",
+      "reason": null,
+      "run_id": "40642431631"
+    },
+    {
+      "batch": 51,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "46979874334"
+    },
+    {
+      "batch": 52,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47243226242"
+    },
+    {
+      "batch": 53,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47498475462"
+    }
+  ],
+  "admission_evidence": {
+    "domain": "yearbookrecords.com",
+    "route": "https://yearbookrecords.com/products.json?limit=20&page=1",
+    "observed_at": "2026-10-28T06:12:28.473408+00:00",
+    "requests": [
+      {
+        "url": "https://yearbookrecords.com/products.json?limit=20&page=1",
+        "sha256": "47402b2d471182af7acd9804d9795ebfc8c2a99a33e98db510c9d5011c3e5cd2"
+      },
+      {
+        "url": "https://yearbookrecords.com/products/aphex-twin-drukqs-lp-vinyl-record?variant=45904433217619",
+        "sha256": "2ec41eaf9a8ce8e86e23435ae7ac5b3689d4b65e45d97b038d7a4a58967cc729"
+      }
+    ],
+    "listing_records": 1,
+    "detail_checked": 1,
+    "valid_eans": 1,
+    "details": [
+      {
+        "url": "https://yearbookrecords.com/products/aphex-twin-drukqs-lp-vinyl-record?variant=45904433217619",
+        "price": "49.99",
+        "currency": "USD",
+        "ean": "05056818810046",
+        "condition": "new"
+      }
+    ],
+    "database_write": false,
+    "price_quality": {
+      "status": "pass",
+      "flags": [],
+      "records_checked": 1,
+      "unique_prices": 1,
+      "shipping_hits": 0,
+      "currencies": [
+        "USD"
+      ]
+    },
+    "status": "APPROVED"
+  }
+}
