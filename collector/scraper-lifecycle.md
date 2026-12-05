@@ -1147,7 +1147,7 @@ Maximale beoordelingspogingen: 3
 | hasberts.com | 1867 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | yourvinylshop.com | 1868 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['yourvinylshop_com.py', 'yourvinylshop_com.json'] |
 | oldhollywoodland.com | 1869 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
-| palmetto-groove.com | 1870 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| palmetto-groove.com | 1870 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | palmettopeddlers.com | 1871 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | palominorecordspressing.com | 1873 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | pancakes-records.com | 1874 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['pancakes_records_com.py', 'pancakes_records_com.json'] |
@@ -1158,8 +1158,8 @@ Maximale beoordelingspogingen: 3
 | papertownrecords.com | 1881 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | paradisefoundrecordsmusic.com | 1882 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | paradiseofreplica.com | 1883 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| letsboogie.com | 1885 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| paramitasound.com | 1886 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_404 |
+| letsboogie.com | 1885 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| paramitasound.com | 1886 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | paramountguitars.net | 1887 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | paramountrecordshop.com | 1888 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | parasolrecords.com | 1889 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['parasolrecords_com.py', 'parasolrecords_com.json'] |
@@ -1167,25 +1167,25 @@ Maximale beoordelingspogingen: 3
 | pashco.com | 1891 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | paul-rose.com | 1894 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['paul_rose_com.py', 'paul_rose_com.json'] |
 | paulstradingpost.com | 1895 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| peachesrecordsneworleans.com | 1898 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| peachesrecordsneworleans.com | 1898 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | pclrecords.com | 1900 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | pennylanerecords.com | 1901 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | penroserecordroom.com | 1903 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | peoplesrecordsarcata.com | 1904 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| peoplesrecordsdetroit.com | 1905 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| peoplesrecordsdetroit.com | 1905 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
 | perceptery-store.edan.io | 1906 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | permanentrecordsks.com | 1907 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | permanentrecordsla.com | 1908 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| dlfmusic.com | 1909 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| dlfmusic.com | 1909 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | pharroutrecords.com | 1912 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | phattracksbooks.com | 1914 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | phidelityrecords.com | 1915 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | philsmusicexchange.com | 1916 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | phonoselect.com | 1920 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | cashformusiccollections.com | 1922 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| pigstylemusic.com | 1923 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| pigstylemusic.com | 1923 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | pintageantiquemarket.com | 1926 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| pinwheelrecords.com | 1927 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| pinwheelrecords.com | 1927 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | piperrecords.store | 1928 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | piranharecords.net | 1929 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | pitchforkrecordsconcord.com | 1933 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -1194,15 +1194,15 @@ Maximale beoordelingspogingen: 3
 | plaidroomrecords.com | 1936 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['plaidroomrecords_com.py', 'plaidroomrecords_com.json'] |
 | plan9music.com | 1937 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | planet-records.com | 1939 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| planetretrorecords.net | 1940 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| planetscorerecords.com | 1941 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| planetretrorecords.net | 1940 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| planetscorerecords.com | 1941 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | plumcreekrecords.com | 1948 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['plumcreekrecords_com.py', 'plumcreekrecords_com.json'] |
 | polyvinylrecords.com | 1950 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | poobah.com | 1951 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | popandhiss.net | 1952 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| popculturevulture.net | 1954 | 1 | SOURCE_BLOCKED | — | — | — | — | Response size limit |
+| popculturevulture.net | 1954 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | popoverbite.com | 1955 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| popshopbr.com | 1956 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_404 |
+| popshopbr.com | 1956 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_404 |
 | popsresale.com | 1957 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | porchlightcoffee.com | 1958 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | port-27.com | 1959 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -1213,10 +1213,10 @@ Maximale beoordelingspogingen: 3
 | powerhouserecords.com | 1966 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | preatomicrecords.com | 1968 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | preplayedgb.com | 1970 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| preservingrecordshop.com | 1971 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| preservingrecordshop.com | 1971 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | preservingvinyl.com | 1972 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | pressrewindvintageaudio.com | 1974 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| pressingmatters.shop | 1975 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_404 |
+| pressingmatters.shop | 1975 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_404 |
 | primitiverecordings.com | 1976 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['primitiverecordings_com.py', 'primitiverecordings_com.json'] |
 | prex.com | 1977 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | producerpluguni.com | 1979 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['producerpluguni_com.py', 'producerpluguni_com.json'] |
@@ -1226,8 +1226,8 @@ Maximale beoordelingspogingen: 3
 | purchasestrecords.com | 1988 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | purepoprecords.com | 1989 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | purpledogrecordsonline.com | 1990 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| putmeonrecord.etsy.com | 1991 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
-| co.putnam.in.us | 1992 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| putmeonrecord.etsy.com | 1991 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
+| co.putnam.in.us | 1992 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | qualityelectronics.net | 1994 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | queenbvinylcafe.com | 1995 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['queenbvinylcafe_com.py', 'queenbvinylcafe_com.json'] |
 | quimpersound.com | 1997 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
@@ -1236,7 +1236,7 @@ Maximale beoordelingspogingen: 3
 | qhut.com | 2000 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | valshively.com | 2001 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | rngrecords.com | 2002 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['rngrecords_com.py', 'rngrecords_com.json'] |
-| rabbitholerecordsinc.com | 2003 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| rabbitholerecordsinc.com | 2003 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | pukenvomitrecords.com | 2006 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['pukenvomitrecords_com.py', 'pukenvomitrecords_com.json'] |
 | radiokaossp.com | 2007 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | radiowastelandrecords.com | 2008 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -1244,7 +1244,7 @@ Maximale beoordelingspogingen: 3
 | raginrecordsfresno.com | 2011 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | railrecordsandbooks.com | 2013 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | railroadrecordspa.com | 2014 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| raindelayrecords.com | 2015 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_404 |
+| raindelayrecords.com | 2015 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | raindogrecords.net | 2016 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | rainbowrecordsde.com | 2017 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | rainbowrecordstore.square.site | 2020 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |

@@ -8,9 +8,9 @@ Een bronproef is geen volledig gebouwde scraper. EAN-cijfers zijn alleen kleine 
 
 - ADAPTER_TESTED: 379
 - DETAIL_GATE_BLOCKED: 105
-- ROUTE_REVIEW: 1984
+- ROUTE_REVIEW: 1985
 - SCRAPER_BUILT_TESTED: 528
-- SOURCE_BLOCKED: 845
+- SOURCE_BLOCKED: 844
 - SOURCE_REVIEW: 1261
 
 ## Brongroepen
@@ -1672,7 +1672,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 1639 | 24 | 1646 | Monster Music & Movies | monstermusicsc.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1640 | 24 | 1647 | Monsters In Motion Warehouse for Curbside Pickup ONLY | monstersinmotion.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1641 |  | 1648 | Montana Book Company | mtbookco.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
-| 1642 |  | 1649 | Montclair Book Center | montclairbookcenter.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_429 |
+| 1642 |  | 1649 | Montclair Book Center | montclairbookcenter.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_429 |
 | 1643 | 24 | 1650 | Monumental Market | monumentalmarket.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1644 | 24 | 1651 | Mood Ring Records | moodringrecordsslc.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 1645 | 24 | 1652 | Moodies Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -1893,7 +1893,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 1860 | 27 | 1867 | Page Turner Books | hasberts.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 1861 | 27 | 1868 | Palm Beach Vinyl \| We Buy Records \| Shop Online | yourvinylshop.com | shopify | SCRAPER_BUILT_TESTED | 1 | 0/1 geldig | private QA en marktgate beoordelen |
 | 1862 |  | 1869 | Palm Springs Vinyl Records and Collectibles | oldhollywoodland.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 1863 | 27 | 1870 | Palmetto Groove Records | palmetto-groove.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 1863 |  | 1870 | Palmetto Groove Records | palmetto-groove.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 1864 | 27 | 1871 | Palmetto Peddlers Antiques Mall | palmettopeddlers.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1865 | 27 | 1872 | Palo Duro Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 1866 | 27 | 1873 | Palomino Records Pressing | palominorecordspressing.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -1908,8 +1908,8 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 1875 | 27 | 1882 | Paradise Found Records & Music; Paradise Found Records & Music - Petaluma | paradisefoundrecordsmusic.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1876 | 27 | 1883 | Paradise of Replica | paradiseofreplica.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1877 | 27 | 1884 | Paradise Records and Trading Post (Orcutt) |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 1878 | 27 | 1885 | Paradise Ridge CDs & Tapes | letsboogie.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 1879 | 27 | 1886 | Paramita Sound | paramitasound.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
+| 1878 |  | 1885 | Paradise Ridge CDs & Tapes | letsboogie.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 1879 |  | 1886 | Paramita Sound | paramitasound.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 1880 | 27 | 1887 | Paramount Guitars | paramountguitars.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1881 | 27 | 1888 | Paramount Record Shop | paramountrecordshop.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1882 | 27 | 1889 | Parasol Records | parasolrecords.com | shopify | SCRAPER_BUILT_TESTED | 11 | 0/2 geldig | private QA en marktgate beoordelen |
@@ -1921,18 +1921,18 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 1888 | 27 | 1895 | Paul's Trading Post | paulstradingpost.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1889 | 27 | 1896 | PBNJ's Indoor Flea Market |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 1890 | 27 | 1897 | PD's Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 1891 | 27 | 1898 | Peaches Records | peachesrecordsneworleans.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 1891 |  | 1898 | Peaches Records | peachesrecordsneworleans.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 1892 | 27 | 1899 | Pearl Snap Vintage & Vinyl at Hotel Kitsmiller on Main |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 1893 | 27 | 1900 | Pembroke City Limits Records & Books | pclrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1894 | 27 | 1901 | Penny Lane Records | pennylanerecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1895 | 27 | 1902 | Penny Lane Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 1896 | 27 | 1903 | Penrose Record Room | penroserecordroom.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1897 | 27 | 1904 | People's Records | peoplesrecordsarcata.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 1898 | 27 | 1905 | Peoples Records | peoplesrecordsdetroit.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 1898 |  | 1905 | Peoples Records | peoplesrecordsdetroit.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1899 | 27 | 1906 | Perceptory Record Store | perceptery-store.edan.io | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1900 | 27 | 1907 | Permanent Records | permanentrecordsks.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1901 | 27 | 1908 | Permanent Records Roadhouse | permanentrecordsla.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 1902 | 27 | 1909 | PERMANENTLY CLOSED DLF Transfer | dlfmusic.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 1902 |  | 1909 | PERMANENTLY CLOSED DLF Transfer | dlfmusic.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 1903 | 27 | 1910 | Petrucco's Collectibles Wholesale | ebay.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 1904 | 27 | 1911 | Pharmacy Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 1905 | 27 | 1912 | Pharr Out Records | pharroutrecords.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
@@ -1946,11 +1946,11 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 1913 | 27 | 1920 | Phono Select Records | phonoselect.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1914 | 27 | 1921 | Phonoluxe Records Music | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 1915 | 27 | 1922 | PHX Vinyl & Cds @ Brass Armadillo Mall | cashformusiccollections.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 1916 | 27 | 1923 | Pigstyle | pigstylemusic.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 1916 |  | 1923 | Pigstyle | pigstylemusic.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 1917 | 27 | 1924 | Pinay Collectibles |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 1918 | 27 | 1925 | Pinky’s Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 1919 | 27 | 1926 | Pintage Antique Market | pintageantiquemarket.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 1920 | 27 | 1927 | Pinwheel Records | pinwheelrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 1920 |  | 1927 | Pinwheel Records | pinwheelrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 1921 | 27 | 1928 | Piper Records | piperrecords.store | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1922 | 27 | 1929 | Piranha Records | piranharecords.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1923 | 27 | 1930 | Pirate Traders |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
@@ -1963,8 +1963,8 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 1930 | 27 | 1937 | Plan 9 Music | plan9music.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1931 | 27 | 1938 | Planet Queen Records & Vintage |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 1932 | 27 | 1939 | Planet Records | planet-records.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 1933 | 27 | 1940 | Planet Retro Records | planetretrorecords.net |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 1934 | 27 | 1941 | Planet Score Records | planetscorerecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 1933 |  | 1940 | Planet Retro Records | planetretrorecords.net |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 1934 |  | 1941 | Planet Score Records | planetscorerecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 1935 | 27 | 1942 | Platano Record Corporation |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 1936 | 27 | 1943 | Platterpus Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 1937 | 27 | 1944 | Play It Again | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -1977,9 +1977,9 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 1944 | 27 | 1951 | Poo-Bah Record Shop | poobah.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1945 | 27 | 1952 | POP & HISS | popandhiss.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1946 | 27 | 1953 | Pop Culture Exchange | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 1947 | 27 | 1954 | Pop Culture Vulture | popculturevulture.net |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
+| 1947 |  | 1954 | Pop Culture Vulture | popculturevulture.net | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 1948 | 27 | 1955 | Pop Overbite Records | popoverbite.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 1949 | 27 | 1956 | Pop Shop Records | popshopbr.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
+| 1949 |  | 1956 | Pop Shop Records | popshopbr.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
 | 1950 | 27 | 1957 | POPS Resale | popsresale.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1951 | 27 | 1958 | Porchlight Coffee & Records | porchlightcoffee.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1952 | 27 | 1959 | Port 27 | port-27.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -1994,11 +1994,11 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 1961 | 28 | 1968 | PreAtomic Records | preatomicrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1962 | 28 | 1969 | Premium Sound |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 1963 | 28 | 1970 | PrePlayed | preplayedgb.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 1964 | 28 | 1971 | Preserving Record Shop; Preserving Record Shop Dormont | preservingrecordshop.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 1964 |  | 1971 | Preserving Record Shop; Preserving Record Shop Dormont | preservingrecordshop.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 1965 | 28 | 1972 | Preserving Vinyl | preservingvinyl.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1966 | 28 | 1973 | Press Play Records TX. |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 1967 | 28 | 1974 | Press Rewind Vintage Audio | pressrewindvintageaudio.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 1968 | 28 | 1975 | Pressing Matters Records | pressingmatters.shop |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
+| 1968 |  | 1975 | Pressing Matters Records | pressingmatters.shop |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
 | 1969 | 28 | 1976 | Primitive Recordings LLC | primitiverecordings.com | shopify | SCRAPER_BUILT_TESTED | 17 | 0/2 geldig | private QA en marktgate beoordelen |
 | 1970 | 28 | 1977 | Princeton Record Exchange | prex.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1971 | 28 | 1978 | Private Press | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -2014,8 +2014,8 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 1981 | 28 | 1988 | Purchase Street Records | purchasestrecords.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1982 | 28 | 1989 | Pure Pop Records | purepoprecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1983 | 28 | 1990 | Purple Dog Records | purpledogrecordsonline.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 1984 | 28 | 1991 | Put Me On Record | putmeonrecord.etsy.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
-| 1985 | 28 | 1992 | Putnam County Recorder's Office | co.putnam.in.us |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 1984 |  | 1991 | Put Me On Record | putmeonrecord.etsy.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 1985 |  | 1992 | Putnam County Recorder's Office | co.putnam.in.us |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 1986 | 28 | 1993 | Quake Collectibles West | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 1987 | 28 | 1994 | Quality Electronics | qualityelectronics.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1988 | 28 | 1995 | Queen B Vinyl Café | queenbvinylcafe.com | shopify | SCRAPER_BUILT_TESTED | 7 | 0/2 geldig | private QA en marktgate beoordelen |
@@ -2026,7 +2026,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 1993 | 28 | 2000 | Quonset Hut | qhut.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 1994 | 28 | 2001 | R & B Records | valshively.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1995 | 28 | 2002 | R&G Records | rngrecords.com | shopify | SCRAPER_BUILT_TESTED | 17 | 0/2 geldig | private QA en marktgate beoordelen |
-| 1996 | 28 | 2003 | Rabbit Hole Records Greensburg | rabbitholerecordsinc.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 1996 |  | 2003 | Rabbit Hole Records Greensburg | rabbitholerecordsinc.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 1997 | 28 | 2004 | Raccoon Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 1998 | 28 | 2005 | Raccoon Records Resale | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 1999 | 28 | 2006 | Radiation Records | pukenvomitrecords.com | shopify | SCRAPER_BUILT_TESTED | 13 | 0/2 geldig | private QA en marktgate beoordelen |
@@ -2038,7 +2038,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2005 | 28 | 2012 | Ragtime Antiques Mall |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2006 | 28 | 2013 | Rail Records & Books | railrecordsandbooks.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2007 | 28 | 2014 | Railroad Records | railroadrecordspa.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2008 | 28 | 2015 | Rain Delay Records | raindelayrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
+| 2008 |  | 2015 | Rain Delay Records | raindelayrecords.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 2009 | 28 | 2016 | Rain Dog Records | raindogrecords.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2010 | 28 | 2017 | Rainbow Records | rainbowrecordsde.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2011 | 28 | 2018 | Rainbow Records | m.facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
