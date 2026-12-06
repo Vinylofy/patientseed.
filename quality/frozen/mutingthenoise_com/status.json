@@ -1,0 +1,62 @@
+{
+  "fingerprint": "e54b85a154794e4ed76c1eb712a2d4894003914d9d0c6e06378b2d0f868c07ab",
+  "domain": "mutingthenoise.com",
+  "batch": 54,
+  "repair_attempts": 3,
+  "repair_modes": [],
+  "admitted": false,
+  "status": "FROZEN",
+  "run_id": "47625867375",
+  "updated_at": "2026-12-06T08:03:24.545027+00:00",
+  "evidence": {
+    "domain": "mutingthenoise.com",
+    "route": "https://mutingthenoise.com/products.json?limit=20&page=1",
+    "observed_at": "2026-12-06T08:03:24.544969+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 42,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "45135850149"
+    },
+    {
+      "batch": 52,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47243226242"
+    },
+    {
+      "batch": 53,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47498475462"
+    },
+    {
+      "batch": 54,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47625867375"
+    }
+  ]
+}
