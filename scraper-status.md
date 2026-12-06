@@ -8,9 +8,9 @@ Een bronproef is geen volledig gebouwde scraper. EAN-cijfers zijn alleen kleine 
 
 - ADAPTER_TESTED: 379
 - DETAIL_GATE_BLOCKED: 105
-- ROUTE_REVIEW: 1985
+- ROUTE_REVIEW: 1986
 - SCRAPER_BUILT_TESTED: 528
-- SOURCE_BLOCKED: 844
+- SOURCE_BLOCKED: 843
 - SOURCE_REVIEW: 1261
 
 ## Brongroepen
@@ -1098,7 +1098,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 1065 | 19 | 1072 | Grand Avenue Records | grandaverecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1066 | 19 | 1073 | Grand Emporium Music-Books-Movies |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 1067 |  | 1074 | Grand Opening: Psychic Hotline Mailroom Outlet & Newsstand | psychic-hotline.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 1068 |  | 1075 | Grand Rapids Vinyl | grandrapidsvinyl.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 1068 |  | 1075 | Grand Rapids Vinyl | grandrapidsvinyl.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1069 | 19 | 1076 | Grand Slam Games & Comics | clumsyorc.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 1070 | 19 | 1077 | Grandaddy Records & Vintage | grandaddyrecords.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1071 | 19 | 1078 | Grandma Jaree's Emporium |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
@@ -1672,7 +1672,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 1639 | 24 | 1646 | Monster Music & Movies | monstermusicsc.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1640 | 24 | 1647 | Monsters In Motion Warehouse for Curbside Pickup ONLY | monstersinmotion.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1641 |  | 1648 | Montana Book Company | mtbookco.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
-| 1642 |  | 1649 | Montclair Book Center | montclairbookcenter.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_429 |
+| 1642 |  | 1649 | Montclair Book Center | montclairbookcenter.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_429 |
 | 1643 | 24 | 1650 | Monumental Market | monumentalmarket.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1644 | 24 | 1651 | Mood Ring Records | moodringrecordsslc.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 1645 | 24 | 1652 | Moodies Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -2045,12 +2045,12 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2012 | 28 | 2019 | Rainbow records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2013 | 28 | 2020 | Rainbow Records Store | rainbowrecordstore.square.site | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2014 | 28 | 2021 | Rainy Day Records | rainydayolympia.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2015 | 28 | 2022 | Ralphs Records | ralphsrecordstx.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2015 |  | 2022 | Ralphs Records | ralphsrecordstx.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2016 | 28 | 2023 | Ramble On Records | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2017 | 28 | 2024 | Rando Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2018 | 28 | 2025 | Randy Now's Man Cave | mancavenj.com | shopify | SCRAPER_BUILT_TESTED | 6 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2019 | 28 | 2026 | Randy's Records | randysrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2020 | 28 | 2027 | Range Music NYC | rangemusicnyc.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
+| 2020 |  | 2027 | Range Music NYC | rangemusicnyc.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
 | 2021 | 28 | 2028 | RANKINSHOP |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2022 | 28 | 2029 | RAPAX RECORDS | rapaxrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2023 | 28 | 2030 | Rare Bird Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |

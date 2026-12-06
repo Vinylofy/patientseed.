@@ -1249,10 +1249,10 @@ Maximale beoordelingspogingen: 3
 | rainbowrecordsde.com | 2017 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | rainbowrecordstore.square.site | 2020 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | rainydayolympia.net | 2021 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| ralphsrecordstx.com | 2022 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| ralphsrecordstx.com | 2022 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | mancavenj.com | 2025 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['mancavenj_com.py', 'mancavenj_com.json'] |
 | randysrecords.com | 2026 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| rangemusicnyc.com | 2027 | 1 | SOURCE_BLOCKED | — | — | — | — | Response size limit |
+| rangemusicnyc.com | 2027 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Response size limit |
 | rapaxrecords.com | 2029 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | rarerecords.org | 2031 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | rascalsalvagevintage.com | 2032 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
