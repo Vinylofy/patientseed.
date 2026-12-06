@@ -1,0 +1,62 @@
+{
+  "fingerprint": "82bacaf81185881c44d9daf8ac650342f3e9b01c963b750c5bb369dec58b5165",
+  "domain": "ohjeanrecords.com",
+  "batch": 54,
+  "repair_attempts": 3,
+  "repair_modes": [],
+  "admitted": false,
+  "status": "FROZEN",
+  "run_id": "47625867375",
+  "updated_at": "2026-12-06T08:03:24.890139+00:00",
+  "evidence": {
+    "domain": "ohjeanrecords.com",
+    "route": "https://ohjeanrecords.com/products.json?limit=20&page=1",
+    "observed_at": "2026-12-06T08:03:24.890084+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 43,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "45373852334"
+    },
+    {
+      "batch": 52,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47243226242"
+    },
+    {
+      "batch": 53,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47498475462"
+    },
+    {
+      "batch": 54,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47625867375"
+    }
+  ]
+}
