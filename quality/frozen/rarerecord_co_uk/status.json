@@ -1,0 +1,62 @@
+{
+  "fingerprint": "36cbdbcd085e2f0aa57bda7f26a77307b0c4a5ca4c655d391ce4d6a337c39f20",
+  "domain": "rarerecord.co.uk",
+  "batch": 54,
+  "repair_attempts": 3,
+  "repair_modes": [],
+  "admitted": false,
+  "status": "FROZEN",
+  "run_id": "47625867375",
+  "updated_at": "2026-12-06T08:03:25.686342+00:00",
+  "evidence": {
+    "domain": "rarerecord.co.uk",
+    "route": "https://rarerecord.co.uk/collections/all/products.json?limit=20&page=1",
+    "observed_at": "2026-12-06T08:03:25.686291+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 43,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "45373852334"
+    },
+    {
+      "batch": 52,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47243226242"
+    },
+    {
+      "batch": 53,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47498475462"
+    },
+    {
+      "batch": 54,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47625867375"
+    }
+  ]
+}
