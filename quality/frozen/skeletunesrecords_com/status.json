@@ -1,0 +1,132 @@
+{
+  "fingerprint": "c310a8b6d211f70d9d02074abc837f2e5f942bf60c19c075d92ec1013195bbcb",
+  "domain": "skeletunesrecords.com",
+  "batch": 55,
+  "repair_attempts": 3,
+  "repair_modes": [
+    "ean"
+  ],
+  "admitted": true,
+  "status": "FROZEN",
+  "run_id": "47784153250",
+  "updated_at": "2026-12-07T08:51:04.016806+00:00",
+  "evidence": {
+    "domain": "skeletunesrecords.com",
+    "route": "https://skeletunesrecords.com/products.json?limit=20&page=1",
+    "observed_at": "2026-12-07T08:51:04.016761+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 7,
+      "status": "REVIEW",
+      "reason": "detail_price_currency_not_proven_or_mismatch",
+      "run_id": "40064351096"
+    },
+    {
+      "batch": 31,
+      "status": "APPROVED",
+      "reason": null,
+      "run_id": "43176655069"
+    },
+    {
+      "batch": 53,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47498475462"
+    },
+    {
+      "batch": 54,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47625867375"
+    },
+    {
+      "batch": 55,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47784153250"
+    }
+  ],
+  "approved_route": "https://skeletunesrecords.com/products.json?limit=20&page=1",
+  "admission_evidence": {
+    "domain": "skeletunesrecords.com",
+    "route": "https://skeletunesrecords.com/products.json?limit=20&page=1",
+    "observed_at": "2026-11-12T07:38:28.925182+00:00",
+    "requests": [
+      {
+        "url": "https://skeletunesrecords.com/products.json?limit=20&page=1",
+        "sha256": "13a28157e30aa337b39fb1ee8cb119a313e7813880430b5892a974268d85d4fa"
+      },
+      {
+        "url": "https://skeletunesrecords.com/products/descendents-bonus-fat-1?variant=52621360955690",
+        "sha256": "bbd360166613a74ee74698e721b1914aebd3d5512ba4e6a929011ec762db36cb"
+      },
+      {
+        "url": "https://skeletunesrecords.com/products/the-bouncing-souls-20th-anniversary-series-3-lp?variant=53103772533034",
+        "sha256": "cf2cd5ed828d3ca05b0124592da80bc36f8e216a5793e02774e7614f0b2ac9b5"
+      },
+      {
+        "url": "https://skeletunesrecords.com/products/jets-to-brazil-orange-rhyming-dictionary-2lp?variant=53103845835050",
+        "sha256": "21057cb7262c4ef74222e63c8ee2ea1e3ddd262b3d8eb27e5c1d847f831c1f1f"
+      }
+    ],
+    "listing_records": 11,
+    "detail_checked": 3,
+    "valid_eans": 3,
+    "details": [
+      {
+        "url": "https://skeletunesrecords.com/products/descendents-bonus-fat-1?variant=52621360955690",
+        "price": "24.99",
+        "currency": "USD",
+        "ean": "00711574965519",
+        "condition": "new"
+      },
+      {
+        "url": "https://skeletunesrecords.com/products/the-bouncing-souls-20th-anniversary-series-3-lp?variant=53103772533034",
+        "price": "9.99",
+        "currency": "USD",
+        "ean": "00809796003611",
+        "condition": "new"
+      },
+      {
+        "url": "https://skeletunesrecords.com/products/jets-to-brazil-orange-rhyming-dictionary-2lp?variant=53103845835050",
+        "price": "29.99",
+        "currency": "USD",
+        "ean": "00045778210114",
+        "condition": "new"
+      }
+    ],
+    "database_write": false,
+    "price_quality": {
+      "status": "pass",
+      "flags": [],
+      "records_checked": 11,
+      "unique_prices": 7,
+      "shipping_hits": 0,
+      "currencies": [
+        "USD"
+      ]
+    },
+    "status": "APPROVED"
+  }
+}
