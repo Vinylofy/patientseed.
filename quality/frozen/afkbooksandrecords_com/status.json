@@ -1,17 +1,17 @@
 {
-  "fingerprint": "a3a0e6561305a965dcdc67386a445d1996bc945209776f14b82883a80a8f4a7a",
+  "fingerprint": "ef9031e83f54809663ce1946ccde1ca1f23c717131911108ba0897f10f1c2ba4",
   "domain": "afkbooksandrecords.com",
-  "batch": 49,
+  "batch": 55,
   "repair_attempts": 3,
   "repair_modes": [],
   "admitted": false,
   "status": "FROZEN",
-  "run_id": "46331637717",
-  "updated_at": "2026-11-30T00:54:18.931544+00:00",
+  "run_id": "47784153250",
+  "updated_at": "2026-12-07T08:51:04.054875+00:00",
   "evidence": {
     "domain": "afkbooksandrecords.com",
     "route": "https://afkbooksandrecords.com/products.json?limit=20&page=1",
-    "observed_at": "2026-11-30T00:54:18.931492+00:00",
+    "observed_at": "2026-12-07T08:51:04.054834+00:00",
     "requests": [],
     "listing_records": 0,
     "detail_checked": 0,
@@ -35,28 +35,28 @@
   },
   "history": [
     {
-      "batch": 46,
+      "batch": 52,
       "status": "REVIEW",
       "reason": "market_eligibility_unknown_review",
-      "run_id": "45919046863"
+      "run_id": "47243226242"
     },
     {
-      "batch": 47,
+      "batch": 53,
       "status": "REVIEW",
       "reason": "market_eligibility_unknown_review",
-      "run_id": "46089824251"
+      "run_id": "47498475462"
     },
     {
-      "batch": 48,
+      "batch": 54,
       "status": "REVIEW",
       "reason": "market_eligibility_unknown_review",
-      "run_id": "46208518907"
+      "run_id": "47625867375"
     },
     {
-      "batch": 49,
+      "batch": 55,
       "status": "FROZEN",
       "reason": "market_eligibility_unknown_review",
-      "run_id": "46331637717"
+      "run_id": "47784153250"
     }
   ]
 }
