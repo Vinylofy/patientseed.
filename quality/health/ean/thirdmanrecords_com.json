@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-26T05:12:23.128820+00:00",
   "domain": "thirdmanrecords.com",
-  "last_run_id": "47646655831",
-  "observed_at": "2026-12-06T12:04:14.663285+00:00",
+  "last_run_id": "47831832542",
+  "observed_at": "2026-12-07T13:39:27.161543+00:00",
   "records": 13,
   "ean_records": 6,
   "reason": null,
-  "updated_at": "2026-12-06T12:04:28+00:00"
+  "updated_at": "2026-12-07T13:39:40+00:00"
 }
