@@ -1,0 +1,62 @@
+{
+  "fingerprint": "b107a059fb22ab4d501fb31031819819b731e09941081f5d409a7e7340be96b3",
+  "domain": "recordcorner.co.uk",
+  "batch": 55,
+  "repair_attempts": 3,
+  "repair_modes": [],
+  "admitted": false,
+  "status": "FROZEN",
+  "run_id": "47784153250",
+  "updated_at": "2026-12-07T08:51:04.092995+00:00",
+  "evidence": {
+    "domain": "recordcorner.co.uk",
+    "route": "https://recordcorner.co.uk/collections/all/products.json?limit=20&page=1",
+    "observed_at": "2026-12-07T08:51:04.092952+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 43,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "45373852334"
+    },
+    {
+      "batch": 53,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47498475462"
+    },
+    {
+      "batch": 54,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47625867375"
+    },
+    {
+      "batch": 55,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47784153250"
+    }
+  ]
+}
