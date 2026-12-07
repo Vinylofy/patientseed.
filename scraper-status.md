@@ -6,11 +6,11 @@ Een bronproef is geen volledig gebouwde scraper. EAN-cijfers zijn alleen kleine 
 
 ## Statusaantallen
 
-- ADAPTER_TESTED: 379
+- ADAPTER_TESTED: 380
 - DETAIL_GATE_BLOCKED: 104
-- ROUTE_REVIEW: 1986
+- ROUTE_REVIEW: 1991
 - SCRAPER_BUILT_TESTED: 529
-- SOURCE_BLOCKED: 843
+- SOURCE_BLOCKED: 837
 - SOURCE_REVIEW: 1261
 
 ## Brongroepen
@@ -1963,7 +1963,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 1930 | 27 | 1937 | Plan 9 Music | plan9music.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1931 | 27 | 1938 | Planet Queen Records & Vintage |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 1932 | 27 | 1939 | Planet Records | planet-records.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 1933 |  | 1940 | Planet Retro Records | planetretrorecords.net |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 1933 |  | 1940 | Planet Retro Records | planetretrorecords.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 1934 |  | 1941 | Planet Score Records | planetscorerecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 1935 | 27 | 1942 | Platano Record Corporation |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 1936 | 27 | 1943 | Platterpus Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -2063,7 +2063,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2030 | 28 | 2037 | RATNEST | linktr.ee |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2031 | 28 | 2038 | Ratt’s Underground Records LLC | rattsundergroundrecords.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 2032 | 28 | 2039 | Rattleback Records | rattlebackrecords.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2033 | 28 | 2040 | Raunch Records & Skate | raunchrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2033 |  | 2040 | Raunch Records & Skate | raunchrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2034 | 28 | 2041 | Raven Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2035 | 28 | 2042 | Razzle Dazzle Music & Movies | razzledazzlecr.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 2036 | 28 | 2043 | Re Reads |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
@@ -2078,7 +2078,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2045 | 28 | 2052 | Rebop Record Shop | wcuw.org | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2046 | 28 | 2053 | rebop record shop | reboprecordshop.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2047 | 28 | 2054 | Rec Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2048 | 28 | 2055 | Recirculation, a project of Word Up | wordupbooks.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 2048 |  | 2055 | Recirculation, a project of Word Up | wordupbooks.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 2049 | 28 | 2056 | Reckless Records | reckless.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2050 | 28 | 2057 | Reckless Saint | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2051 | 28 | 2058 | Reclaimed Antiques and Consignments | sonomareclaimed.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -2099,7 +2099,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2066 | 29 | 2073 | Record City & Clothing | oldschoolcity.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 2067 | 29 | 2074 | Record Collector | recordcollector.co | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2068 | 29 | 2075 | Record Connection |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2069 | 29 | 2076 | Record Connection | recordconnectionpa.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 2069 |  | 2076 | Record Connection | recordconnectionpa.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 2070 | 29 | 2077 | Record Den | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2071 | 29 | 2078 | Record Dogo | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2072 | 29 | 2079 | Record Dugout & Comics |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
@@ -2108,14 +2108,14 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2075 | 29 | 2082 | Record Genie | recordgenie.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2076 | 29 | 2083 | Record Graveyard |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2077 | 29 | 2084 | Record Grouch | recordgrouch.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2078 | 29 | 2085 | Record Guys | recordguys.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2078 |  | 2085 | Record Guys | recordguys.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2079 | 29 | 2086 | Record Head | recordhead.biz | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2080 | 29 | 2087 | Record Heaven Pro Sound, Inc. | recordheavenmusicstore.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2080 |  | 2087 | Record Heaven Pro Sound, Inc. | recordheavenmusicstore.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2081 | 29 | 2088 | Record High | recordhighvinyl.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2082 | 29 | 2089 | Record King | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2083 | 29 | 2090 | Record Krate | recordkrate.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2084 | 29 | 2091 | Record Lover | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 2085 | 29 | 2092 | Record Museum | recordmuseum.net |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: RemoteDisconnected |
+| 2085 |  | 2092 | Record Museum | recordmuseum.net |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: RemoteDisconnected |
 | 2086 | 29 | 2093 | Record Outlet | recordoutlet.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2087 | 29 | 2094 | Record Parlor of Muncie | m.facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2088 | 29 | 2095 | Record Rack | recordrack-pb.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -2140,10 +2140,10 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2107 | 29 | 2114 | Record Vault | recordvaultnt.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2108 | 29 | 2115 | Record Whirled | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2109 | 29 | 2116 | Record Wonderland | recordwonderland.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2110 | 29 | 2117 | Recorded Memories | richardsrecordedmemories.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2110 |  | 2117 | Recorded Memories | richardsrecordedmemories.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2111 | 29 | 2118 | recordfanatics |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2112 | 29 | 2119 | Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2113 | 29 | 2120 | Records - The Good Kind | recordsthegoodkind.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2113 |  | 2120 | Records - The Good Kind | recordsthegoodkind.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2114 | 29 | 2121 | Records & Rarities | recordsandrarities.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2115 | 29 | 2122 | Records & Relics RVA | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2116 | 29 | 2123 | Records & Tapes Galore |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
@@ -2160,19 +2160,19 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2127 | 29 | 2134 | Recyclable Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2128 | 29 | 2135 | Recycled Books Records CDs | recycledbooks.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2129 | 29 | 2136 | Recycled Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2130 | 29 | 2137 | Recycled Records | recycledrecordslp.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2130 |  | 2137 | Recycled Records | recycledrecordslp.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2131 | 29 | 2138 | Recycled Records | recrecreno.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2132 | 29 | 2139 | Recycled Sounds | recycledsoundsomaha.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 2133 | 29 | 2140 | Red Bird Music Store | redbirdmusicstore.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2132 |  | 2139 | Recycled Sounds | recycledsoundsomaha.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
+| 2133 |  | 2140 | Red Bird Music Store | redbirdmusicstore.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2134 | 29 | 2141 | Red Brontosaurus Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2135 | 29 | 2142 | Red Bull Records | redbullrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2135 |  | 2142 | Red Bull Records | redbullrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2136 | 29 | 2143 | Red Devil Records | reddevilrecords.net | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2137 | 29 | 2144 | Red Truck Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2138 | 29 | 2145 | Red Wagon Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2139 | 29 | 2146 | Red Zeppelin Records | redzeppelinrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2140 | 29 | 2147 | Redd's Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2141 | 29 | 2148 | Redding Records & Music | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 2142 | 29 | 2149 | Rediscover Records | rediscoverrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2142 |  | 2149 | Rediscover Records | rediscoverrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2143 | 29 | 2150 | Redlands Vinyl Records and Collectibles | m.facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2144 | 29 | 2151 | Redscroll Records | redscrollrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2145 | 29 | 2152 | Redwood Records | redwoodrecords.online | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
@@ -2193,7 +2193,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2160 | 30 | 2167 | Residency Records | residency-records.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2161 | 30 | 2168 | Resident Music | resident-music.com | shopify | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2162 | 30 | 2169 | Resident Vinyl | residentvinyl.com | shopify | SCRAPER_BUILT_TESTED | 12 | 0/2 geldig | private QA en marktgate beoordelen |
-| 2163 | 30 | 2170 | Resignation Records | resignationrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2163 |  | 2170 | Resignation Records | resignationrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2164 | 30 | 2171 | Resurrection Records | getresurrected.com | shopify | SCRAPER_BUILT_TESTED | 14 | 2/2 geldig | private QA en marktgate beoordelen |
 | 2165 | 30 | 2172 | Retro Alley | retroalley.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2166 | 30 | 2173 | Retro Emporium | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -2206,7 +2206,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2173 | 30 | 2180 | Retro Room Records and oddities | retroroomrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2174 | 30 | 2181 | Retro Rose | retroroserecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2175 | 30 | 2182 | Retro Spin Shop | retrospinshop.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2176 | 30 | 2183 | Retro Stereo | retrostereo.org |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2176 |  | 2183 | Retro Stereo | retrostereo.org |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2177 | 30 | 2184 | Retro Vibes - Vintage Stereo & Vinyl |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2178 | 30 | 2185 | Retroactive Records And Games |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2179 | 30 | 2186 | RetroAddicts | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -2215,7 +2215,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2182 | 30 | 2189 | Retroitis | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2183 | 30 | 2190 | RetroSound Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2184 | 30 | 2191 | Retrospekt | retrospekt.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 2185 | 30 | 2192 | Rev Charles' Dodds Record Shop | doddsrecordshop.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2185 |  | 2192 | Rev Charles' Dodds Record Shop | doddsrecordshop.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2186 | 30 | 2193 | Reverberation Vinyl | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2187 | 30 | 2194 | Reverie Record Shop | reverierecordshop.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2188 | 30 | 2195 | ReVibe Vintage & Vinyl | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -2223,19 +2223,19 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2190 | 30 | 2197 | Revival Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2191 | 30 | 2198 | Revival Vintage Boutique | revivalvintageboutique.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 2192 | 30 | 2199 | Revolution Music Company | revolutionmusiccompany.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2193 | 30 | 2200 | Revolution Records | therevct.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2193 |  | 2200 | Revolution Records | therevct.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2194 | 30 | 2201 | Revolution Records | revolutionrecordsfl.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2195 | 30 | 2202 | Revolution Records, LLC |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2196 | 30 | 2203 | Revolution Valparaiso | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2197 | 30 | 2204 | Revolution Vinyl & Vintage | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2198 | 30 | 2205 | Revolver Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 2199 | 30 | 2206 | Revolver Records | revolverrecordsinc.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2199 |  | 2206 | Revolver Records | revolverrecordsinc.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2200 | 30 | 2207 | Revolver Records, 107 Main Street, McAdenville, NC | revolverrecordsnc.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2201 | 30 | 2208 | Revolver Vintage Boutique & Record Store | revolvercultureco.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2202 | 30 | 2209 | Rewind Records | rewindrecords.org | shopify | SCRAPER_BUILT_TESTED | 18 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2203 | 30 | 2210 | Rewound Sounds | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2204 | 30 | 2211 | Rey's Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2205 | 30 | 2212 | Rhema Music & Clothing Co. | rhemamusiccompany.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2205 |  | 2212 | Rhema Music & Clothing Co. | rhemamusiccompany.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2206 | 30 | 2213 | Rhinebeck Vinyl Vault | rhinebeckvinylvault.com | shopify | SCRAPER_BUILT_TESTED | 6 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2207 | 30 | 2214 | Rhino Records | rhinorecords.cc | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 2208 | 30 | 2215 | Rhino Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
@@ -2248,20 +2248,20 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2215 | 30 | 2222 | Richlands Record Exchange | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2216 | 30 | 2223 | Rick’s Record Shack Florida |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2217 | 30 | 2224 | Rick’s Record Shack Stereo & Repair |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2218 | 30 | 2225 | Rick's Records | withthefamilyentertainment.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 2218 |  | 2225 | Rick's Records | withthefamilyentertainment.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 2219 | 30 | 2226 | Rick's Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2220 | 30 | 2227 | Riff Raff Records | discogs.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: DUPLICATE_DOMAIN |
 | 2221 | 30 | 2228 | Right Brain Records | rightbrainrecordstore.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2222 | 30 | 2229 | Right On! Records - Used/Vintage Vinyl | rightonrecords.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2223 | 30 | 2230 | Right On!!! Napa | rightonnapa.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2224 | 30 | 2231 | Rinehart's Music & Video | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 2225 | 30 | 2232 | Ring-Tail Records | ringtailrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2225 |  | 2232 | Ring-Tail Records | ringtailrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2226 | 30 | 2233 | RINK Gallery, A Vintage Marketplace | therinkgallery.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2227 | 30 | 2234 | Ripe Records Detroit | riperecordsdetroit.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2228 | 30 | 2235 | Ritual Records | ritual-records.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2229 | 30 | 2236 | River City Records | rivercityrecordshop.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2230 | 30 | 2237 | River City Records & Books | rivercityduluth.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2231 | 30 | 2238 | River City Vinyl | rcvsa.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2231 |  | 2238 | River City Vinyl | rcvsa.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2232 | 30 | 2239 | River Street Beat Shop | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2233 | 30 | 2240 | River Town Sound | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2234 | 30 | 2241 | River Valley Records & Collectibles | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -2279,16 +2279,16 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2246 | 30 | 2253 | Rock and Roll Hall of Fame - Airport Store |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2247 | 30 | 2254 | Rock and Soul DJ Equipment and Records | rockandsoul.com | shopify | SCRAPER_BUILT_TESTED | 19 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2248 | 30 | 2255 | Rock Cellar Records | rockcellarrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2249 | 30 | 2256 | Rock City Music Company | rockcitymusicco.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
+| 2249 |  | 2256 | Rock City Music Company | rockcitymusicco.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
 | 2250 | 30 | 2257 | Rock Fantasy | rockfantasy.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2251 | 30 | 2258 | Rock House Records | shoprockhouserecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2252 | 30 | 2259 | Rock n Roll Records & collectables & Etc |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2253 | 30 | 2260 | Rock N' Roll Knife Fight | delcopunk.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2253 |  | 2260 | Rock N' Roll Knife Fight | delcopunk.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2254 | 30 | 2261 | Rock N' Roll Land | rocknrollland.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2255 | 30 | 2262 | Rock of Ages |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2256 | 30 | 2263 | Rock of Ages | rockofagesgardencitymi.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2256 |  | 2263 | Rock of Ages | rockofagesgardencitymi.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2257 | 30 | 2264 | Rock On Audio Video | rockonav.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 2258 | 30 | 2265 | Rock Star Records | rockstarrecordstupelo.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 2258 |  | 2265 | Rock Star Records | rockstarrecordstupelo.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 2259 | 30 | 2266 | Rock Star Records and CDs |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2260 | 31 | 2267 | Rock-A-Rolla Records | rockarollarecords.bigcartel.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2261 | 31 | 2268 | Rock-it Records | rockitrecords.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -2301,7 +2301,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2268 | 31 | 2275 | Rockin Rudy's Record Heaven | rockinrudysrecordheaven.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 2269 | 31 | 2276 | Rockin Vintage | rockinvintagela.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 2270 | 31 | 2277 | Rockin' Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2271 | 31 | 2278 | Rockin’ Records & More | rockinrecordsandmore.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2271 |  | 2278 | Rockin’ Records & More | rockinrecordsandmore.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2272 | 31 | 2279 | Rockin' Ruby's Records - Bainbridge Island; Rockin' Ruby's Records - Poulsbo | rockinrubys.com | shopify | SCRAPER_BUILT_TESTED | 12 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2273 | 31 | 2280 | Rocking Chair Records | oldrockingchair.com | shopify | SCRAPER_BUILT_TESTED | 13 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2274 | 31 | 2281 | Rocknrolla Records | rocknrollarecordshop.com | shopify | SCRAPER_BUILT_TESTED | 19 | 0/2 geldig | private QA en marktgate beoordelen |
@@ -2313,12 +2313,12 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2280 | 31 | 2287 | Rodeo Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2281 | 31 | 2288 | Rody's Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2282 | 31 | 2289 | Rogue Planet Music | rpmdsm.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2283 | 31 | 2290 | Rogue Records & Music | roguerecordsandmusic.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2283 |  | 2290 | Rogue Records & Music | roguerecordsandmusic.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2284 | 31 | 2291 | Roll-On-Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2285 | 31 | 2292 | Rollin' Records | rollinrecs.com | shopify | SCRAPER_BUILT_TESTED | 14 | 0/2 geldig | private QA en marktgate beoordelen |
-| 2286 | 31 | 2293 | Rolling Stones | rollingstonesmusic.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2286 |  | 2293 | Rolling Stones | rollingstonesmusic.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2287 | 31 | 2294 | Romeo Records & Cafe | romeorecordsandcafe.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2288 | 31 | 2295 | Romeo's Record Shop | romeos-record-shop.keeq.io |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2288 |  | 2295 | Romeo's Record Shop | romeos-record-shop.keeq.io |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2289 | 31 | 2296 | Ron's Real Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2290 | 31 | 2297 | Ron's Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2291 | 31 | 2298 | Ronald Records | ronaldrecords.club | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -2333,10 +2333,10 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2300 | 31 | 2307 | Ross's Rock Emporium & Chicago Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2301 | 31 | 2308 | Rotten Island Records | rottenislandrecords.com | shopify | SCRAPER_BUILT_TESTED | 1 | 0/1 geldig | private QA en marktgate beoordelen |
 | 2302 | 31 | 2309 | Rotten princess records east | rottenprincessrecords.bandcamp.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2303 | 31 | 2310 | Rough Trade Above; Rough Trade Below | roughtrade.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
-| 2304 | 31 | 2311 | Round Again Records | roundagainrecordsri.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2303 |  | 2310 | Rough Trade Above; Rough Trade Below | roughtrade.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
+| 2304 |  | 2311 | Round Again Records | roundagainrecordsri.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2305 | 31 | 2312 | Round Hill Music Co. | roundhillmusicco.com | shopify | SCRAPER_BUILT_TESTED | 14 | 0/2 geldig | private QA en marktgate beoordelen |
-| 2306 | 31 | 2313 | Round Trip Records | roundtriprecords.store |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
+| 2306 |  | 2313 | Round Trip Records | roundtriprecords.store |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
 | 2307 | 31 | 2314 | Roundabout Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2308 | 31 | 2315 | Roundabout Records | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2309 | 31 | 2316 | Route 66 Underground Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
@@ -2347,9 +2347,9 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2314 | 31 | 2321 | RPM Records | rpmrecordstc.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2315 | 31 | 2322 | RPM Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2316 | 31 | 2323 | RPM Records | linktr.ee |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 2317 | 31 | 2324 | rpmNH: records, posters and memorabilia | rpmnh.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2317 |  | 2324 | rpmNH: records, posters and memorabilia | rpmnh.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2318 | 31 | 2325 | RRRecords | rrrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2319 | 31 | 2326 | Rt 18 Antique Mall | rt18antiquemall.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2319 |  | 2326 | Rt 18 Antique Mall | rt18antiquemall.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2320 | 31 | 2327 | Ru Linn Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2321 | 31 | 2328 | Ruby Peak Music | rubypeakmusic.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2322 | 31 | 2329 | Ruinous Revived: Vintage Lifestyle & Houseplants | ruinousrevived.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
@@ -2361,12 +2361,12 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2328 | 31 | 2335 | Rustic Music | rusticmusic.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2329 | 31 | 2336 | Rusty Rose LLC |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2330 | 31 | 2337 | Rusty's Antiques & Vintage Collectibles Indoor Flea Market | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 2331 | 31 | 2338 | S.A.G.E. Collective | sagecollective.biz |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
+| 2331 |  | 2338 | S.A.G.E. Collective | sagecollective.biz |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
 | 2332 | 31 | 2339 | S&J Stereo |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2333 | 31 | 2340 | SAFE Records LLC | safe-records.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2333 |  | 2340 | SAFE Records LLC | safe-records.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2334 | 31 | 2341 | Saint Marie Records | saintmarierecords.com | shopify | SCRAPER_BUILT_TESTED | 15 | 1/2 geldig | private QA en marktgate beoordelen |
-| 2335 | 31 | 2342 | Saints Alley Records | saintsalleyrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 2336 | 31 | 2343 | Salad Days Records | saladdaysrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2335 |  | 2342 | Saints Alley Records | saintsalleyrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2336 |  | 2343 | Salad Days Records | saladdaysrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2337 | 31 | 2344 | Salty Dog Records Sarasota | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2338 | 31 | 2345 | Salty Dog Records Venice | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2339 | 31 | 2346 | Salty's Jukebox | saltysj.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -2375,12 +2375,12 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2342 | 31 | 2349 | San Diego Vintage Collectables- Open By Appointment | sdvintagecollectables.com | shopify | SCRAPER_BUILT_TESTED | 5 | 0/1 geldig | private QA en marktgate beoordelen |
 | 2343 | 31 | 2350 | Sanford's Vintage | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2344 | 31 | 2351 | Sans Backup Plan Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2345 | 31 | 2352 | Sarasota Music Archive | sarasotamusicarchive.org |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: TimeoutError |
+| 2345 |  | 2352 | Sarasota Music Archive | sarasotamusicarchive.org |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: TimeoutError |
 | 2346 | 31 | 2353 | Satellite Records | satelliterecordskalamazoo.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2347 | 31 | 2354 | Savvy Vinyl Records | savvyvinylrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2347 |  | 2354 | Savvy Vinyl Records | savvyvinylrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2348 | 31 | 2355 | Sax and Blue | saxandblue.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2349 | 31 | 2356 | SAXONWAX (CLOSED) - specialty 45rpm Records 1950s - 60s - buy & sell |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2350 | 31 | 2357 | SCARCE-LY Used Books & Records | scarcelyused.org |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2350 |  | 2357 | SCARCE-LY Used Books & Records | scarcelyused.org | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 2351 | 31 | 2358 | Scavengers Marketplace | scavengersmarketplace.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2352 | 31 | 2359 | Schoolkids Records | schoolkidsrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2353 | 31 | 2360 | Schoolkids Records | schoolkidsvinyl.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -2389,7 +2389,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2356 | 31 | 2363 | Scratched Vinyl | scratchedvinylbarrington.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2357 | 31 | 2364 | Screaming Earth Records | screamingearthrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2358 | 31 | 2365 | Screwed Up Records & Tapes | screweduprecords.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 2359 | 31 | 2366 | Sea Hive Marketplace | seahivemarketplace.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_429 |
+| 2359 |  | 2366 | Sea Hive Marketplace | seahivemarketplace.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2360 | 32 | 2367 | Seasick Records | seasickbham.com | shopify | SCRAPER_BUILT_TESTED | 13 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2361 | 32 | 2368 | Seattle Records CDs cassettes turntables | seattlerecords.net | shopify | SCRAPER_BUILT_TESTED | 13 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2362 | 32 | 2369 | Second Chance Records LLC | secondchancerecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -2404,12 +2404,12 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2371 | 32 | 2378 | sell your vinyl collection | sellyourvinylcollection.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2372 | 32 | 2379 | Semicentury Records & More | semicentury.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2373 | 32 | 2380 | Sentinel Vinyl | sentinelvinyl.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2374 | 32 | 2381 | Seoul Records | seoulrcds.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2374 |  | 2381 | Seoul Records | seoulrcds.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2375 | 32 | 2382 | Sequoia Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2376 | 32 | 2383 | Sessions Vinyl Room | sessionsvinylroom.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 2377 | 32 | 2384 | Seventh Avenue Vintage & Vinyl | flipthisflipthat.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2378 | 32 | 2385 | Shadows of the Past |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2379 | 32 | 2386 | Shady Dog Record & Disc Exchange | shadydog.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2379 |  | 2386 | Shady Dog Record & Disc Exchange | shadydog.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2380 | 32 | 2387 | Shady Grove Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2381 | 32 | 2388 | Shady Lane Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2382 | 32 | 2389 | Shady Rest Vintage & Vinyl | shadyrestchicago.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -2418,12 +2418,12 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2385 | 32 | 2392 | Shamrock Music |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2386 | 32 | 2393 | Shangri-La Records | shangri.com | woocommerce | SCRAPER_BUILT_TESTED | 1 | 0/1 geldig | private QA en marktgate beoordelen |
 | 2387 | 32 | 2394 | Shellshock Records | shellshockrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2388 | 32 | 2395 | Sheridan Antiques | sheridanantiques.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2388 |  | 2395 | Sheridan Antiques | sheridanantiques.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2389 | 32 | 2396 | Ship To Shore Books, Records & Coffee | shiptoshorelorain.square.site | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2390 | 32 | 2397 | Shipwrecked Cards & Collectibles | shipwreckedcollectibles.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2391 | 32 | 2398 | Shock Vinyl |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2392 | 32 | 2399 | Sholas Sales |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2393 | 32 | 2400 | Shop At Ice Cream | shopaticecream.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2393 |  | 2400 | Shop At Ice Cream | shopaticecream.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2394 | 32 | 2401 | Shrimati's | shrimatis.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2395 | 32 | 2402 | Shuga Records | shugarecords.com | shopify | SCRAPER_BUILT_TESTED | 19 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2396 | 32 | 2403 | Shut Up & Listen Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
@@ -2433,11 +2433,11 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2400 | 32 | 2407 | Side One Records | sideonerecords.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2401 | 32 | 2408 | Sidetracks Music | sidetracksmusic.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2402 | 32 | 2409 | Sig's Lagoon Record Shop | sigslagoon.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2403 | 32 | 2410 | Signal Records | signalrecordschicago.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2403 |  | 2410 | Signal Records | signalrecordschicago.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2404 | 32 | 2411 | Silver Factory Books and Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2405 | 32 | 2412 | Silver Platters; Silver Platters Lynnwood; Silver Platters SoDo | silverplatters.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2406 | 32 | 2413 | Simco Audio and Vinyl Records | simcoaudio.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 2407 | 32 | 2414 | Simple Finds Consignment Designer Outlet Mall | simplefindsga.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2407 |  | 2414 | Simple Finds Consignment Designer Outlet Mall | simplefindsga.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2408 | 32 | 2415 | Singles Going Steady | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2409 | 32 | 2416 | Siples Records | ebay.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2410 | 32 | 2417 | Siren Records | sirenrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -2451,7 +2451,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2418 | 32 | 2425 | Skele-Tone Records | skeletonerecs.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2419 | 32 | 2426 | Skeleton Dust Records | skeletondustrecords.com | shopify | SCRAPER_BUILT_TESTED | 3 | 1/2 geldig | private QA en marktgate beoordelen |
 | 2420 | 32 | 2427 | Skeletunes Records | skeletunesrecords.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
-| 2421 | 32 | 2428 | Skinnies Records | skinniesrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2421 |  | 2428 | Skinnies Records | skinniesrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2422 | 32 | 2429 | Skips Records And Music Store | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2423 | 32 | 2430 | Skratchy's Antiques & Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2424 | 32 | 2431 | Skull-Face Books & Vinyl |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
@@ -2477,15 +2477,15 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2444 | 32 | 2451 | Solar Mountain Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2445 | 32 | 2452 | Sold Out Vinyl Records | soldoutvinylrecords.com | shopify | SCRAPER_BUILT_TESTED | 12 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2446 | 32 | 2453 | Soldato Books & Records | soldatobooks.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2447 | 32 | 2454 | Solo Records & Tapes | solorecordsmi.wixsite.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
+| 2447 |  | 2454 | Solo Records & Tapes | solorecordsmi.wixsite.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
 | 2448 | 32 | 2455 | SolSta Records | solstarecords.com | shopify | SCRAPER_BUILT_TESTED | 4 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2449 | 32 | 2456 | Som Records | somrecordsdc.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2450 | 32 | 2457 | SOMA Sounds | somasoundsrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2451 | 32 | 2458 | Somewhere In Time - That 70s Shop | that70sshopyakima.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2451 |  | 2458 | Somewhere In Time - That 70s Shop | that70sshopyakima.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2452 | 32 | 2459 | Sonic Ascension Records | sonicascensionrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2453 | 32 | 2460 | Sonic Boom Records | sonicboomrecords.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2454 | 32 | 2461 | Sonic Rainbow Inc. | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 2455 | 32 | 2462 | Sonido Del Valle | sonidodelvalle.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2455 |  | 2462 | Sonido Del Valle | sonidodelvalle.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2456 | 32 | 2463 | Sonidos! Music & More | sonidosmusicshop.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2457 | 32 | 2464 | Sonora Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2458 | 32 | 2465 | SOOK Vinyl & Vintage | sookvinyl.com | shopify | SCRAPER_BUILT_TESTED | 3 | 0/2 geldig | private QA en marktgate beoordelen |
@@ -2506,24 +2506,24 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2473 | 33 | 2480 | Sound Effects | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2474 | 33 | 2481 | Sound Exchange | soundexchangetampabay.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2475 | 33 | 2482 | Sound Exchange |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2476 | 33 | 2483 | Sound Exchange - WE BUY RECORDS, CDS & Turntables - ALWAYS PAYING THE MOST! | soundexchangehouston.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2476 |  | 2483 | Sound Exchange - WE BUY RECORDS, CDS & Turntables - ALWAYS PAYING THE MOST! | soundexchangehouston.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2477 | 33 | 2484 | Sound Go Round | soundgoroundny.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2478 | 33 | 2485 | Sound House Records | soundhouserecordsny.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2479 | 33 | 2486 | Sound Off Records & Hi-Fi | soundoffrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2480 | 33 | 2487 | Sound Platters | soundplatters.com | shopify | SCRAPER_BUILT_TESTED | 19 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2481 | 33 | 2488 | Sound Revolution - RECORDS • TAPES • CDS • GIFTS; Sound Revolution Records, Tapes, CDs & Gifts | soundrevolutionhtx.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2482 | 33 | 2489 | Sound Shack |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2483 | 33 | 2490 | Sound Shack Kingston | soundshacknewburgh.wixsite.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
+| 2483 |  | 2490 | Sound Shack Kingston | soundshacknewburgh.wixsite.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
 | 2484 | 33 | 2491 | Sound Spectrum | soundspectrum1967.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2485 | 33 | 2492 | Sound Storm Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2486 | 33 | 2493 | Soundcheck Records Inc | soundcheckrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2487 | 33 | 2494 | Soundroom | soundroommusic.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2488 | 33 | 2495 | Sounds Good Music | soundsgoodmusik.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2488 |  | 2495 | Sounds Good Music | soundsgoodmusik.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2489 | 33 | 2496 | Sounds Good Music House | soundsgoodcatskills.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2490 | 33 | 2497 | Sounds Like Sound |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2491 | 33 | 2498 | Sounds of Music |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2492 | 33 | 2499 | Soundsations Records | soundsationsrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 2493 | 33 | 2500 | Soundscape Records | soundscape.storenvy.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2492 |  | 2499 | Soundsations Records | soundsationsrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2493 |  | 2500 | Soundscape Records | soundscape.storenvy.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2494 | 33 | 2501 | Soundtracks | soundtracksbeverly.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2495 | 33 | 2502 | Soundtrax | soundtraxrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2496 | 33 | 2503 | South Metro Music | southmetromusic.com | shopify | SCRAPER_BUILT_TESTED | 13 | 0/2 geldig | private QA en marktgate beoordelen |
@@ -2556,7 +2556,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2523 | 33 | 2530 | Spincycle Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2524 | 33 | 2531 | spindizz |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2525 | 33 | 2532 | Spindles Music Shack |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2526 | 33 | 2533 | Spinnaker Records | spinnakercd.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2526 |  | 2533 | Spinnaker Records | spinnakercd.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2527 | 33 | 2534 | Spinning Plate Records | spinningplaterecords.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2528 | 33 | 2535 | Spinning Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2529 | 33 | 2536 | Spinning Threads |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
@@ -2566,22 +2566,22 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2533 | 33 | 2540 | Spoonful Records | spoonfulrecordsohio.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2534 | 33 | 2541 | Square Cat Vinyl | squarecatvinyl.com | shopify | SCRAPER_BUILT_TESTED | 18 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2535 | 33 | 2542 | Square Dog Books, Movies & Music | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 2536 | 33 | 2543 | Squeezebox Books & Music Inc | squeezeboxbooks.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 2537 | 33 | 2544 | SqueezeBox Records | squeezeboxrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2536 |  | 2543 | Squeezebox Books & Music Inc | squeezeboxbooks.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2537 |  | 2544 | SqueezeBox Records | squeezeboxrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2538 | 33 | 2545 | Sst Records Inc | sstsuperstore.com | shopify | SCRAPER_BUILT_TESTED | 8 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2539 | 33 | 2546 | St. Andrews Sound Collective |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2540 | 33 | 2547 | St. Louis Antique Mall | antiquemallstlouis.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2541 | 33 | 2548 | St. Pete Records | stpeterecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2542 | 33 | 2549 | Stairway to Past Present and Future Collectibles | ebay.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 2543 | 33 | 2550 | Stairway to Vinyl | triplethreatsports.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2543 |  | 2550 | Stairway to Vinyl | triplethreatsports.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2544 | 33 | 2551 | Stan's Record Bar | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2545 | 33 | 2552 | Standards | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2546 | 33 | 2553 | Stardust Alley Vinyl Records at Barnacle Betty's Antique and Art Emporium |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2547 | 33 | 2554 | Stardust Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2548 | 33 | 2555 | Stardust Records and Collectibles | stardustrecords.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2549 | 33 | 2556 | Stargazer Records | stargazerrecordsnw.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2550 | 33 | 2557 | Stash Records | stashrecordsnw.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
-| 2551 | 33 | 2558 | State Street Records | statestreetrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2550 |  | 2557 | Stash Records | stashrecordsnw.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2551 |  | 2558 | State Street Records | statestreetrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2552 | 33 | 2559 | Static Age | staticagemc.square.site | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2553 | 33 | 2560 | Static Age Records | staticagenc.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2554 | 33 | 2561 | Static Age Vintage | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -2590,7 +2590,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2557 | 33 | 2564 | Static Station | static-station.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2558 | 33 | 2565 | Static Tape Video | statictapevideo.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2559 | 33 | 2566 | Station 1 Books & Vinyl | stationonerecords.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2560 | 34 | 2567 | Stax Of Trax | staxoftrax.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2560 |  | 2567 | Stax Of Trax | staxoftrax.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2561 | 34 | 2568 | Stay Tuned Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2562 | 34 | 2569 | Steady Beat Records | steadybeatrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2563 | 34 | 2570 | Steelworker Records | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -2598,7 +2598,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2565 | 34 | 2572 | Stereo Jack's Records | stereojacks.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2566 | 34 | 2573 | Stereo Stereo | stereostereopgh.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2567 | 34 | 2574 | Stereo Unlimited | stereounlimitedsd.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2568 | 34 | 2575 | Sterling Exchange Record Emporium | recordsmtsterling.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2568 |  | 2575 | Sterling Exchange Record Emporium | recordsmtsterling.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2569 | 34 | 2576 | Sterling Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2570 | 34 | 2577 | Steve's Downtown Music | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2571 | 34 | 2578 | Steve's Record Store | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -2607,12 +2607,12 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2574 | 34 | 2581 | Stingray Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2575 | 34 | 2582 | Stinkweeds Record Store | stinkweeds.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2576 | 34 | 2583 | Stockton Friends of the Library Bookstore | stocktonlibraryfriends.org | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2577 | 34 | 2584 | Stones Trading Post | stonestradingpost.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2577 |  | 2584 | Stones Trading Post | stonestradingpost.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2578 | 34 | 2585 | Stonykill Coffee & Records | stonykillcoffee.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2579 | 34 | 2586 | Stooz Records | newtonfarmny.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2580 | 34 | 2587 | Stories & Songs- GA | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2581 | 34 | 2588 | Str33t Records | str33trecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2582 | 34 | 2589 | Straightaway Records | straightawayrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2582 |  | 2589 | Straightaway Records | straightawayrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2583 | 34 | 2590 | Strand Street Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2584 | 34 | 2591 | Stranded Records NYC; Stranded Records Oakland; Stranded Records SF | strandedrecords.com | shopify | SCRAPER_BUILT_TESTED | 19 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2585 | 34 | 2592 | Strange Maine |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
@@ -2623,7 +2623,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2590 | 34 | 2597 | Street Corner Music | streetcornermusic.co | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2591 | 34 | 2598 | Streetlight Records | streetlightrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2592 | 34 | 2599 | Strictly Discs | shop.strictlydiscs.com | shopify | SCRAPER_BUILT_TESTED | 7 | 0/2 geldig | private QA en marktgate beoordelen |
-| 2593 | 34 | 2600 | Strictly Vinyl Records | strictlyvinylrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2593 |  | 2600 | Strictly Vinyl Records | strictlyvinylrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2594 | 34 | 2601 | Stripes on Main | stripesvintage.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 2595 | 34 | 2602 | Studio 931 |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2596 | 34 | 2603 | Studio Records | studiorecordstulsa.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -2637,11 +2637,11 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2604 | 34 | 2611 | Sunday Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2605 | 34 | 2612 | Sundew Records and Plants | sundewrecordsandplants.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2606 | 34 | 2613 | Sundown Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 2607 | 34 | 2614 | Sunny Shop | sunnysurfcity.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2607 |  | 2614 | Sunny Shop | sunnysurfcity.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2608 | 34 | 2615 | Sunrise Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2609 | 34 | 2616 | Sunset Club Records / JustArts | sunsetclubrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2610 | 34 | 2617 | Sunset Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2611 | 34 | 2618 | Sunsets On Wax | sunsetsonwax.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_401 |
+| 2611 |  | 2618 | Sunsets On Wax | sunsetsonwax.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2612 | 34 | 2619 | Sunshine Daydream O'Fallon, MO | sunshinedaydream.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 2613 | 34 | 2620 | Sunshine Records | sunshinerecordshop.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2614 | 34 | 2621 | Super Stuff Records inside Rebus Works; Super Stuff Records inside The Good Old Co. | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -2656,32 +2656,32 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2623 | 34 | 2630 | Sweet Melissa Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2624 | 34 | 2631 | Sweet Repeat Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2625 | 34 | 2632 | Sweet Repeat Records Gettysburg | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 2626 | 34 | 2633 | Sweet Side Records | fb.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2626 |  | 2633 | Sweet Side Records | fb.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2627 | 34 | 2634 | Sweet Spot Audio | sweetspotaudiorecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2628 | 34 | 2635 | Sweet Vinyl Cafe | sweetvinylcafe.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2629 | 34 | 2636 | Sweeten Creek Antiques & Collectibles, LLC | sweetencreekantiques.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2630 | 34 | 2637 | Switz-Mix Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2631 | 34 | 2638 | Sydney Lynn's Little Book Shop & Vinyl | discogs.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: DUPLICATE_DOMAIN |
-| 2632 | 34 | 2639 | Synista Sounds Entertainment | synistasoundsent.yolasite.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 2632 |  | 2639 | Synista Sounds Entertainment | synistasoundsent.yolasite.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 2633 | 34 | 2640 | Synth and Soul | synthandsoul.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2634 | 34 | 2641 | Syracuse Vintage Vinyl |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2635 | 34 | 2642 | T Bag Records | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 2636 | 34 | 2643 | T-Bones Records & Cafe | tbonescafe.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 2636 |  | 2643 | T-Bones Records & Cafe | tbonescafe.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 2637 | 34 | 2644 | Taang! Records | taang.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2638 | 34 | 2645 | Tad's Record Inc | tadsrecord.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2639 | 34 | 2646 | Tailgate Music |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2640 | 34 | 2647 | Take Care Records | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2641 | 34 | 2648 | Tasty wax records | tastywaxrecords.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2642 | 34 | 2649 | Taurus Records | taurusboston.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2642 |  | 2649 | Taurus Records | taurusboston.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2643 | 34 | 2650 | TC Vintage |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2644 | 34 | 2651 | Technique Records | techniquerecords.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2645 | 34 | 2652 | Telegraph Autonomous Zone | telegraphnl.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2646 | 34 | 2653 | Temple Music | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 2647 | 34 | 2654 | Tender Hooligan | tenderhooligancv.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2647 |  | 2654 | Tender Hooligan | tenderhooligancv.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2648 | 34 | 2655 | Tens of Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2649 | 34 | 2656 | Terrapin Station | terrapinstationofmurray.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 2650 | 34 | 2657 | Thanks For Listening | thanksforlisteningrecordshop.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2651 | 34 | 2658 | Thanksgiving "not just" Rock Expo | notjustrockexpo.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2651 |  | 2658 | Thanksgiving "not just" Rock Expo | notjustrockexpo.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2652 | 34 | 2659 | That's Entertainment | thatse.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2653 | 34 | 2660 | The 'In' Groove | theingroove.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2654 | 34 | 2661 | THE 42ND SYMPHONY | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -2701,9 +2701,9 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2668 | 35 | 2675 | The Business | thebusinessanacortes.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2669 | 35 | 2676 | The Carlisle Antique Mall | thebestvendors.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2670 | 35 | 2677 | The Cave | thecavestores.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2671 | 35 | 2678 | The CENTRAL JERSEY Record & CD Show; The Long Island Music Lover's Faire; The Second Saturday Record and CD Show; The WESTCHESTER Record & CD Show; Too Soft LLC | showsandexpos.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2671 |  | 2678 | The CENTRAL JERSEY Record & CD Show; The Long Island Music Lover's Faire; The Second Saturday Record and CD Show; The WESTCHESTER Record & CD Show; Too Soft LLC | showsandexpos.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2672 | 35 | 2679 | The Chaotic Collector | chaoticcollector.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 2673 | 35 | 2680 | The Clearwater Record Shop | clearwaterrecordshow.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2673 |  | 2680 | The Clearwater Record Shop | clearwaterrecordshow.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2674 | 35 | 2681 | The Cleveland Rocks Shop | clevelandrocksppf.org | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2675 | 35 | 2682 | The Consignment Shack | theconsignmentshack.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2676 | 35 | 2683 | The Copper Kettle Antiques | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -2718,7 +2718,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2685 | 35 | 2692 | The Ear | couchesrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2686 | 35 | 2693 | The Eclectible Shop | theeclectibleshop.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2687 | 35 | 2694 | The Edge Record Store |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2688 | 35 | 2695 | The Electronic Used Car Record Book | electroniccarbook.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2688 |  | 2695 | The Electronic Used Car Record Book | electroniccarbook.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2689 | 35 | 2696 | The Elm | theelmhenderson.com | shopify | SCRAPER_BUILT_TESTED | 4 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2690 | 35 | 2697 | The Emporium | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2691 | 35 | 2698 | The Emporium | mqtemp.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
@@ -2734,7 +2734,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2701 | 35 | 2708 | The Full Circle Record Shop |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2702 | 35 | 2709 | The Fuzzy Needle; The Fuzzy Needle Records & Books | thefuzzyneedle.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2703 | 35 | 2710 | The G Spot Modern Retro Thrift Boutique | thegspotthrift.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2704 | 35 | 2711 | The Gallery | galleryofbrainerd.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2704 |  | 2711 | The Gallery | galleryofbrainerd.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2705 | 35 | 2712 | The Game Gallery | gamegallerypa.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2706 | 35 | 2713 | The Gate Record Store | thegaterecordstore.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2707 | 35 | 2714 | The Gatefold |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
