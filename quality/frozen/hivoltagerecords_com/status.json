@@ -1,0 +1,132 @@
+{
+  "fingerprint": "9a85d7d6d3f557b220d89c12d59536a7ca2eb60e8e6d52acdf9a921714d4d22f",
+  "domain": "hivoltagerecords.com",
+  "batch": 55,
+  "repair_attempts": 3,
+  "repair_modes": [
+    "ean"
+  ],
+  "admitted": true,
+  "status": "FROZEN",
+  "run_id": "47784153250",
+  "updated_at": "2026-12-07T08:51:03.978479+00:00",
+  "evidence": {
+    "domain": "hivoltagerecords.com",
+    "route": "https://hivoltagerecords.com/products.json?limit=20&page=1",
+    "observed_at": "2026-12-07T08:51:03.978345+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 3,
+      "status": "REVIEW",
+      "reason": "invalid_detail_gtin",
+      "run_id": "39373494403"
+    },
+    {
+      "batch": 22,
+      "status": "APPROVED",
+      "reason": null,
+      "run_id": "41594566238"
+    },
+    {
+      "batch": 53,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47498475462"
+    },
+    {
+      "batch": 54,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47625867375"
+    },
+    {
+      "batch": 55,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47784153250"
+    }
+  ],
+  "approved_route": "https://hivoltagerecords.com/products.json?limit=20&page=1",
+  "admission_evidence": {
+    "domain": "hivoltagerecords.com",
+    "route": "https://hivoltagerecords.com/products.json?limit=20&page=1",
+    "observed_at": "2026-11-03T07:11:07.225191+00:00",
+    "requests": [
+      {
+        "url": "https://hivoltagerecords.com/products.json?limit=20&page=1",
+        "sha256": "bcebfa2b700a80a2312f5cd0d3209361ed2d979fe599cbfce8cd69085b263752"
+      },
+      {
+        "url": "https://hivoltagerecords.com/products/primitive-man-caustic-2lp-new?variant=67704487575607",
+        "sha256": "eccacbe668409d705f8271549443193e323c43043a7614678d95f4bc7347380b"
+      },
+      {
+        "url": "https://hivoltagerecords.com/products/eddie-lockjaw-davis-shirley-scott-moodsville-volume-4-moodsville-acoustic-sounds-series-lp-new-180g?variant=67700734066743",
+        "sha256": "5de7f495ee3dbb8f34b8f5e36599669d6ea88d865461e12d426d7ed24bbedbbd"
+      },
+      {
+        "url": "https://hivoltagerecords.com/products/jimmy-smith-the-sermon-blue-note-tone-poet-series-lp-new-180g?variant=67700733739063",
+        "sha256": "75a1c17924afb1d7181ee50cac00f11142d5f86a8c1f8065fc7767a23c539d22"
+      }
+    ],
+    "listing_records": 20,
+    "detail_checked": 3,
+    "valid_eans": 3,
+    "details": [
+      {
+        "url": "https://hivoltagerecords.com/products/primitive-man-caustic-2lp-new?variant=67704487575607",
+        "price": "26.99",
+        "currency": "USD",
+        "ean": "00781676454419",
+        "condition": "new"
+      },
+      {
+        "url": "https://hivoltagerecords.com/products/eddie-lockjaw-davis-shirley-scott-moodsville-volume-4-moodsville-acoustic-sounds-series-lp-new-180g?variant=67700734066743",
+        "price": "32.99",
+        "currency": "USD",
+        "ean": "00888072763272",
+        "condition": "new"
+      },
+      {
+        "url": "https://hivoltagerecords.com/products/jimmy-smith-the-sermon-blue-note-tone-poet-series-lp-new-180g?variant=67700733739063",
+        "price": "38.99",
+        "currency": "USD",
+        "ean": "00602465247824",
+        "condition": "new"
+      }
+    ],
+    "database_write": false,
+    "price_quality": {
+      "status": "pass",
+      "flags": [],
+      "records_checked": 20,
+      "unique_prices": 10,
+      "shipping_hits": 0,
+      "currencies": [
+        "USD"
+      ]
+    },
+    "status": "APPROVED"
+  }
+}
