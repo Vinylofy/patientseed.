@@ -1,0 +1,62 @@
+{
+  "fingerprint": "627c3817a85ee0b73330c6c9e751f4e045f37488c61bc0f6531ff43d61e9e4d8",
+  "domain": "recordpusher.com",
+  "batch": 56,
+  "repair_attempts": 3,
+  "repair_modes": [],
+  "admitted": false,
+  "status": "FROZEN",
+  "run_id": "48047276756",
+  "updated_at": "2026-12-08T11:11:42.186354+00:00",
+  "evidence": {
+    "domain": "recordpusher.com",
+    "route": "https://recordpusher.com/collections/all/products.json?limit=20&page=1",
+    "observed_at": "2026-12-08T11:11:42.186311+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 43,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "45373852334"
+    },
+    {
+      "batch": 54,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47625867375"
+    },
+    {
+      "batch": 55,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47784153250"
+    },
+    {
+      "batch": 56,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "48047276756"
+    }
+  ]
+}
