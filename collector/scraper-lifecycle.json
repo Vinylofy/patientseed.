@@ -79966,7 +79966,7 @@
       "source_url": "https://ralphsrecordstx.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -80147,7 +80147,7 @@
       "source_url": "https://rangemusicnyc.com/",
       "attempts": 2,
       "evidence": "Response size limit",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -80633,7 +80633,7 @@
       "source_url": "https://raunchrecords.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -80647,7 +80647,8 @@
           "reason": "URLError",
           "evidence": "https://raunchrecords.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "razzledazzlecr.com": {
       "row": 2042,
@@ -81227,7 +81228,7 @@
       "source_url": "https://wordupbooks.com/",
       "attempts": 2,
       "evidence": "HTTP_403",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -81241,7 +81242,8 @@
           "reason": "HTTP_403",
           "evidence": "https://wordupbooks.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "reckless.com": {
       "row": 2056,
@@ -81964,7 +81966,7 @@
       "source_url": "https://recordconnectionpa.com/",
       "attempts": 2,
       "evidence": "HTTP_403",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -81978,7 +81980,8 @@
           "reason": "HTTP_403",
           "evidence": "https://recordconnectionpa.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "247actionauction.com": {
       "row": 2081,
@@ -82179,7 +82182,7 @@
       "source_url": "https://recordguys.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -82193,7 +82196,8 @@
           "reason": "URLError",
           "evidence": "https://recordguys.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "recordhead.biz": {
       "row": 2086,
@@ -82268,7 +82272,7 @@
       "source_url": "https://recordheavenmusicstore.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -82282,7 +82286,8 @@
           "reason": "URLError",
           "evidence": "https://recordheavenmusicstore.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "recordhighvinyl.com": {
       "row": 2088,
@@ -82420,7 +82425,7 @@
       "source_url": "https://recordmuseum.net/",
       "attempts": 2,
       "evidence": "RemoteDisconnected",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -82434,7 +82439,8 @@
           "reason": "RemoteDisconnected",
           "evidence": "https://recordmuseum.net/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "recordoutlet.com": {
       "row": 2093,
@@ -83447,7 +83453,7 @@
       "source_url": "https://richardsrecordedmemories.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -83461,7 +83467,8 @@
           "reason": "Invalid public source",
           "evidence": "https://richardsrecordedmemories.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "recordsthegoodkind.com": {
       "row": 2120,
@@ -83473,7 +83480,7 @@
       "source_url": "https://recordsthegoodkind.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -83487,7 +83494,8 @@
           "reason": "URLError",
           "evidence": "https://recordsthegoodkind.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "recordsandrarities.com": {
       "row": 2121,
@@ -83968,7 +83976,7 @@
       "source_url": "https://recycledrecordslp.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -83982,7 +83990,8 @@
           "reason": "URLError",
           "evidence": "https://recycledrecordslp.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "recrecreno.com": {
       "row": 2138,
@@ -84135,7 +84144,7 @@
       "source_url": "https://redbirdmusicstore.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -84149,7 +84158,8 @@
           "reason": "URLError",
           "evidence": "https://redbirdmusicstore.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "redbullrecords.com": {
       "row": 2142,
@@ -84161,7 +84171,7 @@
       "source_url": "https://redbullrecords.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -84175,7 +84185,8 @@
           "reason": "Invalid public source",
           "evidence": "https://redbullrecords.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "reddevilrecords.net": {
       "row": 2143,
@@ -84313,7 +84324,7 @@
       "source_url": "https://rediscoverrecords.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -84327,7 +84338,8 @@
           "reason": "URLError",
           "evidence": "https://rediscoverrecords.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "redscrollrecords.com": {
       "row": 2151,
@@ -85022,7 +85034,7 @@
       "source_url": "https://resignationrecords.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -85036,7 +85048,8 @@
           "reason": "Invalid public source",
           "evidence": "https://resignationrecords.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "getresurrected.com": {
       "row": 2171,
@@ -85472,7 +85485,7 @@
       "source_url": "https://retrostereo.org/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -85486,7 +85499,8 @@
           "reason": "URLError",
           "evidence": "https://retrostereo.org/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "retrofitrecs.com": {
       "row": 2187,
@@ -85723,7 +85737,7 @@
       "source_url": "https://doddsrecordshop.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -85737,7 +85751,8 @@
           "reason": "Invalid public source",
           "evidence": "https://doddsrecordshop.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "reverierecordshop.com": {
       "row": 2194,
@@ -86019,7 +86034,7 @@
       "source_url": "https://therevct.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -86033,7 +86048,8 @@
           "reason": "Invalid public source",
           "evidence": "https://therevct.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "revolutionrecordsfl.com": {
       "row": 2201,
@@ -86108,7 +86124,7 @@
       "source_url": "https://revolverrecordsinc.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -86122,7 +86138,8 @@
           "reason": "Invalid public source",
           "evidence": "https://revolverrecordsinc.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "revolverrecordsnc.com": {
       "row": 2207,
@@ -86351,7 +86368,7 @@
       "source_url": "https://rhemamusiccompany.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -86365,7 +86382,8 @@
           "reason": "URLError",
           "evidence": "https://rhemamusiccompany.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "rhinebeckvinylvault.com": {
       "row": 2213,
@@ -86628,7 +86646,7 @@
       "source_url": "https://withthefamilyentertainment.com/",
       "attempts": 2,
       "evidence": "HTTP_403",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -86642,7 +86660,8 @@
           "reason": "HTTP_403",
           "evidence": "https://withthefamilyentertainment.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "rightbrainrecordstore.com": {
       "row": 2228,
@@ -86843,7 +86862,7 @@
       "source_url": "https://ringtailrecords.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -86857,7 +86876,8 @@
           "reason": "URLError",
           "evidence": "https://ringtailrecords.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "therinkgallery.com": {
       "row": 2233,
@@ -87184,7 +87204,7 @@
       "source_url": "https://rcvsa.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -87198,7 +87218,8 @@
           "reason": "URLError",
           "evidence": "https://rcvsa.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "riverbendrecords.com": {
       "row": 2242,
@@ -87868,7 +87889,7 @@
       "source_url": "https://rockcitymusicco.com/",
       "attempts": 2,
       "evidence": "Response size limit",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -87882,7 +87903,8 @@
           "reason": "Response size limit",
           "evidence": "https://rockcitymusicco.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "rockfantasy.com": {
       "row": 2257,
@@ -88020,7 +88042,7 @@
       "source_url": "https://delcopunk.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -88034,7 +88056,8 @@
           "reason": "Invalid public source",
           "evidence": "https://delcopunk.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "rocknrollland.com": {
       "row": 2261,
@@ -88109,7 +88132,7 @@
       "source_url": "https://rockofagesgardencitymi.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -88123,7 +88146,8 @@
           "reason": "URLError",
           "evidence": "https://rockofagesgardencitymi.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "rockonav.com": {
       "row": 2264,
@@ -88216,7 +88240,7 @@
       "source_url": "https://rockstarrecordstupelo.com/",
       "attempts": 2,
       "evidence": "HTTP_403",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -88230,7 +88254,8 @@
           "reason": "HTTP_403",
           "evidence": "https://rockstarrecordstupelo.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "rockarollarecords.bigcartel.com": {
       "row": 2267,
@@ -88846,7 +88871,7 @@
       "source_url": "https://rockinrecordsandmore.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -88860,7 +88885,8 @@
           "reason": "URLError",
           "evidence": "https://rockinrecordsandmore.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "rockinrubys.com": {
       "row": 2279,
@@ -89334,7 +89360,7 @@
       "source_url": "https://roguerecordsandmusic.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -89348,7 +89374,8 @@
           "reason": "Invalid public source",
           "evidence": "https://roguerecordsandmusic.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "rollinrecs.com": {
       "row": 2292,
@@ -89451,7 +89478,7 @@
       "source_url": "https://rollingstonesmusic.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -89465,7 +89492,8 @@
           "reason": "URLError",
           "evidence": "https://rollingstonesmusic.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "romeorecordsandcafe.com": {
       "row": 2294,
@@ -89540,7 +89568,7 @@
       "source_url": "https://romeos-record-shop.keeq.io/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -89554,7 +89582,8 @@
           "reason": "Invalid public source",
           "evidence": "https://romeos-record-shop.keeq.io/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "ronaldrecords.club": {
       "row": 2298,
@@ -90098,7 +90127,7 @@
       "source_url": "https://roughtrade.com/",
       "attempts": 3,
       "evidence": "Response size limit",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "source-recovery"
@@ -90112,7 +90141,8 @@
           "reason": "Response size limit",
           "evidence": "https://roughtrade.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "roundagainrecordsri.com": {
       "row": 2311,
@@ -90124,7 +90154,7 @@
       "source_url": "https://roundagainrecordsri.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -90138,7 +90168,8 @@
           "reason": "URLError",
           "evidence": "https://roundagainrecordsri.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "roundhillmusicco.com": {
       "row": 2312,
@@ -90241,7 +90272,7 @@
       "source_url": "https://roundtriprecords.store/",
       "attempts": 2,
       "evidence": "HTTP_404",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -90255,7 +90286,8 @@
           "reason": "HTTP_404",
           "evidence": "https://roundtriprecords.store/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "royalrecordshop.com": {
       "row": 2320,
@@ -90393,7 +90425,7 @@
       "source_url": "https://rpmnh.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -90407,7 +90439,8 @@
           "reason": "Invalid public source",
           "evidence": "https://rpmnh.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "rrrecords.com": {
       "row": 2325,
@@ -90482,7 +90515,7 @@
       "source_url": "https://rt18antiquemall.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -90496,7 +90529,8 @@
           "reason": "URLError",
           "evidence": "https://rt18antiquemall.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "rubypeakmusic.com": {
       "row": 2328,
@@ -91058,7 +91092,7 @@
       "source_url": "https://sagecollective.biz/",
       "attempts": 2,
       "evidence": "HTTP_404",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -91072,7 +91106,8 @@
           "reason": "HTTP_404",
           "evidence": "https://sagecollective.biz/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "safe-records.com": {
       "row": 2340,
@@ -91084,7 +91119,7 @@
       "source_url": "https://safe-records.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -91098,7 +91133,8 @@
           "reason": "URLError",
           "evidence": "https://safe-records.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "saintmarierecords.com": {
       "row": 2341,
@@ -91201,7 +91237,7 @@
       "source_url": "https://saintsalleyrecords.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -91215,7 +91251,8 @@
           "reason": "URLError",
           "evidence": "https://saintsalleyrecords.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "saladdaysrecords.com": {
       "row": 2343,
@@ -91227,7 +91264,7 @@
       "source_url": "https://saladdaysrecords.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -91241,7 +91278,8 @@
           "reason": "URLError",
           "evidence": "https://saladdaysrecords.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "saltysj.com": {
       "row": 2346,
@@ -91470,7 +91508,7 @@
       "source_url": "https://sarasotamusicarchive.org/",
       "attempts": 2,
       "evidence": "TimeoutError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -91484,7 +91522,8 @@
           "reason": "TimeoutError",
           "evidence": "https://sarasotamusicarchive.org/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "satelliterecordskalamazoo.com": {
       "row": 2353,
@@ -91559,7 +91598,7 @@
       "source_url": "https://savvyvinylrecords.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -91573,7 +91612,8 @@
           "reason": "Invalid public source",
           "evidence": "https://savvyvinylrecords.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "saxandblue.com": {
       "row": 2355,
@@ -92962,7 +93002,7 @@
       "source_url": "https://seoulrcds.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -92976,7 +93016,8 @@
           "reason": "Invalid public source",
           "evidence": "https://seoulrcds.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "sessionsvinylroom.com": {
       "row": 2383,
@@ -93132,7 +93173,7 @@
       "source_url": "https://shadydog.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -93146,7 +93187,8 @@
           "reason": "URLError",
           "evidence": "https://shadydog.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "shadyrestchicago.com": {
       "row": 2389,
@@ -93464,7 +93506,7 @@
       "source_url": "https://sheridanantiques.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -93478,7 +93520,8 @@
           "reason": "URLError",
           "evidence": "https://sheridanantiques.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "shiptoshorelorain.square.site": {
       "row": 2396,
@@ -93616,7 +93659,7 @@
       "source_url": "https://shopaticecream.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -93630,7 +93673,8 @@
           "reason": "Invalid public source",
           "evidence": "https://shopaticecream.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "shrimatis.com": {
       "row": 2401,
@@ -94066,7 +94110,7 @@
       "source_url": "https://signalrecordschicago.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -94080,7 +94124,8 @@
           "reason": "Invalid public source",
           "evidence": "https://signalrecordschicago.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "silverplatters.com": {
       "row": 2412,
@@ -94236,7 +94281,7 @@
       "source_url": "https://simplefindsga.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -94250,7 +94295,8 @@
           "reason": "Invalid public source",
           "evidence": "https://simplefindsga.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "sirenrecords.com": {
       "row": 2417,
@@ -95010,7 +95056,7 @@
       "source_url": "https://skinniesrecords.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -95024,7 +95070,8 @@
           "reason": "URLError",
           "evidence": "https://skinniesrecords.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "skyvalleyrecords.com": {
       "row": 2432,
@@ -96178,7 +96225,7 @@
       "source_url": "https://solorecordsmi.wixsite.com/",
       "attempts": 2,
       "evidence": "HTTP_404",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -96192,7 +96239,8 @@
           "reason": "HTTP_404",
           "evidence": "https://solorecordsmi.wixsite.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "solstarecords.com": {
       "row": 2455,
@@ -96421,7 +96469,7 @@
       "source_url": "https://that70sshopyakima.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -96435,7 +96483,8 @@
           "reason": "Invalid public source",
           "evidence": "https://that70sshopyakima.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "sonicascensionrecords.com": {
       "row": 2459,
@@ -96573,7 +96622,7 @@
       "source_url": "https://sonidodelvalle.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -96587,7 +96636,8 @@
           "reason": "URLError",
           "evidence": "https://sonidodelvalle.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "sonidosmusicshop.com": {
       "row": 2463,
@@ -97564,7 +97614,7 @@
       "source_url": "https://soundexchangehouston.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -97578,7 +97628,8 @@
           "reason": "Invalid public source",
           "evidence": "https://soundexchangehouston.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "soundgoroundny.com": {
       "row": 2484,
@@ -97933,7 +97984,7 @@
       "source_url": "https://soundshacknewburgh.wixsite.com/",
       "attempts": 2,
       "evidence": "HTTP_404",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -97947,7 +97998,8 @@
           "reason": "HTTP_404",
           "evidence": "https://soundshacknewburgh.wixsite.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "soundspectrum1967.com": {
       "row": 2491,
@@ -98289,7 +98341,7 @@
       "source_url": "https://soundsationsrecords.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -98303,7 +98355,8 @@
           "reason": "URLError",
           "evidence": "https://soundsationsrecords.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "soundscape.storenvy.com": {
       "row": 2500,
@@ -98315,7 +98368,7 @@
       "source_url": "https://soundscape.storenvy.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -98329,7 +98382,8 @@
           "reason": "Invalid public source",
           "evidence": "https://soundscape.storenvy.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "soundtracksbeverly.com": {
       "row": 2501,
@@ -99484,7 +99538,7 @@
       "source_url": "https://spinnakercd.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -99498,7 +99552,8 @@
           "reason": "URLError",
           "evidence": "https://spinnakercd.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "spinningplaterecords.com": {
       "row": 2534,
@@ -99909,7 +99964,7 @@
       "source_url": "https://squeezeboxbooks.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -99923,7 +99978,8 @@
           "reason": "URLError",
           "evidence": "https://squeezeboxbooks.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "squeezeboxrecords.com": {
       "row": 2544,
@@ -99935,7 +99991,7 @@
       "source_url": "https://squeezeboxrecords.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -99949,7 +100005,8 @@
           "reason": "URLError",
           "evidence": "https://squeezeboxrecords.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "sstsuperstore.com": {
       "row": 2545,
@@ -100178,7 +100235,7 @@
       "source_url": "https://triplethreatsports.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -100192,7 +100249,8 @@
           "reason": "URLError",
           "evidence": "https://triplethreatsports.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "stardustrecords.net": {
       "row": 2555,
@@ -100330,7 +100388,7 @@
       "source_url": "https://stashrecordsnw.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -100344,7 +100402,8 @@
           "reason": "Invalid public source",
           "evidence": "https://stashrecordsnw.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "statestreetrecords.com": {
       "row": 2558,
@@ -100356,7 +100415,7 @@
       "source_url": "https://statestreetrecords.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -100370,7 +100429,8 @@
           "reason": "Invalid public source",
           "evidence": "https://statestreetrecords.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "staticagemc.square.site": {
       "row": 2559,
@@ -100879,7 +100939,7 @@
       "source_url": "https://staxoftrax.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -100893,7 +100953,8 @@
           "reason": "URLError",
           "evidence": "https://staxoftrax.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "steadybeatrecords.com": {
       "row": 2569,
@@ -101248,7 +101309,7 @@
       "source_url": "https://recordsmtsterling.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -101262,7 +101323,8 @@
           "reason": "URLError",
           "evidence": "https://recordsmtsterling.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "stevensgames.com": {
       "row": 2579,
@@ -101526,7 +101588,7 @@
       "source_url": "https://stonestradingpost.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -101540,7 +101602,8 @@
           "reason": "URLError",
           "evidence": "https://stonestradingpost.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "stonykillcoffee.com": {
       "row": 2585,
@@ -101741,7 +101804,7 @@
       "source_url": "https://straightawayrecords.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -101755,7 +101818,8 @@
           "reason": "URLError",
           "evidence": "https://straightawayrecords.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "strandedrecords.com": {
       "row": 2591,
@@ -102327,7 +102391,7 @@
       "source_url": "https://strictlyvinylrecords.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -102341,7 +102405,8 @@
           "reason": "Invalid public source",
           "evidence": "https://strictlyvinylrecords.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "stripesvintage.com": {
       "row": 2601,
@@ -102828,7 +102893,7 @@
       "source_url": "https://sunnysurfcity.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -102842,7 +102907,8 @@
           "reason": "URLError",
           "evidence": "https://sunnysurfcity.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "sunsetclubrecords.com": {
       "row": 2616,
@@ -103510,7 +103576,7 @@
       "source_url": "https://fb.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -103524,7 +103590,8 @@
           "reason": "Invalid public source",
           "evidence": "https://fb.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "sweetspotaudiorecords.com": {
       "row": 2634,
@@ -103725,7 +103792,7 @@
       "source_url": "https://synistasoundsent.yolasite.com/",
       "attempts": 2,
       "evidence": "HTTP_403",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -103739,7 +103806,8 @@
           "reason": "HTTP_403",
           "evidence": "https://synistasoundsent.yolasite.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "synthandsoul.com": {
       "row": 2640,
@@ -103814,7 +103882,7 @@
       "source_url": "https://tbonescafe.com/",
       "attempts": 2,
       "evidence": "HTTP_403",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -103828,7 +103896,8 @@
           "reason": "HTTP_403",
           "evidence": "https://tbonescafe.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "taang.com": {
       "row": 2644,
@@ -104029,7 +104098,7 @@
       "source_url": "https://taurusboston.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -104043,7 +104112,8 @@
           "reason": "URLError",
           "evidence": "https://taurusboston.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "techniquerecords.com": {
       "row": 2651,
@@ -104209,7 +104279,7 @@
       "source_url": "https://tenderhooligancv.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -104223,7 +104293,8 @@
           "reason": "URLError",
           "evidence": "https://tenderhooligancv.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "terrapinstationofmurray.com": {
       "row": 2656,
@@ -104377,7 +104448,7 @@
       "source_url": "https://notjustrockexpo.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -104391,7 +104462,8 @@
           "reason": "URLError",
           "evidence": "https://notjustrockexpo.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "thatse.com": {
       "row": 2659,
@@ -105339,7 +105411,7 @@
       "source_url": "https://showsandexpos.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -105353,7 +105425,8 @@
           "reason": "URLError",
           "evidence": "https://showsandexpos.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "chaoticcollector.com": {
       "row": 2679,
@@ -105446,7 +105519,7 @@
       "source_url": "https://clearwaterrecordshow.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -105460,7 +105533,8 @@
           "reason": "Invalid public source",
           "evidence": "https://clearwaterrecordshow.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "clevelandrocksppf.org": {
       "row": 2681,
@@ -106085,7 +106159,7 @@
       "source_url": "https://electroniccarbook.com/",
       "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -106099,7 +106173,8 @@
           "reason": "URLError",
           "evidence": "https://electroniccarbook.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "theelmhenderson.com": {
       "row": 2696,
@@ -106918,7 +106993,7 @@
       "source_url": "https://galleryofbrainerd.com/",
       "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-12-07T14:10:53+00:00",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
       "final_status": null,
       "strategy_ids": [
         "source-recovery"
@@ -106932,7 +107007,8 @@
           "reason": "Invalid public source",
           "evidence": "https://galleryofbrainerd.com/"
         }
-      ]
+      ],
+      "duplicate_strategy": "source-recovery"
     },
     "gamegallerypa.com": {
       "row": 2712,
@@ -106942,9 +107018,23 @@
       "gate": "identity",
       "reason": "URLError",
       "source_url": "https://gamegallerypa.com/",
-      "attempts": 1,
+      "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-10-16T17:58:34+00:00"
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "URLError",
+          "evidence": "https://gamegallerypa.com/"
+        }
+      ]
     },
     "thegaterecordstore.com": {
       "row": 2713,
@@ -107013,13 +107103,79 @@
       "row": 2717,
       "name": "The Government Center",
       "domain": "thegovernmentcenter.com",
-      "status": "SOURCE_BLOCKED",
-      "gate": "identity",
-      "reason": "URLError",
+      "status": "ROUTE_REVIEW",
+      "gate": "catalog_route",
+      "reason": "no public catalog route passed an adapter contract",
       "source_url": "https://thegovernmentcenter.com/",
-      "attempts": 1,
-      "evidence": "URLError",
-      "last_attempt_at": "2026-10-16T17:58:34+00:00"
+      "attempts": 2,
+      "evidence": "no public catalog route passed an adapter contract",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "platform": "unknown",
+      "method_candidates": [
+        {
+          "platform": "shopify",
+          "route": "https://thegovernmentcenter.com/products.json?limit=20&page=1",
+          "score": 0,
+          "status": "ROUTE_REJECTED",
+          "reason": "HTTP_404"
+        },
+        {
+          "platform": "shopify",
+          "route": "https://thegovernmentcenter.com/collections/all/products.json?limit=20&page=1",
+          "score": 0,
+          "status": "ROUTE_REJECTED",
+          "reason": "HTTP_404"
+        },
+        {
+          "platform": "woocommerce",
+          "route": "https://thegovernmentcenter.com/wp-json/wc/store/v1/products?per_page=20&page=1",
+          "score": 0,
+          "status": "ROUTE_REJECTED",
+          "reason": "HTTP_404"
+        },
+        {
+          "platform": "squarespace",
+          "route": "https://thegovernmentcenter.com/api/0.1/collections/products?format=json",
+          "score": 0,
+          "status": "ROUTE_REJECTED",
+          "reason": "HTTP_404"
+        },
+        {
+          "platform": "squarespace",
+          "route": "https://thegovernmentcenter.com/api/0.1/collections/all/products?format=json",
+          "score": 0,
+          "status": "ROUTE_REJECTED",
+          "reason": "HTTP_404"
+        },
+        {
+          "platform": "bigcommerce",
+          "route": "https://thegovernmentcenter.com/api/storefront/products?limit=20&offset=0",
+          "score": 0,
+          "status": "ROUTE_REJECTED",
+          "reason": "HTTP_404"
+        },
+        {
+          "platform": "bigcommerce",
+          "route": "https://thegovernmentcenter.com/api/storefront/products?limit=20",
+          "score": 0,
+          "status": "ROUTE_REJECTED",
+          "reason": "HTTP_404"
+        }
+      ],
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "ROUTE_REVIEW",
+          "reason": "no public catalog route passed an adapter contract",
+          "evidence": "no public catalog route passed an adapter contract"
+        }
+      ]
     },
     "thegreatescapeonline.com": {
       "row": 2718,
@@ -107183,9 +107339,23 @@
       "gate": "identity",
       "reason": "URLError",
       "source_url": "https://headvinyl.com/",
-      "attempts": 1,
+      "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-10-16T17:58:34+00:00"
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "URLError",
+          "evidence": "https://headvinyl.com/"
+        }
+      ]
     },
     "heavymetalshop.com": {
       "row": 2727,
@@ -107760,11 +107930,25 @@
       "domain": "merchantco.me",
       "status": "SOURCE_BLOCKED",
       "gate": "identity",
-      "reason": "URLError",
+      "reason": "Invalid public source",
       "source_url": "https://merchantco.me/",
-      "attempts": 1,
-      "evidence": "URLError",
-      "last_attempt_at": "2026-10-16T17:58:34+00:00"
+      "attempts": 2,
+      "evidence": "Invalid public source",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "Invalid public source",
+          "evidence": "https://merchantco.me/"
+        }
+      ]
     },
     "midnighthourrecords.com": {
       "row": 2746,
@@ -108107,9 +108291,23 @@
       "gate": "identity",
       "reason": "Invalid public source",
       "source_url": "https://theoldschoolrecords.com/",
-      "attempts": 1,
+      "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-10-16T17:58:34+00:00"
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "Invalid public source",
+          "evidence": "https://theoldschoolrecords.com/"
+        }
+      ]
     },
     "thepoetsvault.com": {
       "row": 2757,
@@ -108196,11 +108394,25 @@
       "domain": "thepourhousemusichall.com",
       "status": "SOURCE_BLOCKED",
       "gate": "identity",
-      "reason": "URLError",
+      "reason": "Invalid public source",
       "source_url": "https://thepourhousemusichall.com/",
-      "attempts": 1,
-      "evidence": "URLError",
-      "last_attempt_at": "2026-10-16T17:58:34+00:00"
+      "attempts": 2,
+      "evidence": "Invalid public source",
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "Invalid public source",
+          "evidence": "https://thepourhousemusichall.com/"
+        }
+      ]
     },
     "therabbitloungeny.square.site": {
       "row": 2759,
@@ -108399,9 +108611,23 @@
       "gate": "identity",
       "reason": "Invalid public source",
       "source_url": "https://therecordbaron.com/",
-      "attempts": 1,
+      "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-10-16T17:58:34+00:00"
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "Invalid public source",
+          "evidence": "https://therecordbaron.com/"
+        }
+      ]
     },
     "the-record-collector.com": {
       "row": 2766,
@@ -108474,9 +108700,23 @@
       "gate": "identity",
       "reason": "HTTP_403",
       "source_url": "https://recordconnectionme.com/",
-      "attempts": 1,
+      "attempts": 2,
       "evidence": "HTTP_403",
-      "last_attempt_at": "2026-10-16T19:32:55+00:00"
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "HTTP_403",
+          "evidence": "https://recordconnectionme.com/"
+        }
+      ]
     },
     "therecordexchange.com": {
       "row": 2769,
@@ -108612,9 +108852,23 @@
       "gate": "identity",
       "reason": "URLError",
       "source_url": "https://failurecore.com/",
-      "attempts": 1,
+      "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-10-16T19:32:55+00:00"
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "URLError",
+          "evidence": "https://failurecore.com/"
+        }
+      ]
     },
     "therecordloftatl.com": {
       "row": 2773,
@@ -108841,9 +109095,23 @@
       "gate": "identity",
       "reason": "URLError",
       "source_url": "https://recordman.com/",
-      "attempts": 1,
+      "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-10-16T19:32:55+00:00"
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "URLError",
+          "evidence": "https://recordman.com/"
+        }
+      ]
     },
     "therecordman.simdif.com": {
       "row": 2777,
@@ -108853,9 +109121,23 @@
       "gate": "identity",
       "reason": "HTTP_404",
       "source_url": "https://therecordman.simdif.com/",
-      "attempts": 1,
+      "attempts": 2,
       "evidence": "HTTP_404",
-      "last_attempt_at": "2026-10-16T19:32:55+00:00"
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "HTTP_404",
+          "evidence": "https://therecordman.simdif.com/"
+        }
+      ]
     },
     "therecordpub.com": {
       "row": 2780,
@@ -109224,9 +109506,23 @@
       "gate": "identity",
       "reason": "Invalid public source",
       "source_url": "https://retrowormhole.com/",
-      "attempts": 1,
+      "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-10-16T19:32:55+00:00"
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "Invalid public source",
+          "evidence": "https://retrowormhole.com/"
+        }
+      ]
     },
     "rhythmsectiongatlinburg.com": {
       "row": 2797,
@@ -109551,9 +109847,23 @@
       "gate": "identity",
       "reason": "Invalid public source",
       "source_url": "https://the-sound-explosion.jany.io/",
-      "attempts": 1,
+      "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-10-16T19:32:55+00:00"
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "Invalid public source",
+          "evidence": "https://the-sound-explosion.jany.io/"
+        }
+      ]
     },
     "sgrecordshop.com": {
       "row": 2811,
@@ -109843,9 +110153,23 @@
       "gate": "identity",
       "reason": "Invalid public source",
       "source_url": "https://lindastormart.com/",
-      "attempts": 1,
+      "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-10-16T19:32:55+00:00"
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "Invalid public source",
+          "evidence": "https://lindastormart.com/"
+        }
+      ]
     },
     "timecapsulecomics.com": {
       "row": 2820,
@@ -109855,9 +110179,23 @@
       "gate": "identity",
       "reason": "Invalid public source",
       "source_url": "https://timecapsulecomics.com/",
-      "attempts": 1,
+      "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-10-16T19:32:55+00:00"
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "Invalid public source",
+          "evidence": "https://timecapsulecomics.com/"
+        }
+      ]
     },
     "timecapsuleri.com": {
       "row": 2821,
@@ -109930,9 +110268,23 @@
       "gate": "identity",
       "reason": "URLError",
       "source_url": "https://timesvintage.com/",
-      "attempts": 1,
+      "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-10-16T19:32:55+00:00"
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "URLError",
+          "evidence": "https://timesvintage.com/"
+        }
+      ]
     },
     "treehouseantiques.com": {
       "row": 2823,
@@ -110086,9 +110438,23 @@
       "gate": "identity",
       "reason": "Invalid public source",
       "source_url": "https://theunderground210.com/",
-      "attempts": 1,
+      "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-10-16T19:32:55+00:00"
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "Invalid public source",
+          "evidence": "https://theunderground210.com/"
+        }
+      ]
     },
     "thevintageshopcarmel.com": {
       "row": 2827,
@@ -110658,9 +111024,23 @@
       "gate": "identity",
       "reason": "Invalid public source",
       "source_url": "https://tvrss1.us/",
-      "attempts": 1,
+      "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-10-16T19:32:55+00:00"
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "Invalid public source",
+          "evidence": "https://tvrss1.us/"
+        }
+      ]
     },
     "the-vinyl-record-bank.poi.place": {
       "row": 2844,
@@ -110670,9 +111050,23 @@
       "gate": "identity",
       "reason": "Invalid public source",
       "source_url": "https://the-vinyl-record-bank.poi.place/",
-      "attempts": 1,
+      "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-10-16T19:32:55+00:00"
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "Invalid public source",
+          "evidence": "https://the-vinyl-record-bank.poi.place/"
+        }
+      ]
     },
     "thevinylreset.com": {
       "row": 2845,
@@ -111258,9 +111652,23 @@
       "gate": "identity",
       "reason": "URLError",
       "source_url": "https://theworkseureka.com/",
-      "attempts": 1,
+      "attempts": 2,
       "evidence": "URLError",
-      "last_attempt_at": "2026-10-16T19:32:55+00:00"
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "URLError",
+          "evidence": "https://theworkseureka.com/"
+        }
+      ]
     },
     "covertcomics.com": {
       "row": 2860,
@@ -111351,9 +111759,23 @@
       "gate": "identity",
       "reason": "Invalid public source",
       "source_url": "https://zenarcadethc.com/",
-      "attempts": 1,
+      "attempts": 2,
       "evidence": "Invalid public source",
-      "last_attempt_at": "2026-10-16T19:32:55+00:00"
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "Invalid public source",
+          "evidence": "https://zenarcadethc.com/"
+        }
+      ]
     },
     "thirdeyecomics.com": {
       "row": 2865,
@@ -111580,9 +112002,23 @@
       "gate": "identity",
       "reason": "HTTP_404",
       "source_url": "https://threefeatherrecords.com/",
-      "attempts": 1,
+      "attempts": 2,
       "evidence": "HTTP_404",
-      "last_attempt_at": "2026-10-16T21:02:32+00:00"
+      "last_attempt_at": "2026-12-08T14:53:51+00:00",
+      "final_status": null,
+      "strategy_ids": [
+        "source-recovery"
+      ],
+      "attempt_log": [
+        {
+          "attempt": 2,
+          "strategy_id": "source-recovery",
+          "observed_at": "2026-12-08T14:53:51+00:00",
+          "status": "SOURCE_BLOCKED",
+          "reason": "HTTP_404",
+          "evidence": "https://threefeatherrecords.com/"
+        }
+      ]
     },
     "threeriversantiques.com": {
       "row": 2870,
@@ -230320,5 +230756,5 @@
     }
   },
   "last_run_id": "manual",
-  "updated_at": "2026-12-08T14:39:40+00:00"
+  "updated_at": "2026-12-08T14:53:51+00:00"
 }

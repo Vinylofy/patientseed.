@@ -1686,12 +1686,12 @@ Maximale beoordelingspogingen: 3
 | thefuzzyneedle.com | 2709 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | thegspotthrift.com | 2710 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | galleryofbrainerd.com | 2711 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
-| gamegallerypa.com | 2712 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| gamegallerypa.com | 2712 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | thegaterecordstore.com | 2713 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| thegovernmentcenter.com | 2717 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| thegovernmentcenter.com | 2717 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
 | thegreatescapeonline.com | 2718 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | thehamletny.com | 2723 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['thehamletny_com.py', 'thehamletny_com.json'] |
-| headvinyl.com | 2726 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| headvinyl.com | 2726 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | heavymetalshop.com | 2727 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | hiphopmuseumdc.org | 2729 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | the-houseofvinyl.com | 2732 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -1701,53 +1701,53 @@ Maximale beoordelingspogingen: 3
 | leechpit.com | 2740 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | thelittleshopofmusic.com | 2741 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | longear.com | 2742 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| merchantco.me | 2745 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| merchantco.me | 2745 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | midnighthourrecords.com | 2746 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | guitarpedalshoppe.com | 2747 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | tarrytownmusichall.org | 2748 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | nevermindshop.com | 2751 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | thenextrecordstore.com | 2752 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| theoldschoolrecords.com | 2753 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| theoldschoolrecords.com | 2753 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | thepoetsvault.com | 2757 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| thepourhousemusichall.com | 2758 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| thepourhousemusichall.com | 2758 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | therabbitloungeny.square.site | 2759 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | ranchomiragelibrary.org | 2760 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | therarebirdcollective.com | 2761 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| therecordbaron.com | 2762 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| therecordbaron.com | 2762 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | the-record-collector.com | 2766 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| recordconnectionme.com | 2767 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| recordconnectionme.com | 2767 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | therecordexchange.com | 2769 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | recordexchangeofmd.com | 2770 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| failurecore.com | 2771 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| failurecore.com | 2771 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | therecordloftatl.com | 2773 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['therecordloftatl_com.py', 'therecordloftatl_com.json'] |
 | therecordloft.com | 2774 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | therecordloungereotown.com | 2775 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| recordman.com | 2776 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| therecordman.simdif.com | 2777 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_404 |
+| recordman.com | 2776 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| therecordman.simdif.com | 2777 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_404 |
 | therecordpub.com | 2780 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | therecordspace.com | 2789 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['therecordspace_com.py', 'therecordspace_com.json'] |
 | recordtrackchicago.com | 2791 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | therecordvault.org | 2792 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | recordsdepartmentwoodstock.com | 2794 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | sites.google.com | 2795 | 3 | FROZEN | — | — | — | — | SHARED_PLATFORM |
-| retrowormhole.com | 2796 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| retrowormhole.com | 2796 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | rhythmsectiongatlinburg.com | 2797 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | therocksyndicate.com | 2803 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | thescorerecords.com | 2805 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | thesharpnotes.com | 2806 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | thesoundbooth20.com | 2808 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| the-sound-explosion.jany.io | 2809 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| the-sound-explosion.jany.io | 2809 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | sgrecordshop.com | 2811 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | thesoundbarokc.com | 2812 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | squatchinthepit.com | 2815 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['squatchinthepit_com.py', 'squatchinthepit_com.json'] |
 | thestacksrecordshop.com | 2816 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| lindastormart.com | 2818 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
-| timecapsulecomics.com | 2820 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| lindastormart.com | 2818 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
+| timecapsulecomics.com | 2820 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | timecapsuleri.com | 2821 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| timesvintage.com | 2822 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| timesvintage.com | 2822 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | treehouseantiques.com | 2823 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | theturntablestore.com | 2824 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| theunderground210.com | 2825 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| theunderground210.com | 2825 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | thevintageshopcarmel.com | 2827 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | undergroundlewes.com | 2828 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | vaultofupland.com | 2830 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -1756,8 +1756,8 @@ Maximale beoordelingspogingen: 3
 | vinylfactory901.com | 2838 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | vinylfrontierrecords.com | 2839 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['vinylfrontierrecords_com.py', 'vinylfrontierrecords_com.json'] |
 | thevinylgrooverecords.com | 2841 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['thevinylgrooverecords_com.py', 'thevinylgrooverecords_com.json'] |
-| tvrss1.us | 2843 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
-| the-vinyl-record-bank.poi.place | 2844 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| tvrss1.us | 2843 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
+| the-vinyl-record-bank.poi.place | 2844 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | thevinylreset.com | 2845 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | tvrp.shop | 2846 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | tvrny.com | 2847 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -1766,13 +1766,13 @@ Maximale beoordelingspogingen: 3
 | thevinyluniverse.com | 2851 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['thevinyluniverse_com.py', 'thevinyluniverse_com.json'] |
 | thevisionrecordings.com | 2853 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | whiskeyandsagehouse.com | 2857 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| theworkseureka.com | 2858 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| theworkseureka.com | 2858 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | covertcomics.com | 2860 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| zenarcadethc.com | 2861 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| zenarcadethc.com | 2861 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | thirdeyecomics.com | 2865 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | thirdeyerecordslb.com | 2866 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | thirdmanrecords.com | 2867 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['thirdmanrecords_com.py', 'thirdmanrecords_com.json'] |
-| threefeatherrecords.com | 2869 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_404 |
+| threefeatherrecords.com | 2869 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_404 |
 | threeriversantiques.com | 2870 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | thrillhouserecords.com | 2872 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['thrillhouserecords_com.py', 'thrillhouserecords_com.json'] |
 | thundercloudrecords.com | 2874 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |

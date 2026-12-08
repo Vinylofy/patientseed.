@@ -8,9 +8,9 @@ Een bronproef is geen volledig gebouwde scraper. EAN-cijfers zijn alleen kleine 
 
 - ADAPTER_TESTED: 380
 - DETAIL_GATE_BLOCKED: 104
-- ROUTE_REVIEW: 1991
+- ROUTE_REVIEW: 1992
 - SCRAPER_BUILT_TESTED: 529
-- SOURCE_BLOCKED: 837
+- SOURCE_BLOCKED: 836
 - SOURCE_REVIEW: 1261
 
 ## Brongroepen
@@ -2735,12 +2735,12 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2702 | 35 | 2709 | The Fuzzy Needle; The Fuzzy Needle Records & Books | thefuzzyneedle.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2703 | 35 | 2710 | The G Spot Modern Retro Thrift Boutique | thegspotthrift.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2704 |  | 2711 | The Gallery | galleryofbrainerd.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
-| 2705 | 35 | 2712 | The Game Gallery | gamegallerypa.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2705 |  | 2712 | The Game Gallery | gamegallerypa.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2706 | 35 | 2713 | The Gate Record Store | thegaterecordstore.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2707 | 35 | 2714 | The Gatefold |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2708 | 35 | 2715 | The Gold Pan Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2709 | 35 | 2716 | The Good Stuff - Cafe Vinyl |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2710 | 35 | 2717 | The Government Center | thegovernmentcenter.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2710 |  | 2717 | The Government Center | thegovernmentcenter.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2711 | 35 | 2718 | The Great Escape | thegreatescapeonline.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2712 | 35 | 2719 | The Green Bean Exchange East |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2713 | 35 | 2720 | The Groove Record Shop |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
@@ -2749,7 +2749,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2716 | 35 | 2723 | The Hamlet British Shop | thehamletny.com | shopify | SCRAPER_BUILT_TESTED | 2 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2717 | 35 | 2724 | The Happy Hippie |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2718 | 35 | 2725 | The Haul of Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2719 | 35 | 2726 | The Head - Vinyl Records | headvinyl.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2719 |  | 2726 | The Head - Vinyl Records | headvinyl.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2720 | 35 | 2727 | The Heavy Metal Shop | heavymetalshop.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2721 | 35 | 2728 | The HiFi Attic | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2722 | 35 | 2729 | The Hip Hop Shop | hiphopmuseumdc.org | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -2768,7 +2768,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2735 | 35 | 2742 | The Long Ear CDs & Vinyl | longear.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2736 | 35 | 2743 | The Lucky Tiger |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2737 | 35 | 2744 | The Madman's Moustache |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2738 | 35 | 2745 | The Merchant Company | merchantco.me |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2738 |  | 2745 | The Merchant Company | merchantco.me |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2739 | 35 | 2746 | The Midnight Hour Records | midnighthourrecords.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 2740 | 35 | 2747 | The Music Box | guitarpedalshoppe.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2741 | 35 | 2748 | The Music Hall Store w. Marquee Records | tarrytownmusichall.org | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -2776,31 +2776,31 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2743 | 35 | 2750 | The Needle Exchange Records & Tapes |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2744 | 35 | 2751 | The Nevermind Shop | nevermindshop.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2745 | 35 | 2752 | The Next Record Store | thenextrecordstore.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2746 | 35 | 2753 | The Old School Records | theoldschoolrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2746 |  | 2753 | The Old School Records | theoldschoolrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2747 | 35 | 2754 | The Other Room Thrift Store |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2748 | 35 | 2755 | The Pendergrass House | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2749 | 35 | 2756 | The Plastic Pancake |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2750 | 35 | 2757 | The Poet's Vault | thepoetsvault.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 2751 | 35 | 2758 | The Pour House Music Hall & Record Shop | thepourhousemusichall.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2751 |  | 2758 | The Pour House Music Hall & Record Shop | thepourhousemusichall.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2752 | 35 | 2759 | The Rabbit Lounge | therabbitloungeny.square.site | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2753 | 35 | 2760 | The Rancho Mirage Book Nook | ranchomiragelibrary.org | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2754 | 35 | 2761 | The Rare Bird Collective | therarebirdcollective.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2755 | 35 | 2762 | The Record Baron | therecordbaron.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2755 |  | 2762 | The Record Baron | therecordbaron.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2756 | 35 | 2763 | The Record Booth | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2757 | 35 | 2764 | The Record Box |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2758 | 35 | 2765 | The Record Collector |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2759 | 35 | 2766 | The Record Collector | the-record-collector.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2760 | 36 | 2767 | The Record Connection | recordconnectionme.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 2760 |  | 2767 | The Record Connection | recordconnectionme.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 2761 | 36 | 2768 | The Record Connection | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2762 | 36 | 2769 | The Record Exchange | therecordexchange.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2763 | 36 | 2770 | The Record Exchange | recordexchangeofmd.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2764 | 36 | 2771 | The Record Farm | failurecore.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2764 |  | 2771 | The Record Farm | failurecore.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2765 | 36 | 2772 | The Record Gallery |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2766 | 36 | 2773 | The Record Loft | therecordloftatl.com | shopify | SCRAPER_BUILT_TESTED | 2 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2767 | 36 | 2774 | The Record Loft | therecordloft.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2768 | 36 | 2775 | The Record Lounge | therecordloungereotown.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2769 | 36 | 2776 | The Record Man | recordman.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 2770 | 36 | 2777 | The Record Man | therecordman.simdif.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
+| 2769 |  | 2776 | The Record Man | recordman.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2770 |  | 2777 | The Record Man | therecordman.simdif.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
 | 2771 | 36 | 2778 | The Record Mill |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2772 | 36 | 2779 | The Record Parlour | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2773 | 36 | 2780 | The Record Pub | therecordpub.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
@@ -2819,7 +2819,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2786 | 36 | 2793 | The Record Vault |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2787 | 36 | 2794 | The Records Department | recordsdepartmentwoodstock.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2788 | 36 | 2795 | The Retro Relic | sites.google.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 2789 | 36 | 2796 | The RetroWormhole | retrowormhole.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2789 |  | 2796 | The RetroWormhole | retrowormhole.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2790 | 36 | 2797 | The Rhythm Section | rhythmsectiongatlinburg.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2791 | 36 | 2798 | The River Market Antiques |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2792 | 36 | 2799 | The Rock Shop |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
@@ -2832,7 +2832,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2799 | 36 | 2806 | The Sharp Notes | thesharpnotes.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2800 | 36 | 2807 | The Soul Room Music Studio |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2801 | 36 | 2808 | The Sound Booth | thesoundbooth20.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2802 | 36 | 2809 | The Sound Explosion | the-sound-explosion.jany.io |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2802 |  | 2809 | The Sound Explosion | the-sound-explosion.jany.io |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2803 | 36 | 2810 | The Sound Garden |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2804 | 36 | 2811 | The Sound Garden-Baltimore | sgrecordshop.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2805 | 36 | 2812 | The SoundBar | thesoundbarokc.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -2841,14 +2841,14 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2808 | 36 | 2815 | The Squatch Den Records | squatchinthepit.com | shopify | SCRAPER_BUILT_TESTED | 15 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2809 | 36 | 2816 | The Stacks Record Shop | thestacksrecordshop.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2810 | 36 | 2817 | The Stash Spot (Vintage Comics and Hip Hop CDs & Vinyl) | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 2811 | 36 | 2818 | The StormHold | lindastormart.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2811 |  | 2818 | The StormHold | lindastormart.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2812 | 36 | 2819 | The Tangerine Tree | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 2813 | 36 | 2820 | The Time Capsule | timecapsulecomics.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2813 |  | 2820 | The Time Capsule | timecapsulecomics.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2814 | 36 | 2821 | The Time Capsule | timecapsuleri.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2815 | 36 | 2822 | The Times Vintage | timesvintage.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2815 |  | 2822 | The Times Vintage | timesvintage.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2816 | 36 | 2823 | The Treehouse Antiques | treehouseantiques.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2817 | 36 | 2824 | The Turntable Store | theturntablestore.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 2818 | 36 | 2825 | The Underground | theunderground210.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2818 |  | 2825 | The Underground | theunderground210.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2819 | 36 | 2826 | The Vintage Common |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2820 | 36 | 2827 | The Vintage Shop Carmel | thevintageshopcarmel.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2821 | 36 | 2828 | The Vintage Underground | undergroundlewes.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -2866,8 +2866,8 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2833 | 36 | 2840 | The Vinyl Garage |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2834 | 36 | 2841 | The Vinyl Groove Records | thevinylgrooverecords.com | shopify | SCRAPER_BUILT_TESTED | 11 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2835 | 36 | 2842 | The Vinyl Music Vault | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 2836 | 36 | 2843 | The Vinyl Radio Skate Shop | tvrss1.us |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
-| 2837 | 36 | 2844 | The Vinyl Record Bank | the-vinyl-record-bank.poi.place |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2836 |  | 2843 | The Vinyl Radio Skate Shop | tvrss1.us |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2837 |  | 2844 | The Vinyl Record Bank | the-vinyl-record-bank.poi.place |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2838 | 36 | 2845 | The Vinyl Reset - Reset Productions | thevinylreset.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 2839 | 36 | 2846 | The Vinyl Resting Place | tvrp.shop | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2840 | 36 | 2847 | The Vinyl Room | tvrny.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -2881,10 +2881,10 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2848 | 36 | 2855 | The Wax & The Needle | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2849 | 36 | 2856 | The Wax Hut | discogs.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: DUPLICATE_DOMAIN |
 | 2850 | 36 | 2857 | The Whiskey & Sage House | whiskeyandsagehouse.com | shopify | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2851 | 36 | 2858 | The Works | theworkseureka.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2851 |  | 2858 | The Works | theworkseureka.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2852 | 36 | 2859 | The Wrecka Stow |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2853 | 36 | 2860 | The Yellow Submarine Records and Pop Culture | covertcomics.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 2854 | 36 | 2861 | The Zen Arcade THC & Record Store | zenarcadethc.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2854 |  | 2861 | The Zen Arcade THC & Record Store | zenarcadethc.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 2855 | 36 | 2862 | TheSofErics |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2856 | 36 | 2863 | Things That Spin | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2857 | 36 | 2864 | Third Coast Vinyl | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -2892,7 +2892,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2859 | 36 | 2866 | Third Eye Records | thirdeyerecordslb.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2860 | 37 | 2867 | Third Man Records | thirdmanrecords.com | shopify | SCRAPER_BUILT_TESTED | 14 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2861 | 37 | 2868 | This Way Out Vintage & Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2862 | 37 | 2869 | Three Feather Records | threefeatherrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
+| 2862 |  | 2869 | Three Feather Records | threefeatherrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
 | 2863 | 37 | 2870 | Three Rivers Antiques | threeriversantiques.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2864 | 37 | 2871 | Thrifted | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2865 | 37 | 2872 | Thrillhouse Records | thrillhouserecords.com | shopify | SCRAPER_BUILT_TESTED | 19 | 0/2 geldig | private QA en marktgate beoordelen |
