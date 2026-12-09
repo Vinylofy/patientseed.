@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "batch": 56,
+  "batch": 57,
   "shops": {
     "10000hzrecords_com": {
       "fingerprint": "bd851743c2eee03c427913ea2a88bc94dfb0e74b1f11366277a07532ffcd9e33",
@@ -17705,19 +17705,19 @@
     "theingroove_com": {
       "fingerprint": "499f63ff891061e8a5c720df6697e4dd09d496b52a75c3508a9cecc8a7fb7cb8",
       "domain": "theingroove.com",
-      "batch": 56,
-      "repair_attempts": 1,
+      "batch": 57,
+      "repair_attempts": 2,
       "repair_modes": [
         "ean"
       ],
       "admitted": true,
       "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:42.110877+00:00",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:29.624764+00:00",
       "evidence": {
         "domain": "theingroove.com",
         "route": "https://theingroove.com/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:42.110715+00:00",
+        "observed_at": "2026-12-09T11:54:29.624634+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -17751,6 +17751,12 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "REVIEW",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ],
       "admission_evidence": {
@@ -36255,17 +36261,17 @@
     "recordshopemissions_com": {
       "fingerprint": "ddf95275b317f997c9f6252f17e86a7dbe0d8598fe09c54379ebed32444c78d4",
       "domain": "recordshopemissions.com",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:42.336298+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:29.679223+00:00",
       "evidence": {
         "domain": "recordshopemissions.com",
         "route": "https://recordshopemissions.com/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:42.336253+00:00",
+        "observed_at": "2026-12-09T11:54:29.679185+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -36305,23 +36311,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "recordsonvinyl_nl": {
       "fingerprint": "2a08e9c066f2f6951de878bf0d33fd3adc66f35efc84bb2e41dd62599ba3a3b4",
       "domain": "recordsonvinyl.nl",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:42.372627+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:29.723181+00:00",
       "evidence": {
         "domain": "recordsonvinyl.nl",
         "route": "https://recordsonvinyl.nl/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:42.372583+00:00",
+        "observed_at": "2026-12-09T11:54:29.723146+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -36361,23 +36373,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "recordvault_co_uk": {
       "fingerprint": "d5715beb3e0bda06f1d74e9d80da878b059d4f1e41eef9e8e88beac13099a0d6",
       "domain": "recordvault.co.uk",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:42.408516+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:29.767798+00:00",
       "evidence": {
         "domain": "recordvault.co.uk",
         "route": "https://recordvault.co.uk/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:42.408475+00:00",
+        "observed_at": "2026-12-09T11:54:29.767763+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -36417,23 +36435,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "recycle_vinyl_co_uk": {
       "fingerprint": "15c73d23482f8c7b482148973795ea70348b897f18d59c3665e0392ed4e5f114",
       "domain": "recycle-vinyl.co.uk",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:42.444849+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:29.812375+00:00",
       "evidence": {
         "domain": "recycle-vinyl.co.uk",
         "route": "https://recycle-vinyl.co.uk/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:42.444804+00:00",
+        "observed_at": "2026-12-09T11:54:29.812338+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -36473,23 +36497,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "redcat_ca": {
       "fingerprint": "bc49942e02309d6ec256e6c5b59e9b46b5d7625b7b864966453ee4a96e4bec3c",
       "domain": "redcat.ca",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:42.481332+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:29.859838+00:00",
       "evidence": {
         "domain": "redcat.ca",
         "route": "https://redcat.ca/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:42.481288+00:00",
+        "observed_at": "2026-12-09T11:54:29.859804+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -36529,23 +36559,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "redeye_com_au": {
       "fingerprint": "61bbd344ae1ad17b3565ad123d31ccd0cdc0147c50e1e5062877469469c9627d",
       "domain": "redeye.com.au",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:42.517740+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:29.903214+00:00",
       "evidence": {
         "domain": "redeye.com.au",
         "route": "https://redeye.com.au/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:42.517692+00:00",
+        "observed_at": "2026-12-09T11:54:29.903180+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -36585,23 +36621,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "redhouserecords_co_uk": {
       "fingerprint": "0987185004d546ca69c6306dc4c184031ab98b86a4102cd58e9d6863042ab216",
       "domain": "redhouserecords.co.uk",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:42.554402+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:29.945658+00:00",
       "evidence": {
         "domain": "redhouserecords.co.uk",
         "route": "https://redhouserecords.co.uk/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:42.554356+00:00",
+        "observed_at": "2026-12-09T11:54:29.945628+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -36641,23 +36683,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "redyetirecords_com": {
       "fingerprint": "0203d75cb168f91029a1290f591089523529843fee462684adb7f6d95d3819fa",
       "domain": "redyetirecords.com",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:42.595769+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:29.987642+00:00",
       "evidence": {
         "domain": "redyetirecords.com",
         "route": "https://redyetirecords.com/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:42.595717+00:00",
+        "observed_at": "2026-12-09T11:54:29.987606+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -36697,23 +36745,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "released_co_uk": {
       "fingerprint": "08bb846bc28921c7d8d1bd27158450e85e036565e23f82e6f2ae5a51ad81de8b",
       "domain": "released.co.uk",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:42.632621+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.030444+00:00",
       "evidence": {
         "domain": "released.co.uk",
         "route": "https://released.co.uk/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:42.632577+00:00",
+        "observed_at": "2026-12-09T11:54:30.030412+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -36753,23 +36807,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "relevantrecordcafe_co_uk": {
       "fingerprint": "15175ef0b088566ee8cf97d7c9ce2824496c8560695089741d32e96ee6aae075",
       "domain": "relevantrecordcafe.co.uk",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:42.669326+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.074490+00:00",
       "evidence": {
         "domain": "relevantrecordcafe.co.uk",
         "route": "https://relevantrecordcafe.co.uk/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:42.669281+00:00",
+        "observed_at": "2026-12-09T11:54:30.074457+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -36809,23 +36869,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "repressedrecords_com": {
       "fingerprint": "b91cd82cececbb3ed59b4dab1185e8cd3ae848bdc0f17a602a4c7f642a2e0b4c",
       "domain": "repressedrecords.com",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:42.705973+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.117912+00:00",
       "evidence": {
         "domain": "repressedrecords.com",
         "route": "https://repressedrecords.com/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:42.705926+00:00",
+        "observed_at": "2026-12-09T11:54:30.117880+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -36865,23 +36931,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "revolutionrecords_uk": {
       "fingerprint": "14b7bc22be0c16707759760e2ee7779eb67a09b99a0fdf6c0f4df83c8478715f",
       "domain": "revolutionrecords.uk",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:42.742736+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.164730+00:00",
       "evidence": {
         "domain": "revolutionrecords.uk",
         "route": "https://revolutionrecords.uk/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:42.742684+00:00",
+        "observed_at": "2026-12-09T11:54:30.164698+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -36921,23 +36993,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "revorecords_com": {
       "fingerprint": "556066bce627a0160fe0ca4dd24aa3e047fea8190cb0c356e9e2adee3483c0bd",
       "domain": "revorecords.com",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:42.779438+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.207059+00:00",
       "evidence": {
         "domain": "revorecords.com",
         "route": "https://revorecords.com/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:42.779393+00:00",
+        "observed_at": "2026-12-09T11:54:30.207027+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -36977,23 +37055,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "rhubarbrecords_com": {
       "fingerprint": "33cea535e80ce7781bc0ccb7154dc8b081bb702aab5736477bda3913c915c323",
       "domain": "rhubarbrecords.com",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:42.816149+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.249058+00:00",
       "evidence": {
         "domain": "rhubarbrecords.com",
         "route": "https://rhubarbrecords.com/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:42.816103+00:00",
+        "observed_at": "2026-12-09T11:54:30.249026+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -37033,23 +37117,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "roastinrecords_com": {
       "fingerprint": "707d3f8378d06e56b0c6ed1df99408b018fd7bd29b73ca55b65ed7642658efa7",
       "domain": "roastinrecords.com",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:42.852707+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.292048+00:00",
       "evidence": {
         "domain": "roastinrecords.com",
         "route": "https://roastinrecords.com/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:42.852658+00:00",
+        "observed_at": "2026-12-09T11:54:30.292012+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -37089,23 +37179,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "rockabuyrecords_co_uk": {
       "fingerprint": "d8e190adc2d4f7160c50016642165f3e0c97ace8f607575754eb4f558143f4ae",
       "domain": "rockabuyrecords.co.uk",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:42.894597+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.335618+00:00",
       "evidence": {
         "domain": "rockabuyrecords.co.uk",
         "route": "https://rockabuyrecords.co.uk/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:42.894549+00:00",
+        "observed_at": "2026-12-09T11:54:30.335573+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -37145,23 +37241,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "rockinghorse_net": {
       "fingerprint": "b4ba125f24798ae1fd624787f621f266c9c6dc79a464e46d2cc08601d9d49862",
       "domain": "rockinghorse.net",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:42.931858+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.379603+00:00",
       "evidence": {
         "domain": "rockinghorse.net",
         "route": "https://rockinghorse.net/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:42.931810+00:00",
+        "observed_at": "2026-12-09T11:54:30.379556+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -37201,23 +37303,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "rockshoprecordstores_com": {
       "fingerprint": "88e363c348a1aeae2495338549b35b848e16aa1cf5f000f560445f25927ace7f",
       "domain": "rockshoprecordstores.com",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:42.968424+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.427730+00:00",
       "evidence": {
         "domain": "rockshoprecordstores.com",
         "route": "https://rockshoprecordstores.com/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:42.968377+00:00",
+        "observed_at": "2026-12-09T11:54:30.427695+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -37257,23 +37365,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "rockthistownrecords_com": {
       "fingerprint": "9bcb4e02146dc9050f1311bcc86c7f2145cfef9df0f288215e70b510b915a326",
       "domain": "rockthistownrecords.com",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.005136+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.471265+00:00",
       "evidence": {
         "domain": "rockthistownrecords.com",
         "route": "https://rockthistownrecords.com/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.005091+00:00",
+        "observed_at": "2026-12-09T11:54:30.471229+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -37313,23 +37427,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "rokerrecords_co_uk": {
       "fingerprint": "cb2254f9cda67f4e16746bf68d427c5e22da7544f18131b541e389a6aaa432bd",
       "domain": "rokerrecords.co.uk",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.041197+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.514140+00:00",
       "evidence": {
         "domain": "rokerrecords.co.uk",
         "route": "https://rokerrecords.co.uk/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.041158+00:00",
+        "observed_at": "2026-12-09T11:54:30.514109+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -37369,23 +37489,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "rookrecords_co_uk": {
       "fingerprint": "64d6e91ccf932a32fe200a60729482d209c7f4176520993a099721f2eb9e516c",
       "domain": "rookrecords.co.uk",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.077951+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.613323+00:00",
       "evidence": {
         "domain": "rookrecords.co.uk",
         "route": "https://rookrecords.co.uk/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.077908+00:00",
+        "observed_at": "2026-12-09T11:54:30.613287+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -37425,23 +37551,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "roundandroundrecords_com": {
       "fingerprint": "3764114c2252dac006d23b08763b6dec0217925a74a1fffa2c724a60197a4fd2",
       "domain": "roundandroundrecords.com",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.114239+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.656341+00:00",
       "evidence": {
         "domain": "roundandroundrecords.com",
         "route": "https://roundandroundrecords.com/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.114195+00:00",
+        "observed_at": "2026-12-09T11:54:30.656309+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -37481,23 +37613,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "rpmmusiconline_com": {
       "fingerprint": "78bba88101ecce012d683bf06c01de6d0b390ead6462015d24f7acc340a2e544",
       "domain": "rpmmusiconline.com",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.150465+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.698989+00:00",
       "evidence": {
         "domain": "rpmmusiconline.com",
         "route": "https://rpmmusiconline.com/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.150424+00:00",
+        "observed_at": "2026-12-09T11:54:30.698958+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -37537,23 +37675,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "rubadub_co_uk": {
       "fingerprint": "163fe01912be2abdb4f09653f8f7c10e692aa26c8487bf1233bdcb877ff6075c",
       "domain": "rubadub.co.uk",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.192186+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.742433+00:00",
       "evidence": {
         "domain": "rubadub.co.uk",
         "route": "https://rubadub.co.uk/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.192139+00:00",
+        "observed_at": "2026-12-09T11:54:30.742396+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -37593,23 +37737,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "s_r_t_de": {
       "fingerprint": "cf1d51df77659920bbb8cb0d46554b4eb7022e03748de2c40e23104934117824",
       "domain": "s-r-t.de",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.228687+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.792023+00:00",
       "evidence": {
         "domain": "s-r-t.de",
         "route": "https://s-r-t.de/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.228645+00:00",
+        "observed_at": "2026-12-09T11:54:30.791982+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -37649,23 +37799,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "secondlinerecords_com": {
       "fingerprint": "5c86926c14c88ed830314353328d387ab6da1bc02b4fb2a8eab432449a8d4f8c",
       "domain": "secondlinerecords.com",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.265030+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.836187+00:00",
       "evidence": {
         "domain": "secondlinerecords.com",
         "route": "https://secondlinerecords.com/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.264988+00:00",
+        "observed_at": "2026-12-09T11:54:30.836150+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -37705,23 +37861,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "sensationrecords_com": {
       "fingerprint": "b50886b2113215362fafca84b3592673cf560cdab03a5ec4f4dea1af98ba3e14",
       "domain": "sensationrecords.com",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.301208+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.880750+00:00",
       "evidence": {
         "domain": "sensationrecords.com",
         "route": "https://sensationrecords.com/wp-json/wc/store/v1/products?per_page=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.301164+00:00",
+        "observed_at": "2026-12-09T11:54:30.880709+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -37761,23 +37923,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "sentimentalyouth_com": {
       "fingerprint": "4384ab75aad1a2aa6930d70a1759de8618edd1ccbfebf2da0dd622536b0d6ddb",
       "domain": "sentimentalyouth.com",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.337629+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.924943+00:00",
       "evidence": {
         "domain": "sentimentalyouth.com",
         "route": "https://sentimentalyouth.com/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.337584+00:00",
+        "observed_at": "2026-12-09T11:54:30.924908+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -37817,23 +37985,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "serendeepity_net": {
       "fingerprint": "20a960df2ca015afebba16ff00d7c7e2a5b6c59ed460d695b45fdf84bde02079",
       "domain": "serendeepity.net",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.373779+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:30.968322+00:00",
       "evidence": {
         "domain": "serendeepity.net",
         "route": "https://serendeepity.net/wp-json/wc/store/v1/products?per_page=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.373731+00:00",
+        "observed_at": "2026-12-09T11:54:30.968286+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -37873,23 +38047,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "shop_cooldiscsmusic_com": {
       "fingerprint": "e1c8d1b2e1a0903fa128c54de2ec0a11f9f6fdd276e7d7e1fb53fe3a77d0db8e",
       "domain": "shop.cooldiscsmusic.com",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.410477+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:31.011843+00:00",
       "evidence": {
         "domain": "shop.cooldiscsmusic.com",
         "route": "https://shop.cooldiscsmusic.com/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.410430+00:00",
+        "observed_at": "2026-12-09T11:54:31.011808+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -37929,23 +38109,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "shop_darksiderecords_com": {
       "fingerprint": "d94cc35b83d7ac62793991b5688a2eda6708a8cbde8ba14b037d199a43ba990d",
       "domain": "shop.darksiderecords.com",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.447064+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:31.063341+00:00",
       "evidence": {
         "domain": "shop.darksiderecords.com",
         "route": "https://shop.darksiderecords.com/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.447021+00:00",
+        "observed_at": "2026-12-09T11:54:31.063292+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -37985,23 +38171,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "shop_lastnightfromglasgow_com": {
       "fingerprint": "7af34b1cdc60fec0bee2ddb7e76590dac2a20a6a09ed618a0ecaf01ef626dcb1",
       "domain": "shop.lastnightfromglasgow.com",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.489152+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:31.117456+00:00",
       "evidence": {
         "domain": "shop.lastnightfromglasgow.com",
         "route": "https://shop.lastnightfromglasgow.com/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.489106+00:00",
+        "observed_at": "2026-12-09T11:54:31.117418+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -38041,23 +38233,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "shop_phantasysound_co_uk": {
       "fingerprint": "0b84dbbcd1d56ad745e458052e51135f3e292a4b0fe76e71cc348860592bca3c",
       "domain": "shop.phantasysound.co.uk",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.525649+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:31.161084+00:00",
       "evidence": {
         "domain": "shop.phantasysound.co.uk",
         "route": "https://shop.phantasysound.co.uk/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.525603+00:00",
+        "observed_at": "2026-12-09T11:54:31.161047+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -38097,23 +38295,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "shop_smugglersrecords_com": {
       "fingerprint": "f6fef3dd6e9ce5dd359351f714a899e157550064d58cffe5451db39927f73642",
       "domain": "shop.smugglersrecords.com",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.562287+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:31.204298+00:00",
       "evidence": {
         "domain": "shop.smugglersrecords.com",
         "route": "https://shop.smugglersrecords.com/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.562247+00:00",
+        "observed_at": "2026-12-09T11:54:31.204263+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -38153,23 +38357,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "shop_subpop_com": {
       "fingerprint": "9f09568b4b0c919ac483f8fad7eb065b0829e5189bf3dcb502d9b84180b4ba10",
       "domain": "shop.subpop.com",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.598762+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:31.247904+00:00",
       "evidence": {
         "domain": "shop.subpop.com",
         "route": "https://shop.subpop.com/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.598718+00:00",
+        "observed_at": "2026-12-09T11:54:31.247867+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -38209,23 +38419,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "shopinglen_com_au": {
       "fingerprint": "702146655ff32a2c933adcf9c1341e9503b8cb843f5e43d3827af3de9f427860",
       "domain": "shopinglen.com.au",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.635179+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:31.290659+00:00",
       "evidence": {
         "domain": "shopinglen.com.au",
         "route": "https://shopinglen.com.au/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.635134+00:00",
+        "observed_at": "2026-12-09T11:54:31.290627+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -38265,23 +38481,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "sixthgarden_com": {
       "fingerprint": "90b398dd658a01a939d58f2896a061cd6cf5d6912f5b8d3a3adb9c1df8a6969b",
       "domain": "sixthgarden.com",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.671880+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:31.336659+00:00",
       "evidence": {
         "domain": "sixthgarden.com",
         "route": "https://sixthgarden.com/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.671828+00:00",
+        "observed_at": "2026-12-09T11:54:31.336625+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -38321,23 +38543,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "sonicboommusic_com": {
       "fingerprint": "65bd8d8a971fcce7ccd22a02ec4ce879e65b980f5ed9d9a32664e0515338e661",
       "domain": "sonicboommusic.com",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.708547+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:31.378669+00:00",
       "evidence": {
         "domain": "sonicboommusic.com",
         "route": "https://sonicboommusic.com/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.708499+00:00",
+        "observed_at": "2026-12-09T11:54:31.378639+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -38377,23 +38605,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "sosrecords_co_uk": {
       "fingerprint": "8ba8acab6f1660fed5b50ba2d6180a036b58cbd489910e3afe7ec07988ec4ead",
       "domain": "sosrecords.co.uk",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.745062+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:31.421415+00:00",
       "evidence": {
         "domain": "sosrecords.co.uk",
         "route": "https://sosrecords.co.uk/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.745016+00:00",
+        "observed_at": "2026-12-09T11:54:31.421382+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -38433,23 +38667,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "sound_knowledge_co_uk": {
       "fingerprint": "45b5a8a2ee0437c4fa01b03719e436c4d1b23e916e1da4f1c322e56bfbd09ee5",
       "domain": "sound-knowledge.co.uk",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.786724+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:31.464031+00:00",
       "evidence": {
         "domain": "sound-knowledge.co.uk",
         "route": "https://sound-knowledge.co.uk/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.786677+00:00",
+        "observed_at": "2026-12-09T11:54:31.463998+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -38489,23 +38729,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "sound_merch_com_au": {
       "fingerprint": "8f2506c338de44e7176a3197fb3e4f9dddf58f54de2d5b59fe4bbe79f7985931",
       "domain": "sound-merch.com.au",
-      "batch": 56,
-      "repair_attempts": 2,
+      "batch": 57,
+      "repair_attempts": 3,
       "repair_modes": [],
       "admitted": false,
-      "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.824121+00:00",
+      "status": "FROZEN",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:31.507148+00:00",
       "evidence": {
         "domain": "sound-merch.com.au",
         "route": "https://sound-merch.com.au/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.824075+00:00",
+        "observed_at": "2026-12-09T11:54:31.507115+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -38545,23 +38791,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "soundrecords_im": {
       "fingerprint": "adbef9e1fa1e047ae1df797345db469dbc1b6ad8e47719b744197f921630358d",
       "domain": "soundrecords.im",
-      "batch": 56,
-      "repair_attempts": 1,
+      "batch": 57,
+      "repair_attempts": 2,
       "repair_modes": [],
       "admitted": false,
       "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.860545+00:00",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:31.549769+00:00",
       "evidence": {
         "domain": "soundrecords.im",
         "route": "https://soundrecords.im/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.860501+00:00",
+        "observed_at": "2026-12-09T11:54:31.549737+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -38595,23 +38847,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "REVIEW",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "sounds_grounds_co_uk": {
       "fingerprint": "35a31cacb9340991988f02735ca4eab70d75e60036d377049c9d080d7ca45456",
       "domain": "sounds-grounds.co.uk",
-      "batch": 56,
-      "repair_attempts": 1,
+      "batch": 57,
+      "repair_attempts": 2,
       "repair_modes": [],
       "admitted": false,
       "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.897082+00:00",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:31.592039+00:00",
       "evidence": {
         "domain": "sounds-grounds.co.uk",
         "route": "https://sounds-grounds.co.uk/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.897037+00:00",
+        "observed_at": "2026-12-09T11:54:31.592008+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -38645,23 +38903,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "REVIEW",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "soundshaarlem_nl": {
       "fingerprint": "8c28ac79e0735ac5033612c9383484aceda152dc57ee0a9300bde1605ab8dddd",
       "domain": "soundshaarlem.nl",
-      "batch": 56,
-      "repair_attempts": 1,
+      "batch": 57,
+      "repair_attempts": 2,
       "repair_modes": [],
       "admitted": false,
       "status": "REVIEW",
-      "run_id": "48047276756",
-      "updated_at": "2026-12-08T11:11:43.933948+00:00",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:31.639570+00:00",
       "evidence": {
         "domain": "soundshaarlem.nl",
         "route": "https://soundshaarlem.nl/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-08T11:11:43.933902+00:00",
+        "observed_at": "2026-12-09T11:54:31.639535+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -38695,23 +38959,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "48047276756"
+        },
+        {
+          "batch": 57,
+          "status": "REVIEW",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "soundslikevinyl_com": {
       "fingerprint": "c0724bb3c747e60162eef216d10f557f25ea793232584461ccf0c7af325f5bfb",
       "domain": "soundslikevinyl.com",
-      "batch": 44,
-      "repair_attempts": 0,
+      "batch": 57,
+      "repair_attempts": 1,
       "repair_modes": [],
       "admitted": false,
       "status": "REVIEW",
-      "run_id": "45521251092",
-      "updated_at": "2026-11-25T00:51:01.421899+00:00",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:31.682023+00:00",
       "evidence": {
         "domain": "soundslikevinyl.com",
-        "route": "https://soundslikevinyl.com/products.json?limit=20&page=1",
-        "observed_at": "2026-11-25T00:51:01.421857+00:00",
+        "route": "https://soundslikevinyl.com/collections/all/products.json?limit=20&page=1",
+        "observed_at": "2026-12-09T11:54:31.681990+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -38739,23 +39009,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "45521251092"
+        },
+        {
+          "batch": 57,
+          "status": "REVIEW",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "spectrumcityshop_com": {
       "fingerprint": "fd6d4cfaa2e8f6e8a85c2b4aba57b38d0f1edeb81c168385d33df0e44be2818b",
       "domain": "spectrumcityshop.com",
-      "batch": 44,
-      "repair_attempts": 0,
+      "batch": 57,
+      "repair_attempts": 1,
       "repair_modes": [],
       "admitted": false,
       "status": "REVIEW",
-      "run_id": "45521251092",
-      "updated_at": "2026-11-25T00:51:01.522647+00:00",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:31.724943+00:00",
       "evidence": {
         "domain": "spectrumcityshop.com",
-        "route": "https://spectrumcityshop.com/products.json?limit=20&page=1",
-        "observed_at": "2026-11-25T00:51:01.522605+00:00",
+        "route": "https://spectrumcityshop.com/collections/all/products.json?limit=20&page=1",
+        "observed_at": "2026-12-09T11:54:31.724906+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -38783,23 +39059,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "45521251092"
+        },
+        {
+          "batch": 57,
+          "status": "REVIEW",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "spencersrecordbarn_com": {
       "fingerprint": "e0605a0401e4119a0f7e207f578860606904abd94292f5ea9c2b25373531d433",
       "domain": "spencersrecordbarn.com",
-      "batch": 44,
-      "repair_attempts": 0,
+      "batch": 57,
+      "repair_attempts": 1,
       "repair_modes": [],
       "admitted": false,
       "status": "REVIEW",
-      "run_id": "45521251092",
-      "updated_at": "2026-11-25T00:51:01.626378+00:00",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:31.768944+00:00",
       "evidence": {
         "domain": "spencersrecordbarn.com",
-        "route": "https://spencersrecordbarn.com/products.json?limit=20&page=1",
-        "observed_at": "2026-11-25T00:51:01.626331+00:00",
+        "route": "https://spencersrecordbarn.com/collections/all/products.json?limit=20&page=1",
+        "observed_at": "2026-12-09T11:54:31.768909+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -38827,23 +39109,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "45521251092"
+        },
+        {
+          "batch": 57,
+          "status": "REVIEW",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "spinandgrooverecords_com_au": {
       "fingerprint": "562e7f4c32cc2f5c9cdab06233b5009391c9ef7b38fd3a121ddd58188630c8c6",
       "domain": "spinandgrooverecords.com.au",
-      "batch": 44,
-      "repair_attempts": 0,
+      "batch": 57,
+      "repair_attempts": 1,
       "repair_modes": [],
       "admitted": false,
       "status": "REVIEW",
-      "run_id": "45521251092",
-      "updated_at": "2026-11-25T00:51:01.732247+00:00",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:31.812986+00:00",
       "evidence": {
         "domain": "spinandgrooverecords.com.au",
-        "route": "https://spinandgrooverecords.com.au/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-11-25T00:51:01.732197+00:00",
+        "route": "https://spinandgrooverecords.com.au/products.json?limit=20&page=1",
+        "observed_at": "2026-12-09T11:54:31.812948+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -38871,23 +39159,29 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "45521251092"
+        },
+        {
+          "batch": 57,
+          "status": "REVIEW",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
     "spindizzyrecords_com": {
       "fingerprint": "b63bed008704877c75c904dd2e2b6535cc434e3d8e47d0adeea41e86031ef192",
       "domain": "spindizzyrecords.com",
-      "batch": 44,
-      "repair_attempts": 0,
+      "batch": 57,
+      "repair_attempts": 1,
       "repair_modes": [],
       "admitted": false,
       "status": "REVIEW",
-      "run_id": "45521251092",
-      "updated_at": "2026-11-25T00:51:01.844694+00:00",
+      "run_id": "48296118333",
+      "updated_at": "2026-12-09T11:54:31.856972+00:00",
       "evidence": {
         "domain": "spindizzyrecords.com",
-        "route": "https://spindizzyrecords.com/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-11-25T00:51:01.844636+00:00",
+        "route": "https://spindizzyrecords.com/products.json?limit=20&page=1",
+        "observed_at": "2026-12-09T11:54:31.856936+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -38915,6 +39209,12 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "45521251092"
+        },
+        {
+          "batch": 57,
+          "status": "REVIEW",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "48296118333"
         }
       ]
     },
@@ -41243,6 +41543,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T11:11:43.933978+00:00",
-  "last_run_id": "48047276756"
+  "updated_at": "2026-12-09T11:54:31.856999+00:00",
+  "last_run_id": "48296118333"
 }
