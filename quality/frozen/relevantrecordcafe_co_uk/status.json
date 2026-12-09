@@ -1,0 +1,62 @@
+{
+  "fingerprint": "15175ef0b088566ee8cf97d7c9ce2824496c8560695089741d32e96ee6aae075",
+  "domain": "relevantrecordcafe.co.uk",
+  "batch": 57,
+  "repair_attempts": 3,
+  "repair_modes": [],
+  "admitted": false,
+  "status": "FROZEN",
+  "run_id": "48296118333",
+  "updated_at": "2026-12-09T11:54:30.074490+00:00",
+  "evidence": {
+    "domain": "relevantrecordcafe.co.uk",
+    "route": "https://relevantrecordcafe.co.uk/collections/all/products.json?limit=20&page=1",
+    "observed_at": "2026-12-09T11:54:30.074457+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 44,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "45521251092"
+    },
+    {
+      "batch": 55,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "47784153250"
+    },
+    {
+      "batch": 56,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "48047276756"
+    },
+    {
+      "batch": 57,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "48296118333"
+    }
+  ]
+}
