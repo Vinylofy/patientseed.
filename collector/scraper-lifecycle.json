@@ -1279,7 +1279,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -1333,7 +1333,7 @@
       ],
       "attempts": 4,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -1357,7 +1357,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "a2vintageypsi.com": {
       "row": 55,
@@ -1438,7 +1438,7 @@
       "reason": "no detail page passed the bounded recheck",
       "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
@@ -1465,7 +1465,7 @@
           "evidence": "https://a2vintageypsi.com/products.json?limit=20&page=1"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "twoshopsinorange.com": {
       "row": 58,
@@ -1546,7 +1546,7 @@
       "reason": "no detail page passed the bounded recheck",
       "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
@@ -1573,7 +1573,7 @@
           "evidence": "https://twoshopsinorange.com/products.json?limit=20&page=1"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "14arecords.com": {
       "row": 23,
@@ -1582,7 +1582,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "woocommerce",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "woocommerce",
@@ -1636,7 +1636,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -1660,7 +1660,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "74kid.com": {
       "row": 33,
@@ -1669,7 +1669,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "woocommerce",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "woocommerce",
@@ -1723,7 +1723,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -1747,7 +1747,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "analogarchivers.com": {
       "row": 119,
@@ -1756,7 +1756,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "woocommerce",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "woocommerce",
@@ -1810,7 +1810,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -1834,14 +1834,14 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "anaphoradiscs.com": {
       "row": 127,
       "name": "Anaphora Discs",
       "domain": "anaphoradiscs.com",
       "status": "STALLED",
-      "gate": "detail",
+      "gate": "catalog_route",
       "platform": "woocommerce",
       "source_url": "https://anaphoradiscs.com/wp-json/wc/store/v1/products?per_page=20&page=1",
       "adapter_class": "WooCommerceNewVinylAdapter",
@@ -1910,10 +1910,10 @@
         "score": 0,
         "selection": "highest_bounded_adapter_score"
       },
-      "reason": "no detail page passed the bounded recheck",
+      "reason": "alternate public catalog route not proven",
       "attempts": 3,
       "evidence": "TimeoutError",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -1940,7 +1940,7 @@
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "11thstreetrecords.net": {
       "row": 21,
@@ -1949,7 +1949,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -2003,7 +2003,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2027,7 +2027,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "rpmunderground.us": {
       "row": 32,
@@ -2036,7 +2036,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -2090,7 +2090,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2114,7 +2114,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "adayintheliferecords.com": {
       "row": 48,
@@ -2123,7 +2123,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -2177,7 +2177,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2201,7 +2201,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "a-1recordshop.com": {
       "row": 53,
@@ -2210,7 +2210,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -2264,7 +2264,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2288,7 +2288,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "amcollectivehuntsville.com": {
       "row": 105,
@@ -2297,7 +2297,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -2351,7 +2351,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2375,7 +2375,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "apparitionsvintage.com": {
       "row": 155,
@@ -2384,7 +2384,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -2438,7 +2438,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2462,7 +2462,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "almostanythingopelika.com": {
       "row": 102,
@@ -2471,7 +2471,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "bigcommerce",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "bigcommerce",
@@ -2525,7 +2525,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2549,7 +2549,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "facebook.com": {
       "row": 3289,
@@ -2569,7 +2569,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -2623,7 +2623,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2647,7 +2647,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "stores.savers.com": {
       "row": 11,
@@ -2656,7 +2656,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -2710,7 +2710,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2734,7 +2734,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "2ndavenuerecords.com": {
       "row": 12,
@@ -2770,7 +2770,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -2824,7 +2824,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2848,7 +2848,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "a.co": {
       "row": 14,
@@ -2868,7 +2868,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -2922,7 +2922,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -2946,7 +2946,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "4evermemoriesrecordstore.com": {
       "row": 16,
@@ -2955,7 +2955,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -3009,7 +3009,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -3033,7 +3033,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "7artsmusic.com": {
       "row": 18,
@@ -3042,7 +3042,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -3096,7 +3096,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -3120,7 +3120,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "16thstreetmercantile.com": {
       "row": 24,
@@ -3156,7 +3156,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -3210,7 +3210,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -3234,7 +3234,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "22soundrecords.com": {
       "row": 26,
@@ -3334,7 +3334,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -3388,7 +3388,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -3412,7 +3412,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "180gramrecordstore.com": {
       "row": 37,
@@ -3421,7 +3421,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -3475,7 +3475,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -3499,7 +3499,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "sites.google.com": {
       "row": 2795,
@@ -3519,7 +3519,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -3573,7 +3573,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -3597,7 +3597,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "510books.com": {
       "row": 41,
@@ -3688,7 +3688,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -3742,7 +3742,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -3766,7 +3766,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "scottmintondesign.com": {
       "row": 51,
@@ -3775,7 +3775,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -3829,7 +3829,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -3853,7 +3853,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "awalkintime.com": {
       "row": 52,
@@ -4007,7 +4007,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -4061,7 +4061,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -4085,7 +4085,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "absorb-records.com": {
       "row": 64,
@@ -4094,7 +4094,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -4148,7 +4148,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -4172,7 +4172,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "academy-lps.com": {
       "row": 65,
@@ -4181,7 +4181,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -4235,7 +4235,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -4259,7 +4259,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "academy-records.com": {
       "row": 66,
@@ -4268,7 +4268,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -4322,7 +4322,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -4346,7 +4346,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "acmerecordsmke.com": {
       "row": 68,
@@ -4355,7 +4355,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "woocommerce",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "woocommerce",
@@ -4409,7 +4409,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -4433,7 +4433,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "store.acousticsounds.com": {
       "row": 69,
@@ -4442,7 +4442,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -4496,7 +4496,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -4520,7 +4520,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "action-nerd.com": {
       "row": 70,
@@ -4558,7 +4558,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -4612,7 +4612,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -4636,7 +4636,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "aghartarecords.com": {
       "row": 79,
@@ -4817,7 +4817,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -4871,7 +4871,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -4895,7 +4895,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "algonquinrecords.com": {
       "row": 88,
@@ -4907,7 +4907,7 @@
       "source_url": "https://algonquinrecords.com/",
       "attempts": 3,
       "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-12-08T21:32:01+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "source-recovery",
@@ -4992,7 +4992,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -5046,7 +5046,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -5070,7 +5070,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "alisonsrecordshop.com": {
       "row": 90,
@@ -5117,7 +5117,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -5171,7 +5171,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -5195,7 +5195,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "allthatmusic.com": {
       "row": 94,
@@ -5204,7 +5204,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -5258,7 +5258,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -5282,7 +5282,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "alleycatvintagemercantile.com": {
       "row": 99,
@@ -5291,7 +5291,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -5345,7 +5345,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -5369,7 +5369,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "almostreadyrecords.com": {
       "row": 103,
@@ -5378,7 +5378,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -5432,7 +5432,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -5456,7 +5456,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "altamiranorecords.com": {
       "row": 104,
@@ -5492,7 +5492,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -5546,7 +5546,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -5570,7 +5570,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "amazingbooksandrecords.com": {
       "row": 107,
@@ -5579,7 +5579,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -5633,7 +5633,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -5657,7 +5657,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "amazingimaginarium.com": {
       "row": 108,
@@ -5666,7 +5666,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -5720,7 +5720,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -5744,7 +5744,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "americanclassicsmarketplace.com": {
       "row": 109,
@@ -5753,7 +5753,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -5807,7 +5807,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -5831,7 +5831,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "americanpierecords.com": {
       "row": 112,
@@ -5840,7 +5840,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -5894,7 +5894,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -5918,7 +5918,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "arcskate.com": {
       "row": 113,
@@ -6018,7 +6018,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -6072,7 +6072,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -6096,7 +6096,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "amoeba.com": {
       "row": 116,
@@ -6132,7 +6132,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -6186,7 +6186,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -6210,7 +6210,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "analogrecordshop.com": {
       "row": 122,
@@ -6273,7 +6273,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -6327,7 +6327,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -6351,7 +6351,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "analogyourlife.com": {
       "row": 125,
@@ -6387,7 +6387,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -6441,7 +6441,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -6465,7 +6465,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "andvinyl.com": {
       "row": 128,
@@ -6474,7 +6474,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -6528,7 +6528,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -6552,7 +6552,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "andysrecords.shop": {
       "row": 129,
@@ -6561,7 +6561,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -6615,7 +6615,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -6639,7 +6639,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "angelcitybooks.com": {
       "row": 130,
@@ -6648,7 +6648,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -6702,7 +6702,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -6726,7 +6726,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "angelinagargano.com": {
       "row": 131,
@@ -6735,7 +6735,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -6789,7 +6789,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -6813,7 +6813,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "angeloscds.com": {
       "row": 132,
@@ -6892,7 +6892,7 @@
       "reason": "no detail page passed the bounded recheck",
       "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
@@ -6919,7 +6919,7 @@
           "evidence": "https://angeloscds.com/wp-json/wc/store/v1/products?per_page=20&page=1"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "angry-mom-records.com": {
       "row": 133,
@@ -6928,7 +6928,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -6982,7 +6982,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -7006,7 +7006,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "angryyoungandpoor.com": {
       "row": 134,
@@ -7127,7 +7127,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -7181,7 +7181,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -7205,7 +7205,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "annielauries.net": {
       "row": 137,
@@ -7217,7 +7217,7 @@
       "source_url": "https://annielauries.net/",
       "attempts": 3,
       "evidence": "alternate public catalog route not proven",
-      "last_attempt_at": "2026-12-08T21:32:01+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "platform": "unknown",
       "method_candidates": [
         {
@@ -7302,7 +7302,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -7356,7 +7356,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -7380,7 +7380,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "antique78rpm.com": {
       "row": 140,
@@ -7389,7 +7389,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -7443,7 +7443,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -7467,7 +7467,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "duncansvilleantiquedepot.com": {
       "row": 141,
@@ -7503,7 +7503,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -7557,7 +7557,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -7581,7 +7581,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "antiquevaultandrecords.com": {
       "row": 146,
@@ -7590,7 +7590,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -7644,7 +7644,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -7668,7 +7668,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "antiquesandmore.co": {
       "row": 148,
@@ -7704,7 +7704,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -7758,7 +7758,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -7782,7 +7782,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "absolutemgmt.com": {
       "row": 160,
@@ -7791,7 +7791,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -7845,7 +7845,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -7869,7 +7869,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "armadillomusic.com": {
       "row": 161,
@@ -7878,7 +7878,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -7932,7 +7932,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -7956,7 +7956,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "armageddonshop.com": {
       "row": 162,
@@ -7965,7 +7965,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -8019,7 +8019,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -8043,7 +8043,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "aroundaboutbooks.com": {
       "row": 163,
@@ -8052,7 +8052,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -8106,7 +8106,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -8130,7 +8130,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "artsoundlanguage.com": {
       "row": 167,
@@ -8230,7 +8230,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -8284,7 +8284,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -8308,7 +8308,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "artpoolrules.com": {
       "row": 170,
@@ -8317,7 +8317,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -8371,7 +8371,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -8395,7 +8395,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "astherecordturnsla.com": {
       "row": 171,
@@ -8404,7 +8404,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -8458,7 +8458,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -8482,7 +8482,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "astimegoesby.com": {
       "row": 173,
@@ -8491,7 +8491,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -8545,7 +8545,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -8569,7 +8569,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "ascendentsrecords.com": {
       "row": 174,
@@ -8798,7 +8798,7 @@
       "reason": "no detail page passed the bounded recheck",
       "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
@@ -8825,7 +8825,7 @@
           "evidence": "https://astrorecordstore.com/products.json?limit=20&page=1"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "astrozombies.com": {
       "row": 181,
@@ -8834,7 +8834,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -8888,7 +8888,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -8912,7 +8912,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "asylumrecordsaz.com": {
       "row": 182,
@@ -8921,7 +8921,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -8975,7 +8975,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -8999,7 +8999,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "atlantadisc.com": {
       "row": 183,
@@ -9078,7 +9078,7 @@
       "reason": "no detail page passed the bounded recheck",
       "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
@@ -9105,7 +9105,7 @@
           "evidence": "https://atlantadisc.com/wp-json/wc/store/v1/products?per_page=20&page=1"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "atlanticsounds.gbiz.shop": {
       "row": 184,
@@ -9141,7 +9141,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -9195,7 +9195,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -9219,7 +9219,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "atomicrecordsla.com": {
       "row": 187,
@@ -9228,7 +9228,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -9282,7 +9282,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -9306,7 +9306,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "atrtape.com": {
       "row": 191,
@@ -9315,7 +9315,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -9369,7 +9369,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -9393,7 +9393,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "atticrecordstoreinc.com": {
       "row": 192,
@@ -9501,7 +9501,7 @@
       "reason": "no detail page passed the bounded recheck",
       "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
@@ -9528,7 +9528,7 @@
           "evidence": "https://audiolab.com/products.json?limit=20&page=1"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "audiophilsrecords.com": {
       "row": 197,
@@ -9537,7 +9537,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -9591,7 +9591,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -9615,7 +9615,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "audiophileusa.com": {
       "row": 198,
@@ -9624,7 +9624,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -9678,7 +9678,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -9702,7 +9702,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "autumnrecordsvt.com": {
       "row": 200,
@@ -9711,7 +9711,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -9765,7 +9765,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -9789,7 +9789,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "aziomedia.com": {
       "row": 201,
@@ -9798,7 +9798,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -9852,7 +9852,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -9876,7 +9876,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "bluescentric.com": {
       "row": 203,
@@ -9955,7 +9955,7 @@
       "reason": "no detail page passed the bounded recheck",
       "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
@@ -9982,7 +9982,7 @@
           "evidence": "https://bluescentric.com/wp-json/wc/store/v1/products?per_page=20&page=1"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "bsiderecordshop.com": {
       "row": 204,
@@ -9991,7 +9991,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -10045,7 +10045,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -10069,7 +10069,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "b-sidemadison.com": {
       "row": 205,
@@ -10105,7 +10105,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -10159,7 +10159,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -10183,7 +10183,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "b-siderecordsllc.com": {
       "row": 208,
@@ -10219,7 +10219,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -10273,7 +10273,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -10297,7 +10297,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "bandttrading.com": {
       "row": 210,
@@ -10306,7 +10306,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -10360,7 +10360,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -10384,7 +10384,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "babyrabiez.com": {
       "row": 211,
@@ -10393,7 +10393,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "squarespace",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "squarespace",
@@ -10447,7 +10447,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -10471,7 +10471,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "backtothemedia.com": {
       "row": 215,
@@ -10507,7 +10507,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -10561,7 +10561,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -10585,7 +10585,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "backspinrecords.com": {
       "row": 220,
@@ -10691,7 +10691,7 @@
       "reason": "no detail page passed the bounded recheck",
       "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
@@ -10718,7 +10718,7 @@
           "evidence": "https://bananasrecords.com/wp-json/wc/store/v1/products?per_page=20&page=1"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "barelybrothersrecords.com": {
       "row": 229,
@@ -10727,7 +10727,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -10781,7 +10781,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -10805,7 +10805,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "barnaclebettys.com": {
       "row": 231,
@@ -10886,7 +10886,7 @@
       "reason": "no detail page passed the bounded recheck",
       "attempts": 3,
       "evidence": "no detail page passed the bounded recheck",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "catalog_pages_checked": 3,
       "detail_checked": 0,
       "detail_gtin_valid": 0,
@@ -10913,7 +10913,7 @@
           "evidence": "https://barnaclebettys.com/products.json?limit=20&page=1"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "barrettsocietyrecords.com": {
       "row": 232,
@@ -10922,7 +10922,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -10976,7 +10976,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -11000,7 +11000,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "bartschestertownrecords.com": {
       "row": 233,
@@ -11009,7 +11009,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -11063,7 +11063,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -11087,7 +11087,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "bartkusrecords.com": {
       "row": 235,
@@ -11123,7 +11123,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -11177,7 +11177,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -11201,7 +11201,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "basilaudio.com": {
       "row": 237,
@@ -11210,7 +11210,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "woocommerce",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "woocommerce",
@@ -11264,7 +11264,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -11288,7 +11288,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "abebooks.com": {
       "row": 242,
@@ -11297,7 +11297,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -11351,7 +11351,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -11375,7 +11375,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "bayvinylrecords.com": {
       "row": 243,
@@ -11384,7 +11384,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -11438,7 +11438,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -11462,7 +11462,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "bbsrecordsnj.com": {
       "row": 244,
@@ -11471,7 +11471,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -11525,7 +11525,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -11549,7 +11549,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "beachsideretro.com": {
       "row": 248,
@@ -11558,7 +11558,7 @@
       "status": "STALLED",
       "gate": "catalog_route",
       "platform": "unknown",
-      "reason": "supported public catalog route not proven",
+      "reason": "alternate public catalog route not proven",
       "method_candidates": [
         {
           "platform": "shopify",
@@ -11612,7 +11612,7 @@
       ],
       "attempts": 3,
       "evidence": "supported public catalog route not proven",
-      "last_attempt_at": "2026-12-08T22:26:07+00:00",
+      "last_attempt_at": "2026-12-09T02:45:56+00:00",
       "final_status": "STALLED",
       "strategy_ids": [
         "route-expansion",
@@ -11636,7 +11636,7 @@
           "evidence": "supported public catalog route not proven"
         }
       ],
-      "duplicate_strategy": "detail-recheck"
+      "duplicate_strategy": "route-expansion"
     },
     "beatlabusa.com": {
       "row": 253,
@@ -230756,5 +230756,5 @@
     }
   },
   "last_run_id": "manual",
-  "updated_at": "2026-12-08T22:26:07+00:00"
+  "updated_at": "2026-12-09T02:45:56+00:00"
 }
