@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-11-20T07:41:35.425142+00:00",
   "domain": "capsulerecords.co.uk",
-  "last_run_id": "48082294739",
-  "observed_at": "2026-12-08T14:31:56.244681+00:00",
+  "last_run_id": "48353999678",
+  "observed_at": "2026-12-09T16:51:04.771379+00:00",
   "records": 3,
   "ean_records": 3,
   "reason": null,
-  "updated_at": "2026-12-08T14:31:59+00:00"
+  "updated_at": "2026-12-09T16:51:10+00:00"
 }
