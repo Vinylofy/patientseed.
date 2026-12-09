@@ -8,9 +8,9 @@ Een bronproef is geen volledig gebouwde scraper. EAN-cijfers zijn alleen kleine 
 
 - ADAPTER_TESTED: 380
 - DETAIL_GATE_BLOCKED: 104
-- ROUTE_REVIEW: 1992
+- ROUTE_REVIEW: 1993
 - SCRAPER_BUILT_TESTED: 529
-- SOURCE_BLOCKED: 836
+- SOURCE_BLOCKED: 835
 - SOURCE_REVIEW: 1261
 
 ## Brongroepen
@@ -2800,7 +2800,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2767 | 36 | 2774 | The Record Loft | therecordloft.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2768 | 36 | 2775 | The Record Lounge | therecordloungereotown.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2769 |  | 2776 | The Record Man | recordman.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 2770 |  | 2777 | The Record Man | therecordman.simdif.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
+| 2770 |  | 2777 | The Record Man | therecordman.simdif.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 2771 | 36 | 2778 | The Record Mill |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2772 | 36 | 2779 | The Record Parlour | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2773 | 36 | 2780 | The Record Pub | therecordpub.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
@@ -2897,7 +2897,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2864 | 37 | 2871 | Thrifted | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2865 | 37 | 2872 | Thrillhouse Records | thrillhouserecords.com | shopify | SCRAPER_BUILT_TESTED | 19 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2866 | 37 | 2873 | Throwback GOATs |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2867 | 37 | 2874 | Thundercloud Records & Disc-O-Tech CDs and Movies | thundercloudrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2867 |  | 2874 | Thundercloud Records & Disc-O-Tech CDs and Movies | thundercloudrecords.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2868 | 37 | 2875 | Tiffy’s Tunes |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2869 | 37 | 2876 | Tiger Records | tigerrecordscolorado.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2870 | 37 | 2877 | Tiger Records | tigerrecs.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -2905,9 +2905,9 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2872 | 37 | 2879 | Tigers & Daggers Records | discogs.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: DUPLICATE_DOMAIN |
 | 2873 | 37 | 2880 | Time & Again - Music, Art and Antiques | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2874 | 37 | 2881 | Time Bandits Antiques and Vintage |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2875 | 37 | 2882 | Time Bomb | experiencespokane.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2875 |  | 2882 | Time Bomb | experiencespokane.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2876 | 37 | 2883 | Time Lapse Vintage | timelapsejersey.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 2877 | 37 | 2884 | Time Machine Records | timemachinerecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2877 |  | 2884 | Time Machine Records | timemachinerecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2878 | 37 | 2885 | TIME MACHINE RECORDS LLC | m.facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2879 | 37 | 2886 | Time Traveler Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2880 | 37 | 2887 | Time Tunnel Records | timetunnelrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
