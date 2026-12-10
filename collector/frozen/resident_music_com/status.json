@@ -1,0 +1,28 @@
+{
+  "row": 3317,
+  "name": "Resident Music",
+  "domain": "resident-music.com",
+  "status": "STALLED",
+  "gate": "catalog_route",
+  "platform": "shopify",
+  "reason": "HTTP_403",
+  "method_candidates": [],
+  "attempts": 3,
+  "evidence": "HTTP_403",
+  "last_attempt_at": "2026-12-10T18:53:20+00:00",
+  "source_url": "https://resident-music.com/products.json?limit=20&page=1",
+  "final_status": "STALLED",
+  "strategy_ids": [
+    "source-recovery"
+  ],
+  "attempt_log": [
+    {
+      "attempt": 3,
+      "strategy_id": "source-recovery",
+      "observed_at": "2026-12-10T18:53:20+00:00",
+      "status": "SOURCE_BLOCKED",
+      "reason": "HTTP_403",
+      "evidence": "https://resident-music.com/products.json?limit=20&page=1"
+    }
+  ]
+}

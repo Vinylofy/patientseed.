@@ -6,11 +6,11 @@ Een bronproef is geen volledig gebouwde scraper. EAN-cijfers zijn alleen kleine 
 
 ## Statusaantallen
 
-- ADAPTER_TESTED: 380
+- ADAPTER_TESTED: 381
 - DETAIL_GATE_BLOCKED: 104
-- ROUTE_REVIEW: 1993
-- SCRAPER_BUILT_TESTED: 529
-- SOURCE_BLOCKED: 835
+- ROUTE_REVIEW: 1996
+- SCRAPER_BUILT_TESTED: 530
+- SOURCE_BLOCKED: 830
 - SOURCE_REVIEW: 1261
 
 ## Brongroepen
@@ -20,11 +20,11 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | Bron | Vermeldingen | Broncontrole afgerond | Open | Bouwstatus getest |
 |---|---:|---:|---:|---:|
 | Oorspronkelijke lijst | 3303 | 3303 | 0 | 249 |
-| Findyl online — 25-10-2026 (50; inclusief 4 herbeoordelingen) | 50 | 50 | 0 | 28 |
+| Findyl online — 25-10-2026 (50; inclusief 4 herbeoordelingen) | 50 | 50 | 0 | 29 |
 | LP/EP Finder shops — 19-11-2026 (nieuwe domeinen) | 1618 | 1618 | 0 | 186 |
 | Vinylscout winkels — 19-11-2026 (nieuwe domeinen) | 9 | 9 | 0 | 3 |
 | Waxtra Rumours — 19-11-2026 (nieuwe domeinen) | 122 | 122 | 0 | 63 |
-| **Totaal** | **5102** | **5102** | **0** | **529** |
+| **Totaal** | **5102** | **5102** | **0** | **530** |
 
 ## Winkels
 
@@ -2910,13 +2910,13 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2877 |  | 2884 | Time Machine Records | timemachinerecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2878 | 37 | 2885 | TIME MACHINE RECORDS LLC | m.facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2879 | 37 | 2886 | Time Traveler Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2880 | 37 | 2887 | Time Tunnel Records | timetunnelrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
-| 2881 | 37 | 2888 | Time Warp Sj | timewarpsj.sellfy.store |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: RemoteDisconnected |
+| 2880 |  | 2887 | Time Tunnel Records | timetunnelrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2881 |  | 2888 | Time Warp Sj | timewarpsj.sellfy.store | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2882 | 37 | 2889 | Time Warp Treasures |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2883 | 37 | 2890 | TimeFrames | timeframesvintage.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2884 | 37 | 2891 | Timeless Vinyl | timelessvinylrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2885 | 37 | 2892 | Tin Dog Records | tindogrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2886 | 37 | 2893 | Tiny Vinyl Shop | tinyvinylshop.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 2886 |  | 2893 | Tiny Vinyl Shop | tinyvinylshop.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 2887 | 37 | 2894 | Tinybot Vinyl | tinybot.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2888 | 37 | 2895 | Titusville Antique Mall | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2889 | 37 | 2896 | TJ's CDS & More | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -2925,22 +2925,22 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2892 | 37 | 2899 | Toast Records & Bakes | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2893 | 37 | 2900 | Tom Lounges' Record Bin | tomloungesrecordbin.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2894 | 37 | 2901 | Tomorrow Records | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 2895 | 37 | 2902 | Toms Music Trade | tomsmusictrade.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2895 |  | 2902 | Toms Music Trade | tomsmusictrade.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2896 | 37 | 2903 | Tone Army Records | tonearmyrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2897 | 37 | 2904 | Tone Deaf Records | tonedeafrecs.com | shopify | SCRAPER_BUILT_TESTED | 10 | 0/2 geldig | private QA en marktgate beoordelen |
-| 2898 | 37 | 2905 | Tonevendor | tonevendor.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2898 |  | 2905 | Tonevendor | tonevendor.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2899 | 37 | 2906 | Too Many Records | youtube.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2900 | 37 | 2907 | Tooth and Veil Oddities and Macabre Shop | toothandveilshop.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 2901 | 37 | 2908 | Top City Music | topcitymusic.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 2901 |  | 2908 | Top City Music | topcitymusic.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 2902 | 37 | 2909 | Top Five Records | topfiverecordsvinyl.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2903 | 37 | 2910 | Top Ten Records and Library | toptenrecords.org | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2904 | 37 | 2911 | Torn Light Records | tornlightrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_401 |
+| 2904 |  | 2911 | Torn Light Records | tornlightrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2905 | 37 | 2912 | Total Drag | totaldragrecords.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2906 | 37 | 2913 | Totem Books | totembooksflint.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2907 | 37 | 2914 | Tower District Records | m.facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2908 | 37 | 2915 | Towne Square Records & Comics | townesquarerecordsandcomics.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2909 | 37 | 2916 | Toxic Beauty Records | vinylgram.com | shopify | SCRAPER_BUILT_TESTED | 13 | 0/2 geldig | private QA en marktgate beoordelen |
-| 2910 | 37 | 2917 | Toxic Toast Records | toxictoastrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 2910 |  | 2917 | Toxic Toast Records | toxictoastrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2911 | 37 | 2918 | Toys from the Attic | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2912 | 37 | 2919 | Track City Records | trackcityrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2913 | 37 | 2920 | Track Record Vinyl Shop & Listening Lounge | trackrecordvinyl.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -2953,9 +2953,9 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2920 | 37 | 2927 | Trashe Vintage | trashevintage.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2921 | 37 | 2928 | Trax N Wax | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2922 | 37 | 2929 | Trax On Wax | traxonwaxrecords.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2923 | 37 | 2930 | Trax Records | traxrecords.net |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 2923 |  | 2930 | Trax Records | traxrecords.net |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 2924 | 37 | 2931 | Treasure Box Thrift Store | treasureboxthrift.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2925 | 37 | 2932 | Treasure House Antiques & collectibles LLC | treasurehouseone.wixsite.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
+| 2925 |  | 2932 | Treasure House Antiques & collectibles LLC | treasurehouseone.wixsite.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
 | 2926 | 37 | 2933 | Treasure Hunt Records and Collectibles | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2927 | 37 | 2934 | Treasured Tracs & Images |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2928 | 37 | 2935 | Treedome Vinyl + Vintage | treedomemn.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -2967,10 +2967,10 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2934 | 37 | 2941 | Trolley Stop Record Shop |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2935 | 37 | 2942 | TRUE TILL DEATH TATTOOS ART & RECORDS |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2936 | 37 | 2943 | True Vine |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 2937 | 37 | 2944 | TrunkShow | trunkshowraleighnc.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 2937 |  | 2944 | TrunkShow | trunkshowraleighnc.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 2938 | 37 | 2945 | TruRecords | trurecordsllc.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
-| 2939 | 37 | 2946 | Trusted Grooves | trustedgrooves.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 2940 | 37 | 2947 | Trusty Chords Record Shop | trustychordsrecordshop.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 2939 |  | 2946 | Trusted Grooves | trustedgrooves.com | shopify | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_401 |
+| 2940 |  | 2947 | Trusty Chords Record Shop | trustychordsrecordshop.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 2941 | 37 | 2948 | Trusty Spot Records & Tees | trustyspot.com | shopify | SCRAPER_BUILT_TESTED | 19 | 0/2 geldig | private QA en marktgate beoordelen |
 | 2942 | 37 | 2949 | Truth Vinyl | truthvinyl.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2943 | 37 | 2950 | TTEEZrecords | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -3010,7 +3010,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 2977 | 38 | 2984 | Underground Record's |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2978 | 38 | 2985 | Underground Sounds | ugsounds.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 2979 | 38 | 2986 | Underground Vinyl | underground-vinyl.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 2980 | 38 | 2987 | Unforgettable Tracks | unforgettabletracks.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
+| 2980 |  | 2987 | Unforgettable Tracks | unforgettabletracks.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
 | 2981 | 38 | 2988 | Union County Exchange |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 2982 | 38 | 2989 | Unique Ellijay, LLC | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 2983 | 38 | 2990 | UNIQUE THRIFTIQUE & PAWN |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
@@ -3041,9 +3041,9 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3008 | 38 | 3015 | Variety Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3009 | 38 | 3016 | Variety Records | varietyrecords.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3010 | 38 | 3017 | VAULT Vintage Vinyl | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 3011 | 38 | 3018 | Vegas Vinyl | vegasvinylrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
+| 3011 |  | 3018 | Vegas Vinyl | vegasvinylrecords.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3012 | 38 | 3019 | Velouria Records | velouriarecords.bigcartel.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3013 | 38 | 3020 | Velvet Fudge | velvetfudgevinyl.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_402 |
+| 3013 |  | 3020 | Velvet Fudge | velvetfudgevinyl.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3014 | 38 | 3021 | Venom Vinyl | venomvinyl.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3015 | 38 | 3022 | Veranda Vinyl Records & Artware |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3016 | 38 | 3023 | Verbena Vinyl | verbenavinyl.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -3063,7 +3063,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3030 | 38 | 3037 | Village Vinyl & Hi Fi | villagevinylhifi.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3031 | 38 | 3038 | Vinal Edge Records | vinaledge.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3032 | 38 | 3039 | Vine Books & Vinyl | vinebooksandvinyl.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3033 | 38 | 3040 | Vinegar Syndrome Denver | vinegarsyndrome.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
+| 3033 |  | 3040 | Vinegar Syndrome Denver | vinegarsyndrome.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
 | 3034 | 38 | 3041 | Vinny's Vinyl | vinnysvinyl.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3035 | 38 | 3042 | Vinny’s Vinyl Record Shop |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3036 | 38 | 3043 | Vintage & Current Collectibles (V&C) | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -3080,7 +3080,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3047 | 38 | 3054 | Vintage Shops | the-vintage-shops.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3048 | 38 | 3055 | Vintage Stock |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3049 | 38 | 3056 | Vintage Stock |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 3050 | 38 | 3057 | Vintage Treasures and Antiques Arcadia - NOW moved to Willie's Vintage of Monrovia (one block away) | vintagetreasures340.wix.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
+| 3050 |  | 3057 | Vintage Treasures and Antiques Arcadia - NOW moved to Willie's Vintage of Monrovia (one block away) | vintagetreasures340.wix.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
 | 3051 | 38 | 3058 | Vintage Vault @NobHill | vintagevaultabq.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3052 | 38 | 3059 | Vintage Vibe | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 3053 | 38 | 3060 | Vintage Vibes |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
@@ -3119,23 +3119,23 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3086 | 39 | 3093 | Vinyl Destination - Record Store | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 3087 | 39 | 3094 | Vinyl Devotion | vinyldevotion.fm | shopify | SCRAPER_BUILT_TESTED | 12 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3088 | 39 | 3095 | Vinyl Dreams | vinyldreamssf.com | shopify | SCRAPER_BUILT_TESTED | 17 | 0/2 geldig | private QA en marktgate beoordelen |
-| 3089 | 39 | 3096 | Vinyl Explosion/ One Off Records | vinylexplosionmusic.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3089 |  | 3096 | Vinyl Explosion/ One Off Records | vinylexplosionmusic.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3090 | 39 | 3097 | Vinyl Fantasy | vinylfantasybk.com | shopify | SCRAPER_BUILT_TESTED | 16 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3091 | 39 | 3098 | Vinyl Fiends | vinylfiends.com | shopify | SCRAPER_BUILT_TESTED | 3 | 1/2 geldig | private QA en marktgate beoordelen |
 | 3092 | 39 | 3099 | Vinyl First |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3093 | 39 | 3100 | Vinyl Frontier Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 3094 | 39 | 3101 | Vinyl Heaven | vinylheavensc.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3094 |  | 3101 | Vinyl Heaven | vinylheavensc.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3095 | 39 | 3102 | Vinyl Heaven | vinylheavenkc.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3096 | 39 | 3103 | Vinyl Heaven |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3097 | 39 | 3104 | Vinyl Heaven |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 3098 | 39 | 3105 | vinyl index. | vinylindex.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3098 |  | 3105 | vinyl index. | vinylindex.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3099 | 39 | 3106 | Vinyl Injection | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 3100 | 39 | 3107 | Vinyl Isle |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3101 | 39 | 3108 | Vinyl Junkie Record Lounge |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3102 | 39 | 3109 | Vinyl Junkies Record shack | vinyljunkies.net | shopify | SCRAPER_BUILT_TESTED | 16 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3103 | 39 | 3110 | Vinyl Lab Record Store | shopvinyllab.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3104 | 39 | 3111 | Vinyl Lunatic Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 3105 | 39 | 3112 | Vinyl Oasis | vinyloasisocala.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
+| 3105 |  | 3112 | Vinyl Oasis | vinyloasisocala.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
 | 3106 | 39 | 3113 | Vinyl Paradise at Tropical Express |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3107 | 39 | 3114 | Vinyl People Records | vinylpeoplerecords.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3108 | 39 | 3115 | Vinyl Pharmacy Las Vegas | vinylpharmacy.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -3147,21 +3147,21 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3114 | 39 | 3121 | Vinyl Rescue; Vinyl Rescue Annex | vinyl-rescue.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3115 | 39 | 3122 | Vinyl Resting Place | discogs.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: DUPLICATE_DOMAIN |
 | 3116 | 39 | 3123 | Vinyl Revival | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 3117 | 39 | 3124 | Vinyl Revival | vinylrevivalrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_507 |
+| 3117 |  | 3124 | Vinyl Revival | vinylrevivalrecords.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 3118 | 39 | 3125 | Vinyl Revival Records | vinylrevivalrecordstore.com | shopify | SCRAPER_BUILT_TESTED | 14 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3119 | 39 | 3126 | Vinyl Revolution | vinyl-rev.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3120 | 39 | 3127 | Vinyl Revolutions |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 3121 | 39 | 3128 | Vinyl Richie Experience LLC | vinylrichiex.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3121 |  | 3128 | Vinyl Richie Experience LLC | vinylrichiex.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3122 | 39 | 3129 | Vinyl Salvage and 16Tons Music Vinyl Lounge | 16tonsmusic.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3123 | 39 | 3130 | Vinyl Solution Records | theevinylsolutionhb.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
-| 3124 | 39 | 3131 | Vinyl Solution Records | vinylsolutionrecords.us |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3123 |  | 3130 | Vinyl Solution Records | theevinylsolutionhb.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
+| 3124 |  | 3131 | Vinyl Solution Records | vinylsolutionrecords.us |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3125 | 39 | 3132 | Vinyl Soul |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3126 | 39 | 3133 | Vinyl Street Co. | vinylstreetco.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3127 | 39 | 3134 | Vinyl Supply Shop |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3128 | 39 | 3135 | Vinyl Tap | vinyltapnashville.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3129 | 39 | 3136 | Vinyl Tap Guitars & Records | vinyltapguitarsrecords.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3130 | 39 | 3137 | Vinyl Treasures | discogs.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: DUPLICATE_DOMAIN |
-| 3131 | 39 | 3138 | Vinyl Valhalla Records | vinylvalhallarecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
+| 3131 |  | 3138 | Vinyl Valhalla Records | vinylvalhallarecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
 | 3132 | 39 | 3139 | Vinyl Vault | vinylvault.online | shopify | SCRAPER_BUILT_TESTED | 3 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3133 | 39 | 3140 | Vinyl Vault Records | vinylvaultrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3134 | 39 | 3141 | Vinyl Vault Records, AZ | vinylvaultrecordsazonline.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -3178,9 +3178,9 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3145 | 39 | 3152 | Vinylmugshot | ebay.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 3146 | 39 | 3153 | Vinylsaurs Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3147 | 39 | 3154 | Vinylstop Vintage Marketplace LLC | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 3148 | 39 | 3155 | Vinylyte Records And Skate shop | vinylyterecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
+| 3148 |  | 3155 | Vinylyte Records And Skate shop | vinylyterecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
 | 3149 | 39 | 3156 | Virginia Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 3150 | 39 | 3157 | Virginia's Memory Lane Records | vamemorylane.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3150 |  | 3157 | Virginia's Memory Lane Records | vamemorylane.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3151 | 39 | 3158 | Vishnu Music & Varieties LLC | vishnumusic.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3152 | 39 | 3159 | Vitamin Vintage Vinyl | etsy.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 3153 | 39 | 3160 | Viva la Vintage | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -3200,13 +3200,13 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3167 | 40 | 3174 | VP Records Florida Retail /Distributors; VP Records Retail | vpreggae.com | bigcommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3168 | 40 | 3175 | Vyle Vinyl | vylevinyl.com | shopify | SCRAPER_BUILT_TESTED | 5 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3169 | 40 | 3176 | Vyntage Vinyl | vyntagevinyl.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 3170 | 40 | 3177 | Wag Your Tail Records | wagyourtailrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3170 |  | 3177 | Wag Your Tail Records | wagyourtailrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3171 | 40 | 3178 | Waiting Room Records | waitingroomrecords.com | shopify | SCRAPER_BUILT_TESTED | 15 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3172 | 40 | 3179 | Walden Pond Books | waldenpondbooks.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3173 | 40 | 3180 | Walkover Sounds & Stones |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3174 | 40 | 3181 | Wall of Sound | wosound.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3175 | 40 | 3182 | Wall to Wall Sound & Video |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 3176 | 40 | 3183 | Wally's Castle - Vintage Antique Mall in Grand Rapids, MI; Wally's Treasures - Vintage Antique Mall in Grand Rapids, MI | wallysmalls.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3176 |  | 3183 | Wally's Castle - Vintage Antique Mall in Grand Rapids, MI; Wally's Treasures - Vintage Antique Mall in Grand Rapids, MI | wallysmalls.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3177 | 40 | 3184 | Wanna Hear It Records | wannahearitrecords.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3178 | 40 | 3185 | Want List Records | wantlistrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3179 | 40 | 3186 | Warbler Records & Goods |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
@@ -3246,7 +3246,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3213 | 40 | 3220 | weee care thrift & collectibles | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 3214 | 40 | 3221 | Weird Fish Records | weirdfishrecords.com | shopify | SCRAPER_BUILT_TESTED | 8 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3215 | 40 | 3222 | Weird Harolds Records | weirdharolds.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3216 | 40 | 3223 | Weirdsville Records | weirdsvilledetroit.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3216 |  | 3223 | Weirdsville Records | weirdsvilledetroit.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3217 | 40 | 3224 | WELCOME BACK RECORDS | welcomebackrecords.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3218 | 40 | 3225 | Welfare Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 3219 | 40 | 3226 | West Point Buy Sell Trade | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -3254,7 +3254,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3221 | 40 | 3228 | West Wing Vinyls |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3222 | 40 | 3229 | Westlund's Apple Market | westlundsapplemarket.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3223 | 40 | 3230 | Westport Book Shop | westportbooksaleventures.org | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3224 | 40 | 3231 | Westsider Records | westsiderrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3224 |  | 3231 | Westsider Records | westsiderrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3225 | 40 | 3232 | What Goes On | whatgoesonwildwoodnj.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3226 | 40 | 3233 | What The LOU |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3227 | 40 | 3234 | What's Left Records | whatsleftrec.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -3268,10 +3268,10 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3235 | 40 | 3242 | WHOA!TONE Records | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 3236 | 40 | 3243 | Wick Street Vinyl | wickstreetvinyl.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3237 | 40 | 3244 | Wicked Grooves Music & Vinyl, LLC | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 3238 | 40 | 3245 | Wicked Joyful | wickedjoyful.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3238 |  | 3245 | Wicked Joyful | wickedjoyful.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3239 | 40 | 3246 | Wild Honey Records | wildhoneyrecords.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3240 | 40 | 3247 | Wild Vintage Collective | wildthingsarehere.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3241 | 40 | 3248 | Willimantic Records | willimanticrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3241 |  | 3248 | Willimantic Records | willimanticrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3242 | 40 | 3249 | Willow River Music | willowrivermusic.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3243 | 40 | 3250 | Winder Binder - Books, Art and Music featuring Chad's Records | winderbinder.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3244 | 40 | 3251 | Windy City Records | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
@@ -3280,7 +3280,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3247 | 40 | 3254 | Wits' End Records | witsendrecords.com | shopify | SCRAPER_BUILT_TESTED | 1 | 0/1 geldig | private QA en marktgate beoordelen |
 | 3248 | 40 | 3255 | Wohlty’s Record Trade |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3249 | 40 | 3256 | Wolfman Rick's Vinyl Records and Guitar Shop | instagram.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
-| 3250 | 40 | 3257 | Wonder Book | wonderbook.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3250 |  | 3257 | Wonder Book | wonderbook.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3251 | 40 | 3258 | Wonderland Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3252 | 40 | 3259 | Wonderland Vintage Market | wonderlandvintagemarket.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3253 | 40 | 3260 | Woodbury Music Shop | woodburymusicshop.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
@@ -3295,37 +3295,37 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3262 | 41 | 3269 | Wreckon Skate + Vinyl | wreckonatl.com | shopify | SCRAPER_BUILT_TESTED | 17 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3263 | 41 | 3270 | Written in Blood Records | writteninbloodink.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3264 | 41 | 3271 | Wuxtry Records | wuxtryrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3265 | 41 | 3272 | Wuxtry Records-Athens | wuxtry-records.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3265 |  | 3272 | Wuxtry Records-Athens | wuxtry-records.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3266 | 41 | 3273 | Wylie Records | wylierecords.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3267 | 41 | 3274 | Wyrd Byrd | wyrdbyrdypsi.com | shopify | SCRAPER_BUILT_TESTED | 15 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3268 | 41 | 3275 | XKJA RECORDS |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 3269 | 41 | 3276 | Xombie Moon Records | xombiemoonrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 3270 | 41 | 3277 | Yankee Bookshop | yankeebookshop.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
-| 3271 | 41 | 3278 | Yard Elephant Records | yardelephantrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3269 |  | 3276 | Xombie Moon Records | xombiemoonrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3270 |  | 3277 | Yankee Bookshop | yankeebookshop.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 3271 |  | 3278 | Yard Elephant Records | yardelephantrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3272 | 41 | 3279 | Yard Sale Records | yardsalerecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3273 | 41 | 3280 | Yard Sale Thrift /Consignment Store - Donations Welcome! | yardsalethriftstoreglendora.carrd.co | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3274 | 41 | 3281 | Yearbook Records | yearbookrecords.com | shopify | SCRAPER_BUILT_TESTED | 11 | 1/2 geldig | private QA en marktgate beoordelen |
 | 3275 | 41 | 3282 | Yellow Dog Discs | yellowdogdiscs.com | shopify | SCRAPER_BUILT_TESTED | 4 | 0/2 geldig | private QA en marktgate beoordelen |
-| 3276 | 41 | 3283 | Yellow K Records | yellowkrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
-| 3277 | 41 | 3284 | Yellow Racket Records | yellowracketcha.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3276 |  | 3283 | Yellow K Records | yellowkrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_410 |
+| 3277 |  | 3284 | Yellow Racket Records | yellowracketcha.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3278 | 41 | 3285 | Yesterday & Today Music |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3279 | 41 | 3286 | Yesterday And Today Records | jaxrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3280 | 41 | 3287 | Yesterday and Today Records | vintagerecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3281 | 41 | 3288 | Yesterday's Memories | yesterdaysmemoriesatl.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3281 |  | 3288 | Yesterday's Memories | yesterdaysmemoriesatl.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3282 | 41 | 3289 | Yesterdaze | facebook.com |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 3283 | 41 | 3290 | YesterYore Devices |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3284 | 41 | 3291 | Yooptone Music | yooptone.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3285 | 41 | 3292 | Young Ones | youngonesrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3286 | 41 | 3293 | Younger Than Yesterday |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
-| 3287 | 41 | 3294 | Your Media Exchange | yourmediaexchange.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
-| 3288 | 41 | 3295 | Your Song Sound Exchange | your-song-sound-exchange.myshopify.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
+| 3287 |  | 3294 | Your Media Exchange | yourmediaexchange.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3288 |  | 3295 | Your Song Sound Exchange | your-song-sound-exchange.myshopify.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
 | 3289 | 41 | 3296 | Yuri's Records | yurisrecords.com | shopify | SCRAPER_BUILT_TESTED | 15 | 0/2 geldig | private QA en marktgate beoordelen |
-| 3290 | 41 | 3297 | Zack's Music Shop | zacksmusicshop.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3290 |  | 3297 | Zack's Music Shop | zacksmusicshop.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3291 | 41 | 3298 | Zephyr Zen Art & Antiques |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3292 | 41 | 3299 | Zia Records (Bethany Home - Phoenix); Zia Records (Chandler); Zia Records (Eastern - Las Vegas); Zia Records (Mesa); Zia Records (Mill Ave - Tempe); Zia Records (Rainbow - Las Vegas); Zia Records (Speedway - Tucson); Zia Records (Thunderbird - North Phoenix) | ziarecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3293 | 41 | 3300 | Zig Zog's Records | zigzogs.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3294 | 41 | 3301 | Zions Gate Records | zionsgate.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 3295 | 41 | 3302 | Zip's Ziggurat | zipsziggurat.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3294 |  | 3301 | Zions Gate Records | zionsgate.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3295 |  | 3302 | Zip's Ziggurat | zipsziggurat.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3296 | 41 | 3303 | Zodiac Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3297 | 41 | 3304 | Zoinks Records | zoinksrecords.com | shopify | SCRAPER_BUILT_TESTED | 17 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3298 | 41 | 3305 | Zonk's World Pokémon Cards, One Piece Cards, Trading Cards, Retro Video Games, Cds, & Collectibles! |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
@@ -3333,24 +3333,24 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3300 | 41 | 3307 | ZT Records |  |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: MISSING_SOURCE |
 | 3301 | 41 | 3308 | ZT Records | ztrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3302 | 41 | 3309 | Zzz Records | zzzrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3303 | 42 | 3310 | Rough Trade | roughtrade.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
-| 3304 | 42 | 3311 | Norman Records | normanrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 3303 |  | 3310 | Rough Trade | roughtrade.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
+| 3304 |  | 3311 | Norman Records | normanrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 3305 | 42 | 3312 | Sister Ray | sisterray.co.uk | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 3306 | 42 | 3313 | Piccadilly Records | piccadillyrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3307 | 42 | 3314 | Banquet Records | banquetrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3308 | 42 | 3315 | Drift Records | driftrecords.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 3309 | 42 | 3316 | Phonica Records | phonicarecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_307 |
-| 3310 | 42 | 3317 | Resident Music | resident-music.com | shopify | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 3309 |  | 3316 | Phonica Records | phonicarecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_307 |
+| 3310 |  | 3317 | Resident Music | resident-music.com | shopify | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 3311 | 42 | 3318 | Assai Records | assai.co.uk | shopify | SCRAPER_BUILT_TESTED | 17 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3312 | 42 | 3319 | Monorail Music | monorailmusic.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 3313 | 42 | 3320 | POPSTORE | wearepopstore.com | shopify | SCRAPER_BUILT_TESTED | 20 | 2/2 geldig | private QA en marktgate beoordelen |
-| 3314 | 42 | 3321 | Townsend Music | townsendmusic.store |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 3314 |  | 3321 | Townsend Music | townsendmusic.store |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 3315 | 42 | 3322 | EMP UK | emp.co.uk | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3316 | 42 | 3323 | Impericon | impericon.com | shopify | SCRAPER_BUILT_TESTED | 10 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3317 | 42 | 3324 | Chalkys | chalkys.com | shopify | SCRAPER_BUILT_TESTED | 7 | 2/2 geldig | private QA en marktgate beoordelen |
-| 3318 | 42 | 3325 | Waterstones | waterstones.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 3318 |  | 3325 | Waterstones | waterstones.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 3319 | 42 | 3326 | Dig In Records | diginrecords.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
-| 3320 | 42 | 3327 | Recordstore | recordstore.co.uk |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
+| 3320 |  | 3327 | Recordstore | recordstore.co.uk | shopify | SCRAPER_BUILT_TESTED | 14 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3321 | 42 | 3328 | What Records | whatrecords.co.uk | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3322 | 42 | 3329 | Eclipse Records | eclipse-records.co.uk | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 3323 | 42 | 3330 | Atlas Records | atlasrecords.co.uk | shopify | SCRAPER_BUILT_TESTED | 11 | 0/2 geldig | private QA en marktgate beoordelen |
@@ -3361,10 +3361,10 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3328 | 42 | 3335 | Amazon UK | amazon.co.uk |  | SOURCE_REVIEW |  | — | bronidentiteit beoordelen: SHARED_PLATFORM |
 | 3329 | 42 | 3336 | Bella Union | bellaunionvinylshop.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3330 | 42 | 3337 | uDiscover Music | store.udiscovermusic.com | shopify | SCRAPER_BUILT_TESTED | 19 | 0/2 geldig | private QA en marktgate beoordelen |
-| 3331 | 42 | 3338 | Sound of Vinyl | thesoundofvinyl.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
+| 3331 |  | 3338 | Sound of Vinyl | thesoundofvinyl.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
 | 3332 | 42 | 3339 | Island Records UK | shop.islandrecords.co.uk | shopify | SCRAPER_BUILT_TESTED | 8 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3333 | 42 | 3340 | Secretly Store | secretlystore.com | shopify | SCRAPER_BUILT_TESTED | 12 | 0/2 geldig | private QA en marktgate beoordelen |
-| 3334 | 42 | 3341 | HMV | hmv.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 3334 |  | 3341 | HMV | hmv.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 3335 | 42 | 3342 | Devil Dog Distro | devildogdistro.com | shopify | SCRAPER_BUILT_TESTED | 5 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3336 | 42 | 3343 | Crash Records | crashrecords.co.uk | shopify | SCRAPER_BUILT_TESTED | 15 | 2/2 geldig | private QA en marktgate beoordelen |
 | 3337 | 42 | 3344 | Bear Tree Records | beartreerecords.com | shopify | SCRAPER_BUILT_TESTED | 8 | 0/2 geldig | private QA en marktgate beoordelen |
@@ -3373,7 +3373,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3340 | 42 | 3347 | Venus Vinyl | venusvinyl.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3341 | 42 | 3348 | South Record Shop | southrecordshop.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3342 | 42 | 3349 | Specialist Subject | specialistsubjectrecords.co.uk | shopify | SCRAPER_BUILT_TESTED | 17 | 0/2 geldig | private QA en marktgate beoordelen |
-| 3343 | 42 | 3350 | Sticky Black Tarmac | stickyblacktarmac.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
+| 3343 |  | 3350 | Sticky Black Tarmac | stickyblacktarmac.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
 | 3344 | 42 | 3351 | Beatdown Records | beatdownrecords.org | shopify | SCRAPER_BUILT_TESTED | 12 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3345 | 42 | 3352 | Tangled Parrot | tangledparrot.com | shopify | SCRAPER_BUILT_TESTED | 6 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3346 | 42 | 3353 | Vinyl Exchange | vinylexchange.co.uk | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
@@ -3389,60 +3389,60 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3356 | 43 | 3363 | Onigiri Records | onigiri-records.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3357 | 43 | 3364 | Redyetirecords | redyetirecords.com | shopify | SCRAPER_BUILT_TESTED | 15 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3358 | 43 | 3365 | argy | argy.ca | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 3359 | 43 | 3366 | Forge Mobile Record Shop | tonyrefailmusiclimited.co.uk |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3359 |  | 3366 | Forge Mobile Record Shop | tonyrefailmusiclimited.co.uk |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3360 | 43 | 3367 | Spencersrecordbarn | spencersrecordbarn.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3361 | 43 | 3368 | Cool Discs | shop.cooldiscsmusic.com | shopify | SCRAPER_BUILT_TESTED | 17 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3362 | 43 | 3369 | Soundslikevinyl | soundslikevinyl.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3363 | 43 | 3370 | towerrecords | towerrecords.ie | shopify | SCRAPER_BUILT_TESTED | 2 | 0/2 geldig | private QA en marktgate beoordelen |
-| 3364 | 43 | 3371 | musiczone | musiczone.ie |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: TimeoutError |
+| 3364 |  | 3371 | musiczone | musiczone.ie |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: TimeoutError |
 | 3365 | 43 | 3372 | Justdroppedin | justdroppedin.co.uk | shopify | SCRAPER_BUILT_TESTED | 19 | 2/2 geldig | private QA en marktgate beoordelen |
 | 3366 | 43 | 3373 | Gatefield Sounds | gatefieldsounds.com | shopify | SCRAPER_BUILT_TESTED | 17 | 2/2 geldig | private QA en marktgate beoordelen |
 | 3367 | 43 | 3374 | Kelly's Records | kellysrecords.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 3368 | 43 | 3375 | Save Our Souls Records | sosrecords.co.uk | shopify | SCRAPER_BUILT_TESTED | 19 | 0/2 geldig | private QA en marktgate beoordelen |
-| 3369 | 43 | 3376 | honkytonkdiscos | honkytonkdiscos.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: RemoteDisconnected |
+| 3369 |  | 3376 | honkytonkdiscos | honkytonkdiscos.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: RemoteDisconnected |
 | 3370 | 43 | 3377 | revolverrecords | revolverrecords.es | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 3371 | 43 | 3378 | Eponyme Vinyle | eponymevinyle.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
-| 3372 | 43 | 3379 | hdscollectors | hdscollectors.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: RemoteDisconnected |
+| 3371 |  | 3378 | Eponyme Vinyle | eponymevinyle.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3372 |  | 3379 | hdscollectors | hdscollectors.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: RemoteDisconnected |
 | 3373 | 43 | 3380 | Powerhousemusic | powerhousemusic.co.uk | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3374 | 43 | 3381 | Rpmmusiconline | rpmmusiconline.com | shopify | SCRAPER_BUILT_TESTED | 14 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3375 | 43 | 3382 | 12 Bar Music & Social | 12-bar.com | shopify | SCRAPER_BUILT_TESTED | 20 | 1/2 geldig | private QA en marktgate beoordelen |
 | 3376 | 43 | 3383 | Revo Records | revorecords.com | shopify | SCRAPER_BUILT_TESTED | 7 | 0/2 geldig | private QA en marktgate beoordelen |
-| 3377 | 43 | 3384 | roanrecords | roanrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3377 |  | 3384 | roanrecords | roanrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3378 | 43 | 3385 | Strip Joint Records | stripjointglasgow.co.uk | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3379 | 43 | 3386 | Spindizzyrecords | spindizzyrecords.com | shopify | SCRAPER_BUILT_TESTED | 8 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3380 | 43 | 3387 | Hey Joe Music & Coffee | heyjoemusic.co.uk | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 3381 | 43 | 3388 | The Vinyl Whistle | vinylwhistle.co.uk | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 3382 | 43 | 3389 | avalancherecords | avalancherecords.co.uk | woocommerce | SCRAPER_BUILT_TESTED | 9 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3383 | 43 | 3390 | Palebluedotrecords | palebluedotrecords.com | shopify | SCRAPER_BUILT_TESTED | 18 | 0/2 geldig | private QA en marktgate beoordelen |
-| 3384 | 43 | 3391 | 8mm Records | 8mm-records.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3384 |  | 3391 | 8mm Records | 8mm-records.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3385 | 43 | 3392 | egiarecords | egiarecords.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 3386 | 43 | 3393 | beyondvinyl | beyondvinyl.co.uk | shopify | SCRAPER_BUILT_TESTED | 14 | 2/2 geldig | private QA en marktgate beoordelen |
 | 3387 | 43 | 3394 | Pandemonium | pandemonium.shop | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3388 | 43 | 3395 | Dalesmusicstore | dalesmusicstore.com | shopify | SCRAPER_BUILT_TESTED | 3 | 2/2 geldig | private QA en marktgate beoordelen |
 | 3389 | 43 | 3396 | 101 Collectors Records | 101collectorsrecords.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
-| 3390 | 43 | 3397 | Digvinyl | digvinyl.co.uk |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
+| 3390 |  | 3397 | Digvinyl | digvinyl.co.uk |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
 | 3391 | 43 | 3398 | Rockabuyrecords | rockabuyrecords.co.uk | shopify | SCRAPER_BUILT_TESTED | 7 | 2/2 geldig | private QA en marktgate beoordelen |
 | 3392 | 43 | 3399 | Sound Knowledge | sound-knowledge.co.uk | shopify | SCRAPER_BUILT_TESTED | 1 | 0/1 geldig | private QA en marktgate beoordelen |
 | 3393 | 43 | 3400 | lastnightfromglasgow | shop.lastnightfromglasgow.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3394 | 43 | 3401 | Steamboat | steamboat.ie | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3395 | 43 | 3402 | levitation | levitation.fm | shopify | SCRAPER_BUILT_TESTED | 12 | 2/2 geldig | private QA en marktgate beoordelen |
 | 3396 | 43 | 3403 | Tropicall Records | tropicallrecords.be | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3397 | 43 | 3404 | Tropicall Records | tropicall-records.common-ground.io |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3397 |  | 3404 | Tropicall Records | tropicall-records.common-ground.io |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3398 | 43 | 3405 | serendeepity | serendeepity.net | woocommerce | SCRAPER_BUILT_TESTED | 16 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3399 | 43 | 3406 | P&C Music | pandcmusic.co.uk | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 3400 | 43 | 3407 | Bending Sound | bendingsound.co.uk | shopify | SCRAPER_BUILT_TESTED | 12 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3401 | 43 | 3408 | Smugglers Record Shop | shop.smugglersrecords.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
-| 3402 | 43 | 3409 | vinylstorejr | vinylstorejr.co.uk |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
+| 3402 |  | 3409 | vinylstorejr | vinylstorejr.co.uk |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
 | 3403 | 43 | 3410 | Redhouserecords | redhouserecords.co.uk | shopify | SCRAPER_BUILT_TESTED | 19 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3404 | 43 | 3411 | Boilerroomrecords | boilerroomrecords.co.uk | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3405 | 43 | 3412 | Mintandsealed | mintandsealed.com | shopify | SCRAPER_BUILT_TESTED | 13 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3406 | 43 | 3413 | vinylguru | vinylguru.co.uk | shopify | SCRAPER_BUILT_TESTED | 17 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3407 | 43 | 3414 | Capsulerecords | capsulerecords.co.uk | shopify | SCRAPER_BUILT_TESTED | 3 | 2/2 geldig | private QA en marktgate beoordelen |
 | 3408 | 43 | 3415 | Recordvault | recordvault.co.uk | shopify | SCRAPER_BUILT_TESTED | 2 | 0/2 geldig | private QA en marktgate beoordelen |
-| 3409 | 43 | 3416 | turntablelab | turntablelab.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
+| 3409 |  | 3416 | turntablelab | turntablelab.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
 | 3410 | 43 | 3417 | Vinyl Hunter | vinyl-hunter.co.uk | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3411 | 43 | 3418 | Vinyl Hunter | vinyl-hunter.common-ground.io |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
-| 3412 | 43 | 3419 | therecordcorner | therecordcorner.co.uk |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3411 |  | 3418 | Vinyl Hunter | vinyl-hunter.common-ground.io |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3412 |  | 3419 | therecordcorner | therecordcorner.co.uk |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3413 | 43 | 3420 | Recordrevivals | recordrevivals.co.uk | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3414 | 43 | 3421 | Dead Air Records | deadairvinyl.co.uk | shopify | SCRAPER_BUILT_TESTED | 3 | 1/2 geldig | private QA en marktgate beoordelen |
 | 3415 | 43 | 3422 | Dream Street Records | dreamstreetrecords.co.uk | shopify | SCRAPER_BUILT_TESTED | 7 | 0/2 geldig | private QA en marktgate beoordelen |
@@ -3452,20 +3452,20 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3419 | 43 | 3426 | Innersleeve | innersleeve.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3420 | 43 | 3427 | Drownedworldrecords | drownedworldrecords.com | shopify | SCRAPER_BUILT_TESTED | 19 | 2/2 geldig | private QA en marktgate beoordelen |
 | 3421 | 43 | 3428 | therecordstoreashford | therecordstoreashford.co.uk | shopify | SCRAPER_BUILT_TESTED | 19 | 1/2 geldig | private QA en marktgate beoordelen |
-| 3422 | 43 | 3429 | Flo Records | florecords.com.au |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 3423 | 43 | 3430 | Crosstalk Records | crosstalk-records.common-ground.io |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3422 |  | 3429 | Flo Records | florecords.com.au |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3423 |  | 3430 | Crosstalk Records | crosstalk-records.common-ground.io |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3424 | 43 | 3431 | Encorerecords | encorerecords.ca | shopify | SCRAPER_BUILT_TESTED | 14 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3425 | 43 | 3432 | Sonicboommusic | sonicboommusic.com | shopify | SCRAPER_BUILT_TESTED | 18 | 2/2 geldig | private QA en marktgate beoordelen |
 | 3426 | 43 | 3433 | Dancing Vinyl | dancingvinyl.com | shopify | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3427 | 43 | 3434 | Fountain Records | fountainrecords.co.uk | shopify | SCRAPER_BUILT_TESTED | 14 | 0/2 geldig | private QA en marktgate beoordelen |
-| 3428 | 43 | 3435 | Badseedsrecordshop | badseedsrecordshop.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
+| 3428 |  | 3435 | Badseedsrecordshop | badseedsrecordshop.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
 | 3429 | 43 | 3436 | millpondrb | millpondrb.ca | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 3430 | 43 | 3437 | Planète Claire | planeteclaire.ca |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 3431 | 43 | 3438 | Rickroll Records | rickrollrecords.ca |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3430 |  | 3437 | Planète Claire | planeteclaire.ca |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3431 |  | 3438 | Rickroll Records | rickrollrecords.ca |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3432 | 43 | 3439 | Fivebuckbin | fivebuckbin.com | shopify | SCRAPER_BUILT_TESTED | 20 | 2/2 geldig | private QA en marktgate beoordelen |
 | 3433 | 43 | 3440 | AudioStop Disquaire | audiostopdisquaire.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3434 | 43 | 3441 | First Press | firstpressvinyl.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3435 | 43 | 3442 | Riviera Records | riviera-records.common-ground.io |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3435 |  | 3442 | Riviera Records | riviera-records.common-ground.io |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3436 | 43 | 3443 | Riviera Records | rivierarecords.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3437 | 43 | 3444 | The Record Album | therecordalbum.com | woocommerce | SCRAPER_BUILT_TESTED | 18 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3438 | 43 | 3445 | Rook Records | rookrecords.co.uk | shopify | SCRAPER_BUILT_TESTED | 7 | 0/2 geldig | private QA en marktgate beoordelen |
