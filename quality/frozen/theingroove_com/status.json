@@ -1,0 +1,125 @@
+{
+  "fingerprint": "499f63ff891061e8a5c720df6697e4dd09d496b52a75c3508a9cecc8a7fb7cb8",
+  "domain": "theingroove.com",
+  "batch": 58,
+  "repair_attempts": 3,
+  "repair_modes": [
+    "ean"
+  ],
+  "admitted": true,
+  "status": "FROZEN",
+  "run_id": "48572257286",
+  "updated_at": "2026-12-10T14:48:29.326457+00:00",
+  "evidence": {
+    "domain": "theingroove.com",
+    "route": "https://theingroove.com/collections/all/products.json?limit=20&page=1",
+    "observed_at": "2026-12-10T14:48:29.326339+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 8,
+      "status": "APPROVED",
+      "reason": null,
+      "run_id": "40164542697"
+    },
+    {
+      "batch": 56,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "48047276756"
+    },
+    {
+      "batch": 57,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "48296118333"
+    },
+    {
+      "batch": 58,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "48572257286"
+    }
+  ],
+  "admission_evidence": {
+    "domain": "theingroove.com",
+    "route": "https://theingroove.com/products.json?limit=20&page=1",
+    "observed_at": "2026-10-25T05:10:55.005832+00:00",
+    "requests": [
+      {
+        "url": "https://theingroove.com/products.json?limit=20&page=1",
+        "sha256": "1516f34af37459de9322cd562eb7bc91c8b666cd6152f0d57811449394918dd4"
+      },
+      {
+        "url": "https://theingroove.com/products/pre-order-james-newton-howard-the-hunger-games-sunrise-on-the-reaping-the-score-lp?variant=48464782295246",
+        "sha256": "5b0b256d4c9f50190d5cf7d77b515534975775a8ddb11d15be8a136d8629984f"
+      },
+      {
+        "url": "https://theingroove.com/products/sister-nancy-one-two-lp?variant=48464956522702",
+        "sha256": "149284f4f3605be2fc4c6d821c75aa61fb4e2499652f92b20597191df72ca084"
+      },
+      {
+        "url": "https://theingroove.com/products/phoenix-alpha-zulu-lp?variant=48464955801806",
+        "sha256": "dd5ae166c2fb48b2febd70bcdca3c2fbfcaa82ef10028a85eb925d17cc8786ee"
+      }
+    ],
+    "listing_records": 20,
+    "detail_checked": 3,
+    "valid_eans": 3,
+    "details": [
+      {
+        "url": "https://theingroove.com/products/pre-order-james-newton-howard-the-hunger-games-sunrise-on-the-reaping-the-score-lp?variant=48464782295246",
+        "price": "45.99",
+        "currency": "USD",
+        "ean": "00881061666585",
+        "condition": "new"
+      },
+      {
+        "url": "https://theingroove.com/products/sister-nancy-one-two-lp?variant=48464956522702",
+        "price": "27.99",
+        "currency": "USD",
+        "ean": "00673405227213",
+        "condition": "new"
+      },
+      {
+        "url": "https://theingroove.com/products/phoenix-alpha-zulu-lp?variant=48464955801806",
+        "price": "24.99",
+        "currency": "USD",
+        "ean": "00810599023942",
+        "condition": "new"
+      }
+    ],
+    "database_write": false,
+    "price_quality": {
+      "status": "pass",
+      "flags": [],
+      "records_checked": 20,
+      "unique_prices": 12,
+      "shipping_hits": 0,
+      "currencies": [
+        "USD"
+      ]
+    },
+    "status": "APPROVED"
+  }
+}
