@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-22T05:17:08.754558+00:00",
   "domain": "paul-rose.com",
-  "last_run_id": "48353999678",
-  "observed_at": "2026-12-09T16:54:59.705460+00:00",
+  "last_run_id": "48614741525",
+  "observed_at": "2026-12-10T18:23:54.498523+00:00",
   "records": 5,
   "ean_records": 1,
   "reason": null,
-  "updated_at": "2026-12-09T16:55:05+00:00"
+  "updated_at": "2026-12-10T18:24:04+00:00"
 }
