@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-11-08T06:37:18.429052+00:00",
   "domain": "queenbvinylcafe.com",
-  "last_run_id": "48353999678",
-  "observed_at": "2026-12-09T16:55:11.739235+00:00",
-  "records": 13,
-  "ean_records": 13,
+  "last_run_id": "48614741525",
+  "observed_at": "2026-12-10T18:24:00.869847+00:00",
+  "records": 15,
+  "ean_records": 15,
   "reason": null,
-  "updated_at": "2026-12-09T16:55:25+00:00"
+  "updated_at": "2026-12-10T18:24:16+00:00"
 }
