@@ -5289,7 +5289,7 @@ Prijs en valuta zijn vergeleken met dezelfde productvariant; EANs zijn checksumg
 | getresurrected.com | 3 | APPROVED | 0 | 14 | 3/3 | ACTIVE | ACTIVE | run 39373494403 |
 | glitterrecords.com.au | 51 | FROZEN | 3 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
 | goingundergroundrecords.com | 23 | FROZEN | 3 | 6 | 0/0 | NOT_RUN | NOT_RUN | detail_price_currency_not_proven_or_mismatch |
-| goldendiscs.ie | 41 | APPROVED | 0 | 12 | 3/3 | ACTIVE | ACTIVE | run 44997810130 |
+| goldendiscs.ie | 41 | APPROVED | 0 | 12 | 3/3 | ACTIVE | ACTIVE (run 48614741525) | run 44997810130 |
 | goldminerecords.com.au | 51 | FROZEN | 3 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
 | goldsoundz.it | 41 | APPROVED | 0 | 9 | 3/3 | ACTIVE | ACTIVE | run 44997810130 |
 | goner-records.com | 23 | FROZEN | 3 | 4 | 0/0 | NOT_RUN | NOT_RUN | detail_price_currency_not_proven_or_mismatch |
