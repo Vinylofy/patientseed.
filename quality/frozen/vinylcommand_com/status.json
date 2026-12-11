@@ -1,0 +1,62 @@
+{
+  "fingerprint": "7aa92201d9129e35d3f09e5c493f4ea609b87adca6644a9441e0a1f530705837",
+  "domain": "vinylcommand.com",
+  "batch": 59,
+  "repair_attempts": 3,
+  "repair_modes": [],
+  "admitted": false,
+  "status": "FROZEN",
+  "run_id": "48816144651",
+  "updated_at": "2026-12-11T15:40:16.696898+00:00",
+  "evidence": {
+    "domain": "vinylcommand.com",
+    "route": "https://vinylcommand.com/products.json?limit=20&page=1",
+    "observed_at": "2026-12-11T15:40:16.696861+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 14,
+      "status": "REVIEW",
+      "reason": "shipping_term_in_product_identity",
+      "run_id": "40272946607"
+    },
+    {
+      "batch": 37,
+      "status": "REVIEW",
+      "reason": "detail_price_currency_not_proven_or_mismatch",
+      "run_id": "44262271076"
+    },
+    {
+      "batch": 38,
+      "status": "REVIEW",
+      "reason": "detail_price_currency_not_proven_or_mismatch",
+      "run_id": "44482526349"
+    },
+    {
+      "batch": 59,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "48816144651"
+    }
+  ]
+}
