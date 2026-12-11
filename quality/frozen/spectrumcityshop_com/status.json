@@ -1,0 +1,62 @@
+{
+  "fingerprint": "fd6d4cfaa2e8f6e8a85c2b4aba57b38d0f1edeb81c168385d33df0e44be2818b",
+  "domain": "spectrumcityshop.com",
+  "batch": 59,
+  "repair_attempts": 3,
+  "repair_modes": [],
+  "admitted": false,
+  "status": "FROZEN",
+  "run_id": "48816144651",
+  "updated_at": "2026-12-11T15:40:14.168342+00:00",
+  "evidence": {
+    "domain": "spectrumcityshop.com",
+    "route": "https://spectrumcityshop.com/collections/all/products.json?limit=20&page=1",
+    "observed_at": "2026-12-11T15:40:14.168293+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 44,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "45521251092"
+    },
+    {
+      "batch": 57,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "48296118333"
+    },
+    {
+      "batch": 58,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "48572257286"
+    },
+    {
+      "batch": 59,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "48816144651"
+    }
+  ]
+}
