@@ -2190,16 +2190,16 @@ Maximale beoordelingspogingen: 3
 | audiostopdisquaire.com | 3440 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | firstpressvinyl.com | 3441 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | riviera-records.common-ground.io | 3442 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
-| rivierarecords.de | 3443 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| rivierarecords.de | 3443 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | therecordalbum.com | 3444 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['therecordalbum_com.py', 'therecordalbum_com.json'] |
 | rookrecords.co.uk | 3445 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['rookrecords_co_uk.py', 'rookrecords_co_uk.json'] |
 | resa.archi-pop.com | 3446 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | sounds-grounds.co.uk | 3447 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['sounds_grounds_co_uk.py', 'sounds_grounds_co_uk.json'] |
 | worldofechomusic.com | 3448 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['worldofechomusic_com.py', 'worldofechomusic_com.json'] |
 | deadcloud.co | 3449 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| discosborabora.com | 3450 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| discosborabora.com | 3450 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | goodrecordstogo.com | 3451 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['goodrecordstogo_com.py', 'goodrecordstogo_com.json'] |
-| mtavinylshop.fr | 3452 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| mtavinylshop.fr | 3452 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | lemangedisquegrenoble.com | 3453 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | plugdrecords.com | 3454 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['plugdrecords_com.py', 'plugdrecords_com.json'] |
 | lediscopathe.com | 3455 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -2209,13 +2209,13 @@ Maximale beoordelingspogingen: 3
 | relevantrecordcafe.co.uk | 3459 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['relevantrecordcafe_co_uk.py', 'relevantrecordcafe_co_uk.json'] |
 | leftfordeadshop.co.uk | 3460 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['leftfordeadshop_co_uk.py', 'leftfordeadshop_co_uk.json'] |
 | recordculture.com | 3461 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| waxheadrecords.co.uk | 3462 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| jewelsofthoughtrecordings.com | 3463 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| waxheadrecords.co.uk | 3462 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| jewelsofthoughtrecordings.com | 3463 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | heathenchemistryrecords.co.uk | 3464 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | chameleon.scot | 3465 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | kulturalrecords.com | 3466 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| caprarecords.com | 3467 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| coreofthepoodle.co.uk | 3468 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| caprarecords.com | 3467 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| coreofthepoodle.co.uk | 3468 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | shop.subpop.com | 3469 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['shop_subpop_com.py', 'shop_subpop_com.json'] |
 | soundrecords.im | 3470 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['soundrecords_im.py', 'soundrecords_im.json'] |
 | vinyl.com | 3471 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['vinyl_com.py', 'vinyl_com.json'] |
@@ -2224,29 +2224,29 @@ Maximale beoordelingspogingen: 3
 | revolutionrecords.uk | 3474 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['revolutionrecords_uk.py', 'revolutionrecords_uk.json'] |
 | mixeduprecords.com | 3475 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | galette-records.com | 3476 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| daisyrecords.com.au | 3477 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| daisyrecords.com.au | 3477 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
 | discossupersonicsantander.com | 3478 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['discossupersonicsantander_com.py', 'discossupersonicsantander_com.json'] |
-| peckhamsoul.co.uk | 3479 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| peckhamsoul.co.uk | 3479 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | pandvrecords.co.uk | 3480 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | dashthehengestore.com | 3481 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['dashthehengestore_com.py', 'dashthehengestore_com.json'] |
-| ouioui-records.com | 3482 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| ouioui-records.com | 3482 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | lacuevamusical.com.ar | 3483 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| zivals.com.ar | 3484 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| zivals.com.ar | 3484 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | dutchvinyl.com.au | 3485 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['dutchvinyl_com_au.py', 'dutchvinyl_com_au.json'] |
 | rerun.com.au | 3486 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | rocktherapyrecords.com.au | 3487 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | titlemusicfilmbooks.com | 3488 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['titlemusicfilmbooks_com.py', 'titlemusicfilmbooks_com.json'] |
 | hathillrecords.com.au | 3489 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['hathillrecords_com_au.py', 'hathillrecords_com_au.json'] |
-| bondirecords.com | 3490 | 1 | SOURCE_BLOCKED | — | — | — | — | Response size limit |
+| bondirecords.com | 3490 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Response size limit |
 | butterbeatsrecordstore.com | 3491 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['butterbeatsrecordstore_com.py', 'butterbeatsrecordstore_com.json'] |
 | djcity.com.au | 3492 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | glitterrecords.com.au | 3493 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['glitterrecords_com_au.py', 'glitterrecords_com_au.json'] |
 | guitarcentre.net.au | 3494 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | stashrecords.com.au | 3495 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['stashrecords_com_au.py', 'stashrecords_com_au.json'] |
-| winnlane.com.au | 3496 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| winnlane.com.au | 3496 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | rockinghorse.net | 3497 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['rockinghorse_net.py', 'rockinghorse_net.json'] |
 | beatniksrecords.com.au | 3498 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['beatniksrecords_com_au.py', 'beatniksrecords_com_au.json'] |
-| rockaway.com.au | 3499 | 1 | SOURCE_BLOCKED | — | — | — | — | Response size limit |
+| rockaway.com.au | 3499 | 2 | SCRAPER_BUILT_TESTED | source-recovery | — | — | — | ['rockaway_com_au.py', 'rockaway_com_au.json'] |
 | abicus.com.au | 3500 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['abicus_com_au.py', 'abicus_com_au.json'] |
 | urbanworld.com.au | 3501 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['urbanworld_com_au.py', 'urbanworld_com_au.json'] |
 | rhubarbrecords.com | 3502 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['rhubarbrecords_com.py', 'rhubarbrecords_com.json'] |
@@ -2270,20 +2270,20 @@ Maximale beoordelingspogingen: 3
 | skydiverrecords.com | 3520 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | sound-merch.com.au | 3521 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['sound_merch_com_au.py', 'sound_merch_com_au.json'] |
 | strangeworldrecords.com.au | 3522 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['strangeworldrecords_com_au.py', 'strangeworldrecords_com_au.json'] |
-| thornburyrecords.com | 3523 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_401 |
+| thornburyrecords.com | 3523 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | wahwahrecords.com.au | 3524 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['wahwahrecords_com_au.py', 'wahwahrecords_com_au.json'] |
 | waxmuseumrecords.com | 3525 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['waxmuseumrecords_com.py', 'waxmuseumrecords_com.json'] |
 | recordparadise.com.au | 3526 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | vinylspace.com | 3527 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| shakeitupmusic.com.au | 3528 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| shakeitupmusic.com.au | 3528 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | famousrockshop.com.au | 3529 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['famousrockshop_com_au.py', 'famousrockshop_com_au.json'] |
-| musoscorner.com.au | 3530 | 1 | SOURCE_BLOCKED | — | — | — | — | Response size limit |
+| musoscorner.com.au | 3530 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Response size limit |
 | repressedrecords.com | 3531 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['repressedrecords_com.py', 'repressedrecords_com.json'] |
 | landspeed.com.au | 3532 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['landspeed_com_au.py', 'landspeed_com_au.json'] |
 | shop.reloveoxley.com | 3533 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | sounddevices.com.au | 3534 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | rarerecords.com.au | 3535 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['rarerecords_com_au.py', 'rarerecords_com_au.json'] |
-| grevillerecords.com.au | 3536 | 1 | SOURCE_BLOCKED | — | — | — | — | Response size limit |
+| grevillerecords.com.au | 3536 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Response size limit |
 | hideousrecords.com.au | 3537 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['hideousrecords_com_au.py', 'hideousrecords_com_au.json'] |
 | deserthighways.com | 3538 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['deserthighways_com.py', 'deserthighways_com.json'] |
 | stothersmusic.com.au | 3539 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
@@ -2304,10 +2304,10 @@ Maximale beoordelingspogingen: 3
 | airraidentertainment.com.au | 3554 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | alleytunes.com | 3555 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | beatdisc.com.au | 3556 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| bndmusicfactory.com | 3557 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_429 |
-| captainstomp.com | 3558 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_526 |
+| bndmusicfactory.com | 3557 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
+| captainstomp.com | 3558 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_526 |
 | clarityrecords.net | 3559 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| crosstalkrecords.com | 3560 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| crosstalkrecords.com | 3560 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | daylesfordrecords.com | 3561 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | eggrecords.com | 3562 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | feministavinyl.org.au | 3563 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -2322,9 +2322,9 @@ Maximale beoordelingspogingen: 3
 | badhabitrecords.com.au | 3572 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | baropen.com.au | 3573 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | bluenotecollege.com | 3574 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| brushturkeybooks.com.au | 3575 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| brushturkeybooks.com.au | 3575 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | diabolikbooks.com.au | 3576 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| foolonthehillrecords.com.au | 3577 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| foolonthehillrecords.com.au | 3577 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | footscrayrecords.com.au | 3578 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | frankswildyears.com | 3579 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | giftsforthegeek.com.au | 3580 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -2336,11 +2336,11 @@ Maximale beoordelingspogingen: 3
 | mills.com.au | 3586 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | musicbizarre.com.au | 3587 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | mydeadgrandpa.com.au | 3588 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| naturestrip.com | 3589 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_429 |
+| naturestrip.com | 3589 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_429 |
 | northsiderecords.com.au | 3590 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| peterecords.com.au | 3591 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| peterecords.com.au | 3591 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
 | picturesearchvideo.wordpress.com | 3592 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| popcultcha.com.au | 3593 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| popcultcha.com.au | 3593 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | radicalrecords.com.au | 3594 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
 | shop.readerscompanion.com.au | 3595 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
 | readings.com.au | 3596 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
