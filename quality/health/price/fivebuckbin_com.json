@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-11-21T07:39:16.813578+00:00",
   "domain": "fivebuckbin.com",
-  "last_run_id": "48328563525",
-  "observed_at": "2026-12-09T14:50:58.210112+00:00",
+  "last_run_id": "48843990661",
+  "observed_at": "2026-12-11T18:10:01.384628+00:00",
   "records": 20,
   "ean_records": 0,
   "reason": null,
-  "updated_at": "2026-12-09T14:50:58+00:00"
+  "updated_at": "2026-12-11T18:10:02+00:00"
 }
