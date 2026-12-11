@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-28T06:12:35.515439+00:00",
   "domain": "yourvinylshop.com",
-  "last_run_id": "48328563525",
-  "observed_at": "2026-12-09T14:54:37.929461+00:00",
+  "last_run_id": "48843990661",
+  "observed_at": "2026-12-11T18:13:21.957625+00:00",
   "records": 2,
   "ean_records": 0,
   "reason": null,
-  "updated_at": "2026-12-09T14:54:40+00:00"
+  "updated_at": "2026-12-11T18:13:23+00:00"
 }
