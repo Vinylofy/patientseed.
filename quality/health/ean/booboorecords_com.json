@@ -6,10 +6,10 @@
   "last_good_run_id": "39155794450",
   "last_evidence": "bounded_quality_gate",
   "domain": "booboorecords.com",
-  "last_run_id": "48614741525",
-  "observed_at": "2026-12-10T18:19:40.484196+00:00",
-  "records": 20,
-  "ean_records": 19,
+  "last_run_id": "48860625860",
+  "observed_at": "2026-12-11T19:40:28.548645+00:00",
+  "records": 15,
+  "ean_records": 14,
   "reason": null,
-  "updated_at": "2026-12-10T18:20:01+00:00"
+  "updated_at": "2026-12-11T19:40:44+00:00"
 }
