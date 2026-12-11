@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-20T05:11:27.153847+00:00",
   "domain": "getresurrected.com",
-  "last_run_id": "48614741525",
-  "observed_at": "2026-12-10T18:22:06.931993+00:00",
+  "last_run_id": "48860625860",
+  "observed_at": "2026-12-11T19:43:28.155231+00:00",
   "records": 14,
   "ean_records": 14,
   "reason": null,
-  "updated_at": "2026-12-10T18:22:21+00:00"
+  "updated_at": "2026-12-11T19:43:45+00:00"
 }
