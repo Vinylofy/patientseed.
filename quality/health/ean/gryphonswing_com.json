@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-26T05:12:18.298884+00:00",
   "domain": "gryphonswing.com",
-  "last_run_id": "48614741525",
-  "observed_at": "2026-12-10T18:22:34.647872+00:00",
-  "records": 10,
-  "ean_records": 10,
+  "last_run_id": "48860625860",
+  "observed_at": "2026-12-11T19:43:44.777948+00:00",
+  "records": 9,
+  "ean_records": 9,
   "reason": null,
-  "updated_at": "2026-12-10T18:22:45+00:00"
+  "updated_at": "2026-12-11T19:43:54+00:00"
 }
