@@ -2341,31 +2341,31 @@ Maximale beoordelingspogingen: 3
 | peterecords.com.au | 3591 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
 | picturesearchvideo.wordpress.com | 3592 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | popcultcha.com.au | 3593 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
-| radicalrecords.com.au | 3594 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| shop.readerscompanion.com.au | 3595 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
-| readings.com.au | 3596 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| radicalrecords.com.au | 3594 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| shop.readerscompanion.com.au | 3595 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
+| readings.com.au | 3596 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | recordstore.au | 3597 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | replayrecords.com.au | 3598 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | rockaperecords.com | 3599 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | rpmrecords.com.au | 3600 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | saucerecords.com | 3601 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | songland.com.au | 3602 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| sonicsherpa.com.au | 3603 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| sonicsherpa.com.au | 3603 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | tablerecords.com.au | 3604 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| tsbookshop.com.au | 3605 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| tsbookshop.com.au | 3605 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
 | twelveinches.com.au | 3606 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | thevelvetfog.com.au | 3607 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | halfbackbooksdeewhy.square.site | 3608 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| paperbarks.com.au | 3609 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_429 |
+| paperbarks.com.au | 3609 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_429 |
 | inandout-distribution.com | 3610 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | haagston.at | 3611 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | happy-records.com | 3612 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | musikversorgung.at | 3613 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| rave-up.at | 3614 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| rave-up.at | 3614 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | recordbag.at | 3615 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | laden.siluh.com | 3616 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['laden_siluh_com.py', 'laden_siluh_com.json'] |
 | buddyrecords.at | 3617 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| lindisschallplatten.at | 3618 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| lindisschallplatten.at | 3618 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | moses-records.at | 3619 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | on-and-on.at | 3620 | 1 | SOURCE_BLOCKED | — | — | — | — | Response size limit |
 | schallplatten-ankauf-wien.com | 3621 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |

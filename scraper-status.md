@@ -8,9 +8,9 @@ Een bronproef is geen volledig gebouwde scraper. EAN-cijfers zijn alleen kleine 
 
 - ADAPTER_TESTED: 382
 - DETAIL_GATE_BLOCKED: 104
-- ROUTE_REVIEW: 1999
+- ROUTE_REVIEW: 2002
 - SCRAPER_BUILT_TESTED: 532
-- SOURCE_BLOCKED: 824
+- SOURCE_BLOCKED: 821
 - SOURCE_REVIEW: 1261
 
 ## Brongroepen
@@ -3432,7 +3432,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3399 | 43 | 3406 | P&C Music | pandcmusic.co.uk | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 3400 | 43 | 3407 | Bending Sound | bendingsound.co.uk | shopify | SCRAPER_BUILT_TESTED | 12 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3401 | 43 | 3408 | Smugglers Record Shop | shop.smugglersrecords.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
-| 3402 |  | 3409 | vinylstorejr | vinylstorejr.co.uk |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: TimeoutError |
+| 3402 |  | 3409 | vinylstorejr | vinylstorejr.co.uk |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
 | 3403 | 43 | 3410 | Redhouserecords | redhouserecords.co.uk | shopify | SCRAPER_BUILT_TESTED | 19 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3404 | 43 | 3411 | Boilerroomrecords | boilerroomrecords.co.uk | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3405 | 43 | 3412 | Mintandsealed | mintandsealed.com | shopify | SCRAPER_BUILT_TESTED | 13 | 0/2 geldig | private QA en marktgate beoordelen |
@@ -3442,7 +3442,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3409 |  | 3416 | turntablelab | turntablelab.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
 | 3410 | 43 | 3417 | Vinyl Hunter | vinyl-hunter.co.uk | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3411 |  | 3418 | Vinyl Hunter | vinyl-hunter.common-ground.io |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
-| 3412 |  | 3419 | therecordcorner | therecordcorner.co.uk |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3412 |  | 3419 | therecordcorner | therecordcorner.co.uk |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 3413 | 43 | 3420 | Recordrevivals | recordrevivals.co.uk | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3414 | 43 | 3421 | Dead Air Records | deadairvinyl.co.uk | shopify | SCRAPER_BUILT_TESTED | 3 | 1/2 geldig | private QA en marktgate beoordelen |
 | 3415 | 43 | 3422 | Dream Street Records | dreamstreetrecords.co.uk | shopify | SCRAPER_BUILT_TESTED | 7 | 0/2 geldig | private QA en marktgate beoordelen |
@@ -3473,7 +3473,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3440 | 43 | 3447 | Sounds + Grounds | sounds-grounds.co.uk | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3441 | 43 | 3448 | World of Echo | worldofechomusic.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3442 | 43 | 3449 | Dead Cloud | deadcloud.co | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 3443 |  | 3450 | discosborabora | discosborabora.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 3443 |  | 3450 | discosborabora | discosborabora.com | woocommerce | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 3444 | 43 | 3451 | Goodrecordstogo | goodrecordstogo.com | shopify | SCRAPER_BUILT_TESTED | 19 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3445 |  | 3452 | MTA Vinyl Shop | mtavinylshop.fr |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3446 | 43 | 3453 | Le Mange Disque | lemangedisquegrenoble.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -3546,7 +3546,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3513 | 44 | 3520 | Skydiver Records | skydiverrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3514 | 44 | 3521 | Soundmerch | sound-merch.com.au | shopify | SCRAPER_BUILT_TESTED | 16 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3515 | 44 | 3522 | Strangeworld Records | strangeworldrecords.com.au | shopify | SCRAPER_BUILT_TESTED | 13 | 0/2 geldig | private QA en marktgate beoordelen |
-| 3516 |  | 3523 | Thornbury Records | thornburyrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3516 |  | 3523 | Thornbury Records | thornburyrecords.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_401 |
 | 3517 | 44 | 3524 | Wah Wah Records | wahwahrecords.com.au | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3518 | 44 | 3525 | Wax Museum Records | waxmuseumrecords.com | shopify | SCRAPER_BUILT_TESTED | 2 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3519 | 44 | 3526 | Record Paradise | recordparadise.com.au | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -3598,9 +3598,9 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3565 | 45 | 3572 | Bad Habit Records | badhabitrecords.com.au | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3566 | 45 | 3573 | Bar Open Records | baropen.com.au | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3567 | 45 | 3574 | Blue Note College of Music | bluenotecollege.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3568 |  | 3575 | Brush Turkey Books | brushturkeybooks.com.au |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 3568 |  | 3575 | Brush Turkey Books | brushturkeybooks.com.au | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3569 | 45 | 3576 | Diabolik Books & Records | diabolikbooks.com.au | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3570 |  | 3577 | Fool on the Hill Records | foolonthehillrecords.com.au |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3570 |  | 3577 | Fool on the Hill Records | foolonthehillrecords.com.au |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 3571 | 45 | 3578 | Footscray Records \|\| we buy, sell and trade vinyl records, tapes and cds in Melbourne, Australia | footscrayrecords.com.au | bigcommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3572 | 45 | 3579 | Franks Wild Years | frankswildyears.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3573 | 45 | 3580 | Gifts for the Geek | giftsforthegeek.com.au | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -3617,31 +3617,31 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3584 |  | 3591 | peterecords.com.au | peterecords.com.au | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3585 | 45 | 3592 | Picture Search | picturesearchvideo.wordpress.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3586 |  | 3593 | Popcultcha Records | popcultcha.com.au |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
-| 3587 | 45 | 3594 | Radical Records | radicalrecords.com.au |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 3588 | 45 | 3595 | Readers Companion | shop.readerscompanion.com.au |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
-| 3589 | 45 | 3596 | Readings Hawthorn | readings.com.au |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 3587 |  | 3594 | Radical Records | radicalrecords.com.au |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3588 |  | 3595 | Readers Companion | shop.readerscompanion.com.au | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
+| 3589 |  | 3596 | Readings Hawthorn | readings.com.au |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 3590 | 45 | 3597 | Record Store, Sydney: we buy, sell & trade, new & used vinyl records. 02 9380 8223 | recordstore.au | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3591 | 45 | 3598 | Replay Records | replayrecords.com.au | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3592 | 45 | 3599 | Rock Ape Records | rockaperecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3593 | 45 | 3600 | RPM | rpmrecords.com.au | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3594 | 45 | 3601 | Sauce Records | saucerecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3595 | 45 | 3602 | Songland Records | songland.com.au | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3596 | 45 | 3603 | sonicsherpa.com.au | sonicsherpa.com.au |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 3596 |  | 3603 | sonicsherpa.com.au | sonicsherpa.com.au |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 3597 | 45 | 3604 | Table Records | tablerecords.com.au | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3598 | 45 | 3605 | Theosophical Society Bookshop | tsbookshop.com.au |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 3598 |  | 3605 | Theosophical Society Bookshop | tsbookshop.com.au | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3599 | 45 | 3606 | Twelve Inches and Single Records | twelveinches.com.au | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 3600 | 45 | 3607 | The Velvet Fog | thevelvetfog.com.au | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3601 | 45 | 3608 | Verse | halfbackbooksdeewhy.square.site | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3602 | 45 | 3609 | Woof Dog Records | paperbarks.com.au | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_429 |
+| 3602 |  | 3609 | Woof Dog Records | paperbarks.com.au | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_429 |
 | 3603 | 45 | 3610 | inandout records | inandout-distribution.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3604 | 45 | 3611 | Haagston Brassego Musikinstrumente | haagston.at | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 3605 | 45 | 3612 | Happy Records | happy-records.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3606 | 45 | 3613 | Musikversorgung Steiner | musikversorgung.at | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 3607 | 45 | 3614 | Rave Up Records | rave-up.at |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3607 |  | 3614 | Rave Up Records | rave-up.at |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3608 | 45 | 3615 | Recordbag | recordbag.at | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3609 | 45 | 3616 | Siluh Laden | laden.siluh.com | shopify | SCRAPER_BUILT_TESTED | 16 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3610 | 45 | 3617 | Buddy Records | buddyrecords.at | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3611 | 45 | 3618 | Lindi’s Schallplattenladen | lindisschallplatten.at |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3611 |  | 3618 | Lindi’s Schallplattenladen | lindisschallplatten.at |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3612 | 45 | 3619 | Moses Records | moses-records.at | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3613 | 45 | 3620 | ON & ON Vinyl Wohnen | on-and-on.at |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
 | 3614 | 45 | 3621 | Teuchtler Schallplattenhandel u. Antiquariat | schallplatten-ankauf-wien.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
