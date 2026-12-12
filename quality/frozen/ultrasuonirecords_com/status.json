@@ -1,0 +1,62 @@
+{
+  "fingerprint": "935e1828b6008c2995ef595dd177328ab72563e44277c28087fe2ee98ee251c5",
+  "domain": "ultrasuonirecords.com",
+  "batch": 60,
+  "repair_attempts": 3,
+  "repair_modes": [],
+  "admitted": false,
+  "status": "FROZEN",
+  "run_id": "48988869376",
+  "updated_at": "2026-12-12T15:01:49.966996+00:00",
+  "evidence": {
+    "domain": "ultrasuonirecords.com",
+    "route": "https://ultrasuonirecords.com/wp-json/wc/store/v1/products?per_page=20&page=1",
+    "observed_at": "2026-12-12T15:01:49.966953+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 45,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "45731525847"
+    },
+    {
+      "batch": 58,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "48572257286"
+    },
+    {
+      "batch": 59,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "48816144651"
+    },
+    {
+      "batch": 60,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "48988869376"
+    }
+  ]
+}
