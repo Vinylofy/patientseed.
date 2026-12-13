@@ -1,0 +1,62 @@
+{
+  "fingerprint": "fb838a56801a63e94d19b1a349a18ef65005d603629c7288bc28e2e9007ba59c",
+  "domain": "vinylpeoplerecords.com",
+  "batch": 61,
+  "repair_attempts": 3,
+  "repair_modes": [],
+  "admitted": false,
+  "status": "FROZEN",
+  "run_id": "49117297527",
+  "updated_at": "2026-12-13T13:46:37.379855+00:00",
+  "evidence": {
+    "domain": "vinylpeoplerecords.com",
+    "route": "https://vinylpeoplerecords.com/collections/all/products.json?limit=20&page=1",
+    "observed_at": "2026-12-13T13:46:37.379815+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 15,
+      "status": "REVIEW",
+      "reason": "shipping_term_in_product_identity",
+      "run_id": "40455623960"
+    },
+    {
+      "batch": 38,
+      "status": "REVIEW",
+      "reason": "detail_ean_not_proven",
+      "run_id": "44482526349"
+    },
+    {
+      "batch": 60,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "48988869376"
+    },
+    {
+      "batch": 61,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "49117297527"
+    }
+  ]
+}
