@@ -1,0 +1,62 @@
+{
+  "fingerprint": "9dff22e96cd902e44ffb2937733bb9fea99f14be76f99ee1931e0eef5391cffb",
+  "domain": "vinyl.com",
+  "batch": 61,
+  "repair_attempts": 3,
+  "repair_modes": [],
+  "admitted": false,
+  "status": "FROZEN",
+  "run_id": "49117297527",
+  "updated_at": "2026-12-13T13:46:37.165677+00:00",
+  "evidence": {
+    "domain": "vinyl.com",
+    "route": "https://vinyl.com/products.json?limit=20&page=1",
+    "observed_at": "2026-12-13T13:46:37.165634+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 45,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "45731525847"
+    },
+    {
+      "batch": 59,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "48816144651"
+    },
+    {
+      "batch": 60,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "48988869376"
+    },
+    {
+      "batch": 61,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "49117297527"
+    }
+  ]
+}
