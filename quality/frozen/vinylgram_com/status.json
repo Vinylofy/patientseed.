@@ -1,0 +1,62 @@
+{
+  "fingerprint": "03579f88503d192b3f78c7a4995fd377de6e981f18242833c8e222522c9e815a",
+  "domain": "vinylgram.com",
+  "batch": 61,
+  "repair_attempts": 3,
+  "repair_modes": [],
+  "admitted": false,
+  "status": "FROZEN",
+  "run_id": "49117297527",
+  "updated_at": "2026-12-13T13:46:37.275531+00:00",
+  "evidence": {
+    "domain": "vinylgram.com",
+    "route": "https://vinylgram.com/collections/all/products.json?limit=20&page=1",
+    "observed_at": "2026-12-13T13:46:37.275489+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 15,
+      "status": "REVIEW",
+      "reason": "detail_price_currency_not_proven_or_mismatch",
+      "run_id": "40455623960"
+    },
+    {
+      "batch": 38,
+      "status": "REVIEW",
+      "reason": "detail_price_currency_not_proven_or_mismatch",
+      "run_id": "44482526349"
+    },
+    {
+      "batch": 60,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "48988869376"
+    },
+    {
+      "batch": 61,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "49117297527"
+    }
+  ]
+}
