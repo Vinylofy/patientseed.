@@ -147,7 +147,7 @@ Maximale beoordelingspogingen: 3
 | bayvinylrecords.com | 243 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | bbsrecordsnj.com | 244 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
 | beachsideretro.com | 248 | 3 | STALLED | route-expansion, detail-recheck | — | — | — | supported public catalog route not proven |
-| beatlabusa.com | 253 | 2 | SCRAPER_BUILT_TESTED | detail-recheck | — | — | — | ['beatlabusa_com.py', 'beatlabusa_com.json'] |
+| beatlabusa.com | 253 | 3 | STALLED | detail-recheck, route-expansion | — | — | — | alternate public catalog route not proven |
 | music.beatrelease.com | 254 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_404 |
 | beatsncats.com | 256 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | no detail page passed the bounded recheck |
 | philadelphiamusic.net | 257 | 2 | DETAIL_GATE_BLOCKED | route-expansion | — | — | — | alternate public catalog route not proven |
