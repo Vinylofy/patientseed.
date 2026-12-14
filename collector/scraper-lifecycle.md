@@ -2627,58 +2627,58 @@ Maximale beoordelingspogingen: 3
 | jetrecords.fr | 3877 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | oso-records.fr | 3878 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | librairieravy.fr | 3879 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| blindspot.fr | 3880 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| beastrecords.free.fr | 3881 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| lesmondesperdus.free.fr | 3882 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| forum-saint-etienne.com | 3883 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| blindspot.fr | 3880 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| beastrecords.free.fr | 3881 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| lesmondesperdus.free.fr | 3882 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| forum-saint-etienne.com | 3883 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | 33andco.com | 3884 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| disque-vinyle.fr | 3885 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| toulouse.viciouscircle.org | 3886 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| disque-vinyle.fr | 3885 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| toulouse.viciouscircle.org | 3886 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | therev.fr | 3887 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| librairiecheminant.com | 3888 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| stigmate.com | 3889 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| librairiecheminant.com | 3888 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| stigmate.com | 3889 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | adipocere-shop.com | 3890 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| arnauddeverre.com | 3891 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_401 |
-| discophenia.fr | 3892 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_401 |
+| arnauddeverre.com | 3891 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_401 |
+| discophenia.fr | 3892 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_401 |
 | ledisquairedudimanche.com | 3893 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| melomane.fr | 3894 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| melomane.fr | 3894 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | dizonord.fr | 3895 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | doghouseandbone.com | 3896 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | la-face-cachee.com | 3897 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| groundzero.fr | 3898 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
-| illogicall-music.com | 3899 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| groundzero.fr | 3898 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
+| illogicall-music.com | 3899 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | livity-records.com | 3900 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | lockedgrooves.fr | 3901 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | mindtrip-records.com | 3902 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| musicavenueparis.com | 3903 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_401 |
+| musicavenueparis.com | 3903 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_401 |
 | 1ness.fr | 3904 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| plexusrecords.com | 3905 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
-| techno-import.fr | 3906 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_401 |
+| plexusrecords.com | 3905 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
+| techno-import.fr | 3906 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_401 |
 | yoyaku.io | 3907 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| myrecordstore.fr | 3908 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_401 |
+| myrecordstore.fr | 3908 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_401 |
 | mixape.fr | 3909 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | betinos.com | 3910 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | lprecords22.fr | 3911 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| poesie-sonore.com | 3912 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| poesie-sonore.com | 3912 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | lecomptoirdudisque.fr | 3913 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | cougouyou-music.com | 3914 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | discomaniaks.fr | 3915 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| vinylstory.fr | 3916 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| vinylstory.fr | 3916 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | extendandplay-records.com | 3917 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| gibert.com | 3918 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
-| itsonlyrennes.fr | 3919 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| gibert.com | 3918 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
+| itsonlyrennes.fr | 3919 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | jeconsole57.com | 3920 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | laboutikbeatbazaar.shop | 3921 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | oreillekc.com | 3922 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | monstermelodies.fr | 3923 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| parisdjs.com | 3924 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| parisdjs.com | 3924 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | passepassestore.com | 3925 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | select-records.com | 3926 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| atomikimport.com | 3927 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| atomikimport.com | 3927 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | sofarecords.fr | 3928 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| sonic-vinyl.com | 3929 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| sonic-vinyl.com | 3929 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | superflyrecords.com | 3930 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| toolboxrecords.com | 3931 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| toolboxrecords.com | 3931 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | sues-vinyls.com | 3932 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | dubwize-records.com | 3933 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | retromania.ge | 3934 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
@@ -2687,9 +2687,9 @@ Maximale beoordelingspogingen: 3
 | partyontour.de | 3937 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | noisebringer.de | 3938 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | monochrom-records.de | 3939 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| anagramspace.com | 3940 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| anagramspace.com | 3940 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | bisaufsmesser.com | 3941 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['bisaufsmesser_com.py', 'bisaufsmesser_com.json'] |
-| evilgreed.net | 3942 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| evilgreed.net | 3942 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | mutingthenoise.com | 3943 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['mutingthenoise_com.py', 'mutingthenoise_com.json'] |
 | recordsale.de | 3944 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | sentimentalyouth.com | 3945 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['sentimentalyouth_com.py', 'sentimentalyouth_com.json'] |
@@ -2697,11 +2697,11 @@ Maximale beoordelingspogingen: 3
 | soundmetaphors.com | 3947 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | 33rpm.de | 3948 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | disconnectberlin.wordpress.com | 3949 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| holyshitrecords.de | 3950 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| holyshitrecords.de | 3950 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
 | lefterrecords.wordpress.com | 3951 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| logo-records.de | 3952 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_503 |
+| logo-records.de | 3952 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_503 |
 | musictrain-records.de | 3953 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| purplepennyrecords.de | 3954 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| purplepennyrecords.de | 3954 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | therecordstore-berlin.com | 3955 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
 | vinyl-a-gogo.com | 3956 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
 | vinylberlin.de | 3957 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |

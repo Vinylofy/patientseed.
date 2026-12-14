@@ -8,9 +8,9 @@ Een bronproef is geen volledig gebouwde scraper. EAN-cijfers zijn alleen kleine 
 
 - ADAPTER_TESTED: 383
 - DETAIL_GATE_BLOCKED: 103
-- ROUTE_REVIEW: 2010
+- ROUTE_REVIEW: 2012
 - SCRAPER_BUILT_TESTED: 533
-- SOURCE_BLOCKED: 812
+- SOURCE_BLOCKED: 810
 - SOURCE_REVIEW: 1261
 
 ## Brongroepen
@@ -3775,7 +3775,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3742 | 46 | 3749 | Sound Fixation | soundfixation.ca | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3743 | 46 | 3750 | 33 1/3 Record Store | 3313recordstore.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3744 |  | 3751 | Chilliwax Records | chilliwax.ca | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3745 |  | 3752 | Classic Replay | classicreplay.ca | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_429 |
+| 3745 |  | 3752 | Classic Replay | classicreplay.ca | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3746 | 46 | 3753 | The Creative Bookworm | thecreativebookworm.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3747 |  | 3754 | Francophonies | francophonies.ca |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3748 | 46 | 3755 | Freecloud Records | freecloud.ca | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -3894,7 +3894,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3861 | 48 | 3868 | Born Bad Records | bornbad.fr | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3862 |  | 3869 | Crocojazz | crocodisc.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: RemoteDisconnected |
 | 3863 | 48 | 3870 | Etoile Disques | etoiledisques.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3864 |  | 3871 | Hands &#038; Arms Music | handsandarms.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3864 |  | 3871 | Hands &#038; Arms Music | handsandarms.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 3865 |  | 3872 | Heartbeat Vinyl | heartbeatvinyl.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3866 | 48 | 3873 | Patate Records | patate-records.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3867 | 48 | 3874 | Le Rideau de Fer | lerideaudefer.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -3903,58 +3903,58 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3870 | 48 | 3877 | Jet Records | jetrecords.fr | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3871 |  | 3878 | Oso Records | oso-records.fr |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3872 | 48 | 3879 | Librairie Ravy | librairieravy.fr | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3873 | 48 | 3880 | Blindspot &#8211; Les Angles Morts | blindspot.fr |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 3874 | 48 | 3881 | Rockin’ Bones | beastrecords.free.fr |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 3875 | 48 | 3882 | Les Mondes Perdus | lesmondesperdus.free.fr |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 3876 | 48 | 3883 | Forum Saint-Etienne | forum-saint-etienne.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3873 |  | 3880 | Blindspot &#8211; Les Angles Morts | blindspot.fr |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3874 |  | 3881 | Rockin’ Bones | beastrecords.free.fr |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3875 |  | 3882 | Les Mondes Perdus | lesmondesperdus.free.fr |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3876 |  | 3883 | Forum Saint-Etienne | forum-saint-etienne.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3877 | 48 | 3884 | 33 and Co | 33andco.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3878 | 48 | 3885 | Paul Emile Vinyls | disque-vinyle.fr |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 3879 | 48 | 3886 | Vicious Circle | toulouse.viciouscircle.org |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3878 |  | 3885 | Paul Emile Vinyls | disque-vinyle.fr |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3879 |  | 3886 | Vicious Circle | toulouse.viciouscircle.org |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3880 | 48 | 3887 | The Rev’ | therev.fr | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3881 | 48 | 3888 | Librairie Cheminant | librairiecheminant.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 3882 | 48 | 3889 | Stigmate Record Shop | stigmate.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3881 |  | 3888 | Librairie Cheminant | librairiecheminant.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3882 |  | 3889 | Stigmate Record Shop | stigmate.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3883 | 48 | 3890 | ADIPOCERE SHOP | adipocere-shop.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3884 | 48 | 3891 | Arnaud Deverre Edition | arnauddeverre.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_401 |
-| 3885 | 48 | 3892 | Discophenia, disquaire de banlieue | discophenia.fr | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_401 |
+| 3884 |  | 3891 | Arnaud Deverre Edition | arnauddeverre.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_401 |
+| 3885 |  | 3892 | Discophenia, disquaire de banlieue | discophenia.fr | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_401 |
 | 3886 | 48 | 3893 | Le Disquaire du Dimanche | ledisquairedudimanche.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 3887 | 48 | 3894 | Disquaire en ligne | melomane.fr |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3887 |  | 3894 | Disquaire en ligne | melomane.fr |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3888 | 48 | 3895 | Dizonord | dizonord.fr | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3889 | 48 | 3896 | Doghouse and Bone | doghouseandbone.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3890 | 48 | 3897 | // La Face Cachée // Vente de VINYLES + CD + DVD + BD + HIFI // Neufs et occasions // | la-face-cachee.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3891 | 48 | 3898 | Ground Zero | groundzero.fr |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
-| 3892 | 48 | 3899 | Illogicall Music | illogicall-music.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 3891 |  | 3898 | Ground Zero | groundzero.fr |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 3892 |  | 3899 | Illogicall Music | illogicall-music.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 3893 | 48 | 3900 | Livity Records | livity-records.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3894 | 48 | 3901 | Locked Grooves | lockedgrooves.fr | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3895 | 48 | 3902 | Mindtrip Record Store | mindtrip-records.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3896 | 48 | 3903 | MUSIC AVENUE PARIS | musicavenueparis.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_401 |
+| 3896 |  | 3903 | MUSIC AVENUE PARIS | musicavenueparis.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_401 |
 | 3897 | 48 | 3904 | Oneness Records | 1ness.fr | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3898 | 48 | 3905 | Plexusrecords | plexusrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
-| 3899 | 48 | 3906 | technoimport | techno-import.fr | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_401 |
+| 3898 |  | 3905 | Plexusrecords | plexusrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3899 |  | 3906 | technoimport | techno-import.fr | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_401 |
 | 3900 | 48 | 3907 | Yoyaku Record Store | yoyaku.io | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 3901 | 48 | 3908 | 100% white puzzle records | myrecordstore.fr | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_401 |
+| 3901 |  | 3908 | 100% white puzzle records | myrecordstore.fr | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_401 |
 | 3902 | 48 | 3909 | 134.33.67.120 13.11.2026 13:44:25 | mixape.fr | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3903 | 48 | 3910 | Betinos | betinos.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3904 | 48 | 3911 | Chicken Road🎖️Jouez au crash Chicken Road Casino | lprecords22.fr | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3905 | 48 | 3912 | Collector Boutique POESIE-SONORE.COM | poesie-sonore.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3905 |  | 3912 | Collector Boutique POESIE-SONORE.COM | poesie-sonore.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3906 | 48 | 3913 | Le comptoir du disque | lecomptoirdudisque.fr | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3907 | 48 | 3914 | Cougouyou music . le disquaire de Perpignan | cougouyou-music.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3908 | 48 | 3915 | Discomaniaks | discomaniaks.fr | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3909 | 48 | 3916 | Disques vinyle hifi vid�o | vinylstory.fr |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3909 |  | 3916 | Disques vinyle hifi vid�o | vinylstory.fr |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3910 | 48 | 3917 | extendandplay-records.com | extendandplay-records.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3911 | 48 | 3918 | gibert.com | gibert.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
-| 3912 | 48 | 3919 | itsonlyrennes.fr | itsonlyrennes.fr |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3911 |  | 3918 | gibert.com | gibert.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 3912 |  | 3919 | itsonlyrennes.fr | itsonlyrennes.fr |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3913 | 48 | 3920 | Je Console Sarreguemines | jeconsole57.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3914 | 48 | 3921 | laboutikbeatbazaar.shop | laboutikbeatbazaar.shop | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3915 | 48 | 3922 | L'Oreille KC | oreillekc.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3916 | 48 | 3923 | monstermelodies.fr | monstermelodies.fr | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3917 | 48 | 3924 | parisdjs.com | parisdjs.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3917 |  | 3924 | parisdjs.com | parisdjs.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3918 | 48 | 3925 | PASSE PASSE STORE | passepassestore.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3919 | 48 | 3926 | select records | select-records.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3920 | 48 | 3927 | Site en construction | atomikimport.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3920 |  | 3927 | Site en construction | atomikimport.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3921 | 48 | 3928 | Sofa Records | sofarecords.fr | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3922 | 48 | 3929 | Sonic Import | sonic-vinyl.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3922 |  | 3929 | Sonic Import | sonic-vinyl.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3923 | 48 | 3930 | Superfly Records | superflyrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3924 | 48 | 3931 | Toolbox records | toolboxrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3924 |  | 3931 | Toolbox records | toolboxrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3925 | 48 | 3932 | vintage-vinyl | sues-vinyls.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3926 | 48 | 3933 | 大地资源在线观看高清韩剧网 | dubwize-records.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3927 | 48 | 3934 | Arrivals to Retromania Records | retromania.ge | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
@@ -3963,9 +3963,9 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3930 | 48 | 3937 | PartyOnTour.de Veranstaltungstechnik | partyontour.de | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 3931 | 48 | 3938 | Noisebringer Records Store | noisebringer.de | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3932 | 48 | 3939 | Monochrom Records | monochrom-records.de | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3933 | 48 | 3940 | Anagram Space | anagramspace.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 3933 |  | 3940 | Anagram Space | anagramspace.com | woocommerce | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 3934 | 48 | 3941 | Bis aufs Messer | bisaufsmesser.com | shopify | SCRAPER_BUILT_TESTED | 16 | 0/2 geldig | private QA en marktgate beoordelen |
-| 3935 | 48 | 3942 | EG Distribution GmbH | evilgreed.net |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3935 |  | 3942 | EG Distribution GmbH | evilgreed.net |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3936 | 48 | 3943 | Muting The Noise | mutingthenoise.com | shopify | SCRAPER_BUILT_TESTED | 19 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3937 | 48 | 3944 | recordsale.de | recordsale.de | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3938 | 48 | 3945 | Sentimental Youth | sentimentalyouth.com | shopify | SCRAPER_BUILT_TESTED | 8 | 0/2 geldig | private QA en marktgate beoordelen |
@@ -3973,11 +3973,11 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3940 | 48 | 3947 | Sound Metaphors Record Shop | soundmetaphors.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3941 | 48 | 3948 | 33rpm classical records | 33rpm.de | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3942 | 48 | 3949 | Disconnect Art Gallery and Record Shop | disconnectberlin.wordpress.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3943 | 48 | 3950 | Holy’s Hit Records | holyshitrecords.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3943 |  | 3950 | Holy’s Hit Records | holyshitrecords.de | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3944 | 48 | 3951 | Lefter Records | lefterrecords.wordpress.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3945 | 48 | 3952 | Logo Records | logo-records.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_503 |
+| 3945 |  | 3952 | Logo Records | logo-records.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_503 |
 | 3946 | 48 | 3953 | Musictrain Records | musictrain-records.de | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3947 | 48 | 3954 | Purple Penny Records | purplepennyrecords.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3947 |  | 3954 | Purple Penny Records | purplepennyrecords.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3948 | 48 | 3955 | The Recordstore Berlin | therecordstore-berlin.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3949 | 48 | 3956 | Vinyl a Gogo | vinyl-a-gogo.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3950 | 48 | 3957 | Vinylberlin | vinylberlin.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
