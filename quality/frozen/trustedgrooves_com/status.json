@@ -1,0 +1,62 @@
+{
+  "fingerprint": "06fa12538b9f7e85dbb98404493bf76065c7ffc1a32c73b2270494b5570c9512",
+  "domain": "trustedgrooves.com",
+  "batch": 63,
+  "repair_attempts": 3,
+  "repair_modes": [],
+  "admitted": false,
+  "status": "FROZEN",
+  "run_id": "49631596638",
+  "updated_at": "2026-12-15T19:48:08.089473+00:00",
+  "evidence": {
+    "domain": "trustedgrooves.com",
+    "route": "https://trustedgrooves.com/collections/all/products.json?limit=20&page=1",
+    "observed_at": "2026-12-15T19:48:08.089431+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 60,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "48988869376"
+    },
+    {
+      "batch": 61,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "49117297527"
+    },
+    {
+      "batch": 62,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "49313531878"
+    },
+    {
+      "batch": 63,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "49631596638"
+    }
+  ]
+}
