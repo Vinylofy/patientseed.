@@ -2702,20 +2702,20 @@ Maximale beoordelingspogingen: 3
 | logo-records.de | 3952 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_503 |
 | musictrain-records.de | 3953 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | purplepennyrecords.de | 3954 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
-| therecordstore-berlin.com | 3955 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| vinyl-a-gogo.com | 3956 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| vinylberlin.de | 3957 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| therecordstore-berlin.com | 3955 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| vinyl-a-gogo.com | 3956 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| vinylberlin.de | 3957 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | bahlo-records.de | 3958 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | cafe-riptide.de | 3959 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| rauterecords.de | 3960 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| cashmir-schallplatten.de | 3961 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| rauterecords.de | 3960 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| cashmir-schallplatten.de | 3961 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | grooveattackrs.bigcartel.com | 3962 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | rockersuptown.de | 3963 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | goodmoodrecords.de | 3964 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| plattschallen.de | 3965 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| plattschallen.de | 3965 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | underdogrecordstore.de | 3966 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| nuclearblast.de | 3967 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
-| vinylcafeschwarzesgold.de | 3968 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| nuclearblast.de | 3967 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
+| vinylcafeschwarzesgold.de | 3968 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | idiots.de | 3969 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
 | amsterdam-record-shop.de | 3970 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
 | archiv-cd.de | 3971 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |

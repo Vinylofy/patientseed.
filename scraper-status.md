@@ -3756,7 +3756,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3723 | 46 | 3730 | Puce Rock | pucerock.ca | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 3724 | 46 | 3731 | Beat Street Records | beatstreet.ca | shopify | SCRAPER_BUILT_TESTED | 15 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3725 | 46 | 3732 | Red Cat Records | redcat.ca | shopify | SCRAPER_BUILT_TESTED | 10 | 0/2 geldig | private QA en marktgate beoordelen |
-| 3726 |  | 3733 | Audiopile Records | audiopile.ca |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: TimeoutError |
+| 3726 |  | 3733 | Audiopile Records | audiopile.ca | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 3727 | 46 | 3734 | Neptoon Records | neptoon.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3728 |  | 3735 | Ditch Records & CD's | ditchrecords.mystrikingly.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_502 |
 | 3729 | 46 | 3736 | Mile High Vinyl | milehighvinyl.ca | shopify | SCRAPER_BUILT_TESTED | 1 | 0/1 geldig | private QA en marktgate beoordelen |
@@ -3814,7 +3814,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3781 | 47 | 3788 | STEREO | stereo-vinylcultureshop.cz | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3782 | 47 | 3789 | Accord Lagersalg | accord.dk | shopify | SCRAPER_BUILT_TESTED | 18 | 0/2 geldig | private QA en marktgate beoordelen |
 | 3783 | 47 | 3790 | Ooh aah records | oohaahrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3784 |  | 3791 | Mint Records | mintrecords.dk |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3784 |  | 3791 | Mint Records | mintrecords.dk |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_503 |
 | 3785 | 47 | 3792 | RenMusik | renvinyl.dk | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 3786 |  | 3793 | Borg Sound | borgsound.dk |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3787 | 47 | 3794 | RecordPusher | recordpusher.com | shopify | SCRAPER_BUILT_TESTED | 8 | 0/2 geldig | private QA en marktgate beoordelen |
@@ -3978,20 +3978,20 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 3945 |  | 3952 | Logo Records | logo-records.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_503 |
 | 3946 | 48 | 3953 | Musictrain Records | musictrain-records.de | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3947 |  | 3954 | Purple Penny Records | purplepennyrecords.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 3948 | 48 | 3955 | The Recordstore Berlin | therecordstore-berlin.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 3949 | 48 | 3956 | Vinyl a Gogo | vinyl-a-gogo.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 3950 | 48 | 3957 | Vinylberlin | vinylberlin.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3948 |  | 3955 | The Recordstore Berlin | therecordstore-berlin.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3949 |  | 3956 | Vinyl a Gogo | vinyl-a-gogo.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3950 |  | 3957 | Vinylberlin | vinylberlin.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3951 | 48 | 3958 | Bahlo Records | bahlo-records.de | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3952 | 48 | 3959 | Riptide | cafe-riptide.de | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3953 | 49 | 3960 | RauteRecords | rauterecords.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 3954 | 49 | 3961 | Cashmir-Schallplatten | cashmir-schallplatten.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3953 |  | 3960 | RauteRecords | rauterecords.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 3954 |  | 3961 | Cashmir-Schallplatten | cashmir-schallplatten.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3955 | 49 | 3962 | Groove Attack Record Store | grooveattackrs.bigcartel.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3956 | 49 | 3963 | Music Rebel | rockersuptown.de | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 3957 | 49 | 3964 | Good Mood Records | goodmoodrecords.de | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3958 | 49 | 3965 | plattschallen | plattschallen.de | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 3958 |  | 3965 | plattschallen | plattschallen.de | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 3959 | 49 | 3966 | Underdog Record Store | underdogrecordstore.de | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 3960 | 49 | 3967 | Nuclear Blast | nuclearblast.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
-| 3961 | 49 | 3968 | Vinylcafe Schwarzes Gold | vinylcafeschwarzesgold.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 3960 |  | 3967 | Nuclear Blast | nuclearblast.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 3961 |  | 3968 | Vinylcafe Schwarzes Gold | vinylcafeschwarzesgold.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 3962 | 49 | 3969 | Idiots Records | idiots.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 3963 | 49 | 3970 | Amsterdam Record Shop | amsterdam-record-shop.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 3964 | 49 | 3971 | Archiv | archiv-cd.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
