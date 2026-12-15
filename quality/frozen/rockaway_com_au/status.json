@@ -1,0 +1,62 @@
+{
+  "fingerprint": "eea75d449c8058fbde8999e6c145252398f969878a32d0d9bd10652a7b2d408d",
+  "domain": "rockaway.com.au",
+  "batch": 63,
+  "repair_attempts": 3,
+  "repair_modes": [],
+  "admitted": false,
+  "status": "FROZEN",
+  "run_id": "49631596638",
+  "updated_at": "2026-12-15T19:48:08.051541+00:00",
+  "evidence": {
+    "domain": "rockaway.com.au",
+    "route": "https://rockaway.com.au/products.json?limit=20&page=1",
+    "observed_at": "2026-12-15T19:48:08.051494+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 60,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "48988869376"
+    },
+    {
+      "batch": 61,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "49117297527"
+    },
+    {
+      "batch": 62,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "49313531878"
+    },
+    {
+      "batch": 63,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "49631596638"
+    }
+  ]
+}
