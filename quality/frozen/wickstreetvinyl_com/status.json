@@ -1,0 +1,62 @@
+{
+  "fingerprint": "802aae6a22d1b45f59c5fd7e73f8bbb0fa2edf9b0f18a540ad38fcf6ddccc7f7",
+  "domain": "wickstreetvinyl.com",
+  "batch": 63,
+  "repair_attempts": 3,
+  "repair_modes": [],
+  "admitted": false,
+  "status": "FROZEN",
+  "run_id": "49631596638",
+  "updated_at": "2026-12-15T19:48:08.386634+00:00",
+  "evidence": {
+    "domain": "wickstreetvinyl.com",
+    "route": "https://wickstreetvinyl.com/products.json?limit=20&page=1",
+    "observed_at": "2026-12-15T19:48:08.386596+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 15,
+      "status": "REVIEW",
+      "reason": "detail_price_currency_not_proven_or_mismatch",
+      "run_id": "40455623960"
+    },
+    {
+      "batch": 61,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "49117297527"
+    },
+    {
+      "batch": 62,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "49313531878"
+    },
+    {
+      "batch": 63,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "49631596638"
+    }
+  ]
+}
