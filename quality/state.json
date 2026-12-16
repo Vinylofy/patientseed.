@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "batch": 63,
+  "batch": 64,
   "shops": {
     "10000hzrecords_com": {
       "fingerprint": "bd851743c2eee03c427913ea2a88bc94dfb0e74b1f11366277a07532ffcd9e33",
@@ -25325,17 +25325,17 @@
     "audiolab_com": {
       "fingerprint": "10658a75c46bad86619eda46caf476f8ce0bee54d0681968e2addc3a2e1a9a5e",
       "domain": "audiolab.com",
-      "batch": 63,
-      "repair_attempts": 1,
+      "batch": 64,
+      "repair_attempts": 2,
       "repair_modes": [],
       "admitted": false,
       "status": "REVIEW",
-      "run_id": "49631596638",
-      "updated_at": "2026-12-15T19:48:08.013163+00:00",
+      "run_id": "49790444375",
+      "updated_at": "2026-12-16T11:54:12.956528+00:00",
       "evidence": {
         "domain": "audiolab.com",
         "route": "https://audiolab.com/products.json?limit=20&page=1",
-        "observed_at": "2026-12-15T19:48:08.013038+00:00",
+        "observed_at": "2026-12-16T11:54:12.956426+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -25369,6 +25369,12 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "49631596638"
+        },
+        {
+          "batch": 64,
+          "status": "REVIEW",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "49790444375"
         }
       ]
     },
@@ -42415,6 +42421,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-15T19:48:08.685419+00:00",
-  "last_run_id": "49631596638"
+  "updated_at": "2026-12-16T11:54:12.956563+00:00",
+  "last_run_id": "49790444375"
 }
