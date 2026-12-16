@@ -2716,50 +2716,50 @@ Maximale beoordelingspogingen: 3
 | underdogrecordstore.de | 3966 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | nuclearblast.de | 3967 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | vinylcafeschwarzesgold.de | 3968 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
-| idiots.de | 3969 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
-| amsterdam-record-shop.de | 3970 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| archiv-cd.de | 3971 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| idiots.de | 3969 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
+| amsterdam-record-shop.de | 3970 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| archiv-cd.de | 3971 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | blackplastic.de | 3972 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | rainking-recordstore.de | 3973 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| 9dart-records.de | 3974 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
-| woodstock-recordstore.github.io | 3975 | 1 | SOURCE_BLOCKED | — | — | — | — | Response size limit |
-| derschallplattenmann.de | 3976 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_401 |
-| vinyl-lounge.com | 3977 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| yeah-records.de | 3978 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| shop.formatio-kupfergold.de | 3979 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| 9dart-records.de | 3974 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
+| woodstock-recordstore.github.io | 3975 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Response size limit |
+| derschallplattenmann.de | 3976 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_401 |
+| vinyl-lounge.com | 3977 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
+| yeah-records.de | 3978 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| shop.formatio-kupfergold.de | 3979 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | mythos-records.de | 3980 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| tactilemusic.de | 3981 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| tactilemusic.de | 3981 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | mono-tontraeger.de | 3982 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | derplattenladen-freiburg.de | 3983 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | marleenrecords.wordpress.com | 3984 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | s-r-t.de | 3985 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['s_r_t_de.py', 's_r_t_de.json'] |
 | cruiserecords.de | 3986 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['cruiserecords_de.py', 'cruiserecords_de.json'] |
 | musikhauskarami.de | 3987 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| backrecords.blogspot.com | 3988 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| backrecords.blogspot.com | 3988 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
 | funrecords.de | 3989 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| wir-kaufen-schallplatten.de | 3990 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| wir-kaufen-schallplatten.de | 3990 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | plattenladen-heilbronn.de | 3991 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| ebbtone.de | 3992 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| ebbtone.de | 3992 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | hellionrecords.de | 3993 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| haithabu-vinyl.de | 3994 | 1 | SOURCE_BLOCKED | — | — | — | — | TimeoutError |
-| das-schallplatte.de | 3995 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| haithabu-vinyl.de | 3994 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
+| das-schallplatte.de | 3995 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | fireandflames.com | 3996 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | groovezonerecords.com | 3997 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | isleofrecords.de | 3998 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | schallplattenlager.de | 3999 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| recordsandmore.de | 4000 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
-| shop.guitarpoint.de | 4001 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| recordsandmore.de | 4000 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
+| shop.guitarpoint.de | 4001 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | fortherecord.store | 4002 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | vinyl-garage.com | 4003 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | optimal-records.de | 4004 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | bestvinyl.de | 4005 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | blackwaverecords.wordpress.com | 4006 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| gutfeeling.de | 4007 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| gutfeeling.de | 4007 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | m2music.de | 4008 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| sechzig.de | 4009 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| kernkrach-recordstore.de | 4010 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_429 |
+| sechzig.de | 4009 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| kernkrach-recordstore.de | 4010 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
 | tattoo22.de | 4011 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| imagine-schallplatten.de | 4012 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| imagine-schallplatten.de | 4012 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | mainrecords.net | 4013 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | shock-records.de | 4014 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | barbaradennerlein.com | 4015 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -2768,48 +2768,48 @@ Maximale beoordelingspogingen: 3
 | action-music.eu | 4018 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | vinyl-hst.de | 4019 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | cheaptrashrecords.de | 4020 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| paulsmusique.com | 4021 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
-| ratzer-records.de | 4022 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| paulsmusique.com | 4021 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
+| ratzer-records.de | 4022 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
 | soundservice-vs.de | 4023 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| plattenbox-wiesbaden.jimdosite.com | 4024 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| plattenbox-wiesbaden.jimdosite.com | 4024 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | plattenlauscher.de | 4025 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | heaven-records.de | 4026 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| cargo-records.de | 4027 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| cargo-records.de | 4027 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | a-musik.com | 4028 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | angelrecords.de | 4029 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| artboxravensburg.de | 4030 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| artboxravensburg.de | 4030 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | bpitch.de | 4031 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | vinylkatalog.de | 4032 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['vinylkatalog_de.py', 'vinylkatalog_de.json'] |
 | colognestreetmarket.de | 4033 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| dodobeach.de | 4034 | 1 | SOURCE_BLOCKED | — | — | — | — | Response size limit |
-| shop.hafenschlammrekords.de | 4035 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_401 |
+| dodobeach.de | 4034 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Response size limit |
+| shop.hafenschlammrekords.de | 4035 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_401 |
 | greenhell.de | 4036 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | kompakt.fm | 4037 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | marshall.com | 4038 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| michelle-records.de | 4039 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| michelle-records.de | 4039 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | musicland-spandau.de | 4040 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | onlineshop.musicundmore.de | 4041 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | schlaile.de | 4042 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | musikzimmer.store | 4043 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | oye-records.com | 4044 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | plattenkiste.nonstop-merch.com | 4045 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| remedyrecords.net | 4046 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_401 |
-| retro-nico.de | 4047 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| remedyrecords.net | 4046 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_401 |
+| retro-nico.de | 4047 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | rockers.de | 4048 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | secondhandrecords.de | 4049 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | selekta-shop.de | 4050 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | toxic-toast-shop.de | 4051 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| vinylnerds.de | 4052 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_401 |
-| vinyltosecond.com | 4053 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| vinylnerds.de | 4052 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_401 |
+| vinyltosecond.com | 4053 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | violetrecords.de | 4054 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
 | zuchtundzucker.de | 4055 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | 12inch.de | 4056 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | schallplatten-duisburg.de | 4057 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| aktivmusicpointbochum.de | 4058 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| aktivmusicpointbochum.de | 4058 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | analogetontraeger.de | 4059 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| cd-andrae.de | 4060 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| cd-andrae.de | 4060 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | antisocial.store | 4061 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| aundo-medien.de | 4062 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_429 |
+| aundo-medien.de | 4062 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_429 |
 | aposkalypsesoundz.de | 4063 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | b12musics.de | 4064 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | barrettsrevenge.com | 4065 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -2819,24 +2819,24 @@ Maximale beoordelingspogingen: 3
 | capri-records.de | 4069 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | blumen-studio-kalbfuss.de | 4070 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | clearaudio.de | 4071 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| coretexrecords.com | 4072 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_401 |
+| coretexrecords.com | 4072 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_401 |
 | cudgel.de | 4073 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| decks.de | 4074 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
-| deejay.de | 4075 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| decks.de | 4074 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
+| deejay.de | 4075 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | derheimathafen.net | 4076 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | discover-music.de | 4077 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| discover-records.de | 4078 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| discover-records.de | 4078 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | discy.de | 4079 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| djshop.de | 4080 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_503 |
+| djshop.de | 4080 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_503 |
 | cdboerse-muenchen.de | 4081 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| drakerecords.jimdofree.com | 4082 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
-| drop-out-records.de | 4083 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| kulturkaufhaus.de | 4084 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| drakerecords.jimdofree.com | 4082 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
+| drop-out-records.de | 4083 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| kulturkaufhaus.de | 4084 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | duxrecords.com | 4085 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| fatplastics.com | 4086 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_401 |
-| firestation-records.de | 4087 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| fatplastics.com | 4086 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_401 |
+| firestation-records.de | 4087 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | flight13.com | 4088 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| froedy-records.com | 4089 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| froedy-records.com | 4089 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | fundament.works | 4090 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | groovecityrecordstore.com | 4091 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | h2o-records.de | 4092 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -2852,25 +2852,25 @@ Maximale beoordelingspogingen: 3
 | independent-vinyl.de | 4102 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | jackson-records.berlin | 4103 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | jujutrumpet.de | 4104 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| langspielzimmer.de | 4105 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| langspielzimmer.de | 4105 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | kill-o-zap.de | 4106 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| cookiedatabase.org | 4107 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
-| loewenrecords.de | 4108 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| cookiedatabase.org | 4107 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
+| loewenrecords.de | 4108 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | loveforsale.org | 4109 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | kaufhaus.ludwigbeck.de | 4110 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | malt-music.de | 4111 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | maoz-records.com | 4112 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | meltingpointch.wordpress.com | 4113 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | minigroove-hamburg.de | 4114 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| mintmag.de | 4115 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| mintmag.de | 4115 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | minty-vinyl.de | 4116 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | mono-ton.eu | 4117 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| moon-dance-berlin.de | 4118 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| moon-dance-berlin.de | 4118 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | mosplattenladen.de | 4119 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | music-corner-buer.de | 4120 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | musikfundgrube-erfurt.de | 4121 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | musikgarage.de | 4122 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| musikhaus-kietz.de | 4123 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| musikhaus-kietz.de | 4123 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | musikkammer.de | 4124 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | no2-records.de | 4125 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | oberland-records.de | 4126 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
@@ -2879,28 +2879,28 @@ Maximale beoordelingspogingen: 3
 | otaku-records.de | 4129 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | parallel-schallplatten.de | 4130 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | deplaat.de | 4131 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| plattebox-wiesbaden.de | 4132 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
-| plattenbau-aachen.de | 4133 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| plattebox-wiesbaden.de | 4132 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
+| plattenbau-aachen.de | 4133 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | plattenbau.nrw | 4134 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| plattenguru.de | 4135 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| plattenguru.de | 4135 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | plattenjunks.de | 4136 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| die-tonabnehmer.de | 4137 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| die-tonabnehmer.de | 4137 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | andes-plattenbau.de | 4138 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | plattenrille.com | 4139 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | praxis-records.net | 4140 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| publicpossession.com | 4141 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
-| puresoul.de | 4142 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
-| raum-und-klang.de | 4143 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
+| publicpossession.com | 4141 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
+| puresoul.de | 4142 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
+| raum-und-klang.de | 4143 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | Invalid public source |
 | rebel-music-berlin.de | 4144 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | records.de | 4145 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | recordsforfuture.de | 4146 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| recordwars.de | 4147 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| recordwars.de | 4147 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | recordstores.love | 4148 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | rimpo.de | 4149 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | rockabilly-hamburg.de | 4150 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | rocksteady.berlin | 4151 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| rockstore-essen.de | 4152 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
-| rockstore-marktschwaben.de | 4153 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| rockstore-essen.de | 4152 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
+| rockstore-marktschwaben.de | 4153 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | schallplatte.org | 4154 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_429 |
 | schalltraeger.de | 4155 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | scheibenbeisser.de | 4156 | 1 | SOURCE_BLOCKED | — | — | — | — | Invalid public source |
