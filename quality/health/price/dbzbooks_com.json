@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-19T05:12:00.487061+00:00",
   "domain": "dbzbooks.com",
-  "last_run_id": "49653858595",
-  "observed_at": "2026-12-15T21:39:56.770595+00:00",
+  "last_run_id": "50009843003",
+  "observed_at": "2026-12-17T08:26:14.778143+00:00",
   "records": 14,
   "ean_records": 0,
   "reason": null,
-  "updated_at": "2026-12-15T21:39:57+00:00"
+  "updated_at": "2026-12-17T08:26:15+00:00"
 }
