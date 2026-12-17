@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-11-22T07:21:34.477858+00:00",
   "domain": "goldendiscs.ie",
-  "last_run_id": "49671436462",
-  "observed_at": "2026-12-15T23:16:04.204619+00:00",
-  "records": 7,
-  "ean_records": 5,
+  "last_run_id": "50025734068",
+  "observed_at": "2026-12-17T09:58:25.723265+00:00",
+  "records": 8,
+  "ean_records": 6,
   "reason": null,
-  "updated_at": "2026-12-15T23:16:11+00:00"
+  "updated_at": "2026-12-17T09:58:37+00:00"
 }
