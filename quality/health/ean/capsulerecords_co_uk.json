@@ -1,16 +1,16 @@
 {
-  "status": "INCIDENT",
-  "consecutive_failures": 1,
+  "status": "REPAIR_REQUIRED",
+  "consecutive_failures": 2,
   "repair_attempts": 0,
   "last_known_good": "2026-11-20T07:41:35.425137+00:00",
   "last_good_run_id": "44696709935",
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-11-20T07:41:35.425142+00:00",
   "domain": "capsulerecords.co.uk",
-  "last_run_id": "49671436462",
-  "observed_at": "2026-12-15T23:14:10.913486+00:00",
+  "last_run_id": "50025734068",
+  "observed_at": "2026-12-17T09:56:27.959530+00:00",
   "records": 1,
   "ean_records": 0,
   "reason": "bounded_worker_quality_failed",
-  "updated_at": "2026-12-15T23:14:14+00:00"
+  "updated_at": "2026-12-17T09:56:29+00:00"
 }
