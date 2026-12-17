@@ -5146,7 +5146,7 @@ Vinylscout winkels — 19-11-2026 (nieuwe domeinen): **3** profielen met QA-regi
 Waxtra Rumours — 19-11-2026 (nieuwe domeinen): **63** profielen met QA-registratie; APPROVED: **4**; FROZEN: **59**
 
 
-Laatste verwerking: 2026-12-16T11:54:12.956563+00:00. Batch 64.
+Laatste verwerking: 2026-12-17T06:28:25.513437+00:00. Batch 65.
 Maximaal 25 shops per batch; initiële proef en maximaal drie ondersteunde routeherstelpogingen.
 APPROVED = beperkte inhoudelijke bronproef geslaagd, geen productie- of volledige-catalogusgoedkeuring.
 Prijs en valuta zijn vergeleken met dezelfde productvariant; EANs zijn checksumgecontroleerd.
@@ -5177,7 +5177,7 @@ Prijs en valuta zijn vergeleken met dezelfde productvariant; EANs zijn checksumg
 | asliceofvinyl.co.uk | 46 | FROZEN | 3 | 0 | 0/0 | INCIDENT | FROZEN | market_eligibility_unknown_review |
 | assai.co.uk | 13 | FROZEN | 3 | 15 | 0/0 | NOT_RUN | NOT_RUN | detail_price_currency_not_proven_or_mismatch |
 | atlasrecords.co.uk | 12 | FROZEN | 3 | 7 | 0/3 | NOT_RUN | NOT_RUN | detail_ean_not_proven |
-| audiolab.com | 64 | REVIEW | 2 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
+| audiolab.com | 65 | REVIEW | 0 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
 | avalancherecords.co.uk | 48 | FROZEN | 3 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
 | badlands.co.uk | 48 | FROZEN | 3 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
 | badlandsvinyl.com | 48 | FROZEN | 3 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
