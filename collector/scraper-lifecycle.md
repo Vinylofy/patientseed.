@@ -3023,23 +3023,23 @@ Maximale beoordelingspogingen: 3
 | discodoro.it | 4273 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | indie.it | 4274 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | doublesiderecords.com | 4275 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| gabbiadischi.it | 4276 | 1 | SOURCE_BLOCKED | — | — | — | — | TimeoutError |
-| groovelabrecords.com | 4277 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| gabbiadischi.it | 4276 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
+| groovelabrecords.com | 4277 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | gugumed.com | 4278 | 1 | ADAPTER_TESTED | — | — | — | — | no confirmed new vinyl on bounded page |
-| haterecords.com | 4279 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_999 |
-| musicamusicaperugia.it | 4280 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_999 |
+| haterecords.com | 4279 | 2 | ROUTE_REVIEW | source-recovery | — | — | — | no public catalog route passed an adapter contract |
+| musicamusicaperugia.it | 4280 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_999 |
 | pacemusic.it | 4281 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| pinkmoonrecords.eu | 4282 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
+| pinkmoonrecords.eu | 4282 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
 | rebirthdistribution.com | 4283 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | redmoonrecords.com | 4284 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
 | ledisquestore.com | 4285 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| semplicementedischi.com | 4286 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
+| semplicementedischi.com | 4286 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | strictlygrooverecords.com | 4287 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| toloselatrack.org | 4288 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| trovacd.it | 4289 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_999 |
+| toloselatrack.org | 4288 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| trovacd.it | 4289 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_403 |
 | pickuprecords.it | 4290 | 1 | ROUTE_REVIEW | — | — | — | — | no public catalog route passed an adapter contract |
-| recordstore.it | 4291 | 1 | SOURCE_BLOCKED | — | — | — | — | URLError |
-| lysrecords.com | 4292 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_999 |
+| recordstore.it | 4291 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | URLError |
+| lysrecords.com | 4292 | 2 | SOURCE_BLOCKED | source-recovery | — | — | — | HTTP_999 |
 | ticro.com | 4293 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['ticro_com.py', 'ticro_com.json'] |
 | stradarecords.jp | 4294 | 1 | SCRAPER_BUILT_TESTED | — | — | — | — | ['stradarecords_jp.py', 'stradarecords_jp.json'] |
 | cocobeat-records.com | 4295 | 1 | SOURCE_BLOCKED | — | — | — | — | HTTP_403 |
