@@ -1,16 +1,16 @@
 {
-  "status": "ACTIVE",
-  "consecutive_failures": 0,
+  "status": "INCIDENT",
+  "consecutive_failures": 1,
   "repair_attempts": 0,
   "last_known_good": "2026-11-22T07:21:34.477855+00:00",
   "last_good_run_id": "44997810130",
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-11-22T07:21:34.477858+00:00",
   "domain": "goldendiscs.ie",
-  "last_run_id": "50268395503",
-  "observed_at": "2026-12-18T09:43:00.348292+00:00",
-  "records": 8,
-  "ean_records": 6,
-  "reason": null,
-  "updated_at": "2026-12-18T09:43:09+00:00"
+  "last_run_id": "50469757809",
+  "observed_at": "2026-12-19T09:19:13.661609+00:00",
+  "records": 0,
+  "ean_records": 0,
+  "reason": "bounded_worker_quality_failed",
+  "updated_at": "2026-12-19T09:19:15+00:00"
 }
