@@ -8,9 +8,9 @@ Een bronproef is geen volledig gebouwde scraper. EAN-cijfers zijn alleen kleine 
 
 - ADAPTER_TESTED: 385
 - DETAIL_GATE_BLOCKED: 104
-- ROUTE_REVIEW: 2021
+- ROUTE_REVIEW: 2029
 - SCRAPER_BUILT_TESTED: 532
-- SOURCE_BLOCKED: 799
+- SOURCE_BLOCKED: 791
 - SOURCE_REVIEW: 1261
 
 ## Brongroepen
@@ -4177,7 +4177,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 4144 | 50 | 4151 | Rock Steady Records | rocksteady.berlin | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4145 |  | 4152 | Rock Store Grendplatz 7, 45276 Essen 45276 Essen Deutschland    Musikpalast Flensburg | rockstore-essen.de | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 4146 |  | 4153 | rockstore-marktschwaben.de | rockstore-marktschwaben.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
-| 4147 |  | 4154 | Schallplatte | schallplatte.org | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_429 |
+| 4147 |  | 4154 | Schallplatte | schallplatte.org | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4148 | 50 | 4155 | Schallträger | schalltraeger.de | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4149 |  | 4156 | Scheibenbeisser | scheibenbeisser.de |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 4150 | 50 | 4157 | Scheibenkleister | scheibenkleister-oldenburg.de | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -4251,7 +4251,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 4218 | 51 | 4225 | The Record Rack | therecordrack.ie | shopify | SCRAPER_BUILT_TESTED | 11 | 0/2 geldig | private QA en marktgate beoordelen |
 | 4219 | 51 | 4226 | Luca Records | lucarecords.ie | shopify | SCRAPER_BUILT_TESTED | 4 | 0/2 geldig | private QA en marktgate beoordelen |
 | 4220 | 51 | 4227 | All City Records | allcityrecords.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 4221 |  | 4228 | Absys Records | absysrec.com | woocommerce | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_429 |
+| 4221 |  | 4228 | Absys Records | absysrec.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 4222 | 51 | 4229 | Lucky Lane | luckylane.ie | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4223 | 51 | 4230 | Sentinel Records | sentinelrecords.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 4224 | 51 | 4231 | פסנתרי זוהר | zoharpianos.com | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
@@ -4273,7 +4273,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 4240 | 51 | 4247 | Discoteca Laziale | discotecalaziale.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4241 |  | 4248 | Radiation Records | radiationrecords.net |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 4242 | 51 | 4249 | Millerecords | millerecords.it | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4243 |  | 4250 | Asbury Park | asburyrecords.it |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 4243 |  | 4250 | Asbury Park | asburyrecords.it |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 4244 |  | 4251 | Superdisco Due | superdiscodue.it |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_503 |
 | 4245 |  | 4252 | Casa del Disco De Fazio | casadeldisco.it |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 4246 |  | 4253 | Vinyl Zone | vinylzoneshop.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
@@ -4284,7 +4284,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 4251 |  | 4258 | DJ Land | djland.net |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_999 |
 | 4252 |  | 4259 | Filmusica.it HOMEPAGE | filmusica.it |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_999 |
 | 4253 |  | 4260 | Jungle Records | junglerecords.it |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
-| 4254 |  | 4261 | LaPianola | lapianola.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_401 |
+| 4254 |  | 4261 | LaPianola | lapianola.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4255 | 52 | 4262 | MADA-RECORDS | madarecords.it | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4256 | 52 | 4263 | Militant Soul | militantsoul.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 4257 | 52 | 4264 | MOVE ON Firenze | moveonfirenze.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
@@ -4318,9 +4318,9 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 4285 |  | 4292 | Les Yper Sound | lysrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_999 |
 | 4286 | 52 | 4293 | TICRO MARKET | ticro.com | shopify | SCRAPER_BUILT_TESTED | 7 | 0/2 geldig | private QA en marktgate beoordelen |
 | 4287 | 52 | 4294 | Strada Records | stradarecords.jp | shopify | SCRAPER_BUILT_TESTED | 15 | 2/2 geldig | private QA en marktgate beoordelen |
-| 4288 | 52 | 4295 | Cocobeat records | cocobeat-records.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4288 |  | 4295 | Cocobeat records | cocobeat-records.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 4289 | 52 | 4296 | Meditations | meditations.jp | shopify | SCRAPER_BUILT_TESTED | 18 | 0/2 geldig | private QA en marktgate beoordelen |
-| 4290 | 52 | 4297 | Plastic Soul Records | plasticsoulrecord.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 4290 |  | 4297 | Plastic Soul Records | plasticsoulrecord.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4291 | 52 | 4298 | Sixth Garden Records | sixthgarden.com | shopify | SCRAPER_BUILT_TESTED | 1 | 0/1 geldig | private QA en marktgate beoordelen |
 | 4292 | 52 | 4299 | REALLY GOOD | reallygood.jp | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 4293 | 52 | 4300 | Music Punch RECORDS | musicpunchrecords.ti-da.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -4333,18 +4333,18 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 4300 | 52 | 4307 | Time Bomb Records | timebomb.co.jp | shopify | SCRAPER_BUILT_TESTED | 17 | 0/2 geldig | private QA en marktgate beoordelen |
 | 4301 | 52 | 4308 | Vox music | voxmusicweb.com | shopify | SCRAPER_BUILT_TESTED | 17 | 0/2 geldig | private QA en marktgate beoordelen |
 | 4302 | 52 | 4309 | Bluesoul records | bluesoulrecords.jp | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4303 | 52 | 4310 | Groovenut Records | groovenutrecords.stores.jp |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
-| 4304 | 52 | 4311 | Rock Stakk Records | rockstakk.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 4305 | 52 | 4312 | Root Down Records | rootdownrecords.jp |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 4303 |  | 4310 | Groovenut Records | groovenutrecords.stores.jp |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4304 |  | 4311 | Rock Stakk Records | rockstakk.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 4305 |  | 4312 | Root Down Records | rootdownrecords.jp |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 4306 | 52 | 4313 | Tototo records | tototorecords.jp | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4307 | 52 | 4314 | OVEN UNIVERSE | ovenuniverse.net | shopify | SCRAPER_BUILT_TESTED | 6 | 0/2 geldig | private QA en marktgate beoordelen |
 | 4308 | 52 | 4315 | Anchor Records | anchorrecord.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4309 | 52 | 4316 | BIG LOVE RECORDS | bigloverecords.jp | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
-| 4310 | 52 | 4317 | Record Boy | recordboy.shop-pro.jp |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
-| 4311 | 52 | 4318 | Glocal Records | glocalrecords.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
-| 4312 | 52 | 4319 | Hal's Record | hals-jazz.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
-| 4313 | 52 | 4320 | HMV record shop | hmv.co.jp |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 4314 | 52 | 4321 | Jet Set Records | jetsetrecords.net |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4310 |  | 4317 | Record Boy | recordboy.shop-pro.jp | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
+| 4311 |  | 4318 | Glocal Records | glocalrecords.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4312 |  | 4319 | Hal's Record | hals-jazz.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4313 |  | 4320 | HMV record shop | hmv.co.jp |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 4314 |  | 4321 | Jet Set Records | jetsetrecords.net |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 4315 | 52 | 4322 | Lighthouse Records | lighthouserecords.jp | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4316 | 52 | 4323 | Oldies But Goodies Records | oldiesbutgoodies-tokyo.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4317 | 52 | 4324 | Union Record Shibuya Parco | unionrecord-shibuya.blog.jp | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -4352,52 +4352,52 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 4319 | 52 | 4326 | diskunion.net | diskunion.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4320 | 52 | 4327 | EXILE RECORDS | exilerecords.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4321 | 52 | 4328 | GRIND RECORDS | grindrecord.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4322 | 52 | 4329 | Newtone Records | newtone-records.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4322 |  | 4329 | Newtone Records | newtone-records.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 4323 | 52 | 4330 | OTAIRECORD | otaiweb.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4324 | 52 | 4331 | PEANUTS RECORDS | peanutsrecords.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4324 |  | 4331 | PEANUTS RECORDS | peanutsrecords.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 4325 | 52 | 4332 | RANA-MUSICA RECORD STORE | ranamusica.info | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 4326 | 52 | 4333 | RECORDSTAION | recordstation.jp | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4327 | 52 | 4334 | SoundChannel��music store | soundchannel.shop-pro.jp | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4328 | 52 | 4335 | Underground Gallery Record Store | undergroundgallery.jp | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4329 | 52 | 4336 | ���ÁE�A�����R�[�h/CD�E���y�\�t�g �̔��E����@PLUS1 A.D. | plus1ad.web.fc2.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 4329 |  | 4336 | ���ÁE�A�����R�[�h/CD�E���y�\�t�g �̔��E����@PLUS1 A.D. | plus1ad.web.fc2.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 4330 | 52 | 4337 | ���Ã��R�[�h �ʔ� �bKENT RECORD �n�E�X���X | record8.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4331 | 52 | 4338 | CASTLE-RECORDS/TOPページ | castle-records.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4332 | 52 | 4339 | cdya.biz | cdya.biz |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: TimeoutError |
+| 4332 |  | 4339 | cdya.biz | cdya.biz |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: TimeoutError |
 | 4333 | 52 | 4340 | CDソフトケース.com｜CD収納スペースを3分の1に | cdsoftcase.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4334 | 52 | 4341 | COCONUTS DISK | coconutsdisk.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4334 |  | 4341 | COCONUTS DISK | coconutsdisk.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 4335 | 52 | 4342 | dessinee shop | dessineeshop.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4336 | 52 | 4343 | DX RECORDS | dxrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4337 | 52 | 4344 | Ella records | ella-records.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
-| 4338 | 52 | 4345 | estacio-records.com | estacio-records.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_503 |
-| 4339 | 52 | 4346 | fastcutrecords.com | fastcutrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_503 |
+| 4337 |  | 4344 | Ella records | ella-records.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4338 |  | 4345 | estacio-records.com | estacio-records.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_503 |
+| 4339 |  | 4346 | fastcutrecords.com | fastcutrecords.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4340 | 52 | 4347 | FreestyleOnline | freestyleonline.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4341 | 52 | 4348 | greatest hits｜グレイテスト・ヒッツ | greatesthits-rec.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4342 | 52 | 4349 | HARIOTO RECORD STORE | harioto.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4343 | 52 | 4350 | MEGA-MIX（メガミックス） | mega-mix.jp |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 4344 | 52 | 4351 | Merurido | merurido.jp |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 4343 |  | 4350 | MEGA-MIX（メガミックス） | mega-mix.jp |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 4344 |  | 4351 | Merurido | merurido.jp |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 4345 | 52 | 4352 | MORE MUSIC | moremusic.co.jp | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4346 | 52 | 4353 | NEdS Records | neds-records.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 4347 | 52 | 4354 | Parallax Records | parallaxrecords.jp | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
-| 4348 | 52 | 4355 | pigeon-records.jp | pigeon-records.jp |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 4346 |  | 4353 | NEdS Records | neds-records.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 4347 |  | 4354 | Parallax Records | parallaxrecords.jp | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4348 |  | 4355 | pigeon-records.jp | pigeon-records.jp |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 4349 | 52 | 4356 | Q89207896 | losapson.net | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4350 | 52 | 4357 | Record Jungle Site | recojun.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 4350 |  | 4357 | Record Jungle Site | recojun.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 4351 | 52 | 4358 | recordshopzoo.com | recordshopzoo.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4352 | 52 | 4359 | ReggaeRecord.com | reggaerecord.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
-| 4353 | 53 | 4360 | Tower Records Japan Inc. | tower.jp |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4352 |  | 4359 | ReggaeRecord.com | reggaerecord.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4353 |  | 4360 | Tower Records Japan Inc. | tower.jp |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_503 |
 | 4354 | 53 | 4361 | ������Ѓ\�[�N --- SORC CORP. | sorc.co.jp | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4355 | 53 | 4362 | アイテクニック株式会社 | technique.co.jp | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4356 | 53 | 4363 | 三井ショッピングパーク | mitsui-shopping-park.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4357 | 53 | 4364 | 中古CD専門店 C-STATION ： 在庫は大阪北部（北摂）最大級！中古CDの買い取り、販売なら当店におまかせください。 | c-station.jp | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4358 | 53 | 4365 | 【公式】レコード買取ならレコファン｜渋谷・秋葉原で創業45年の高価買取専門店 | recofan.co.jp |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 4358 |  | 4365 | 【公式】レコード買取ならレコファン｜渋谷・秋葉原で創業45年の高価買取専門店 | recofan.co.jp |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 4359 | 53 | 4366 | Melodica Music Stores. | melodicamusicstores.com | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4360 | 53 | 4367 | vinylla.lv | vinylla.lv | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4361 | 53 | 4368 | Club Andalos | clubandalos.com | woocommerce | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_401 |
+| 4361 |  | 4368 | Club Andalos | clubandalos.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 4362 | 53 | 4369 | Muzikumas | muzikumas.lt | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 4363 | 53 | 4370 | VinyloMania | vinylomania.lt | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4364 | 53 | 4371 | Vinilo Studija | vinilas.lt | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 4365 | 53 | 4372 | Vinyloteka | vinyloteka.lt | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 4366 | 53 | 4373 | Discotag | discotag.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4367 | 53 | 4374 | ploksteliuparduotuve.lt | ploksteliuparduotuve.lt |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 4367 |  | 4374 | ploksteliuparduotuve.lt | ploksteliuparduotuve.lt |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 4368 | 53 | 4375 | Le Reservoir | lereservoir.lu | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4369 | 53 | 4376 | Hard Graft Records | hardgraftrecords.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 4370 | 53 | 4377 | Teenage Head Records | teenageheadrecords.com.my | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
@@ -4406,38 +4406,38 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 4373 | 53 | 4380 | Musiclab* Records | musiclab.mx | shopify | SCRAPER_BUILT_TESTED | 9 | 0/2 geldig | private QA en marktgate beoordelen |
 | 4374 | 53 | 4381 | rastapastarecords.com | rastapastarecords.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 4375 | 53 | 4382 | Your one stop gothic, punk rock, crust and metal store. Shipping Worldwide | nuclearwasteunderground.com | bigcommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4376 | 53 | 4383 | casacalypso.mx | casacalypso.mx |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 4376 |  | 4383 | casacalypso.mx | casacalypso.mx |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 4377 | 53 | 4384 | Perro Negro Records | perronegro.rocks | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4378 | 53 | 4385 | Katana Record Shop | katana.md | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4379 | 53 | 4386 | Bobs Vinyl | bobsvinyl.nl | shopify | SCRAPER_BUILT_TESTED | 20 | 1/1 geldig | private QA en marktgate beoordelen |
 | 4380 | 53 | 4387 | Concerto | concerto.nl | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 4381 | 53 | 4388 | Distortion Records | distortion.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4382 | 53 | 4389 | RecordFriend Elpees | recordfriendamsterdam.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
-| 4383 | 53 | 4390 | Record Mania | recordmania.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 4382 |  | 4389 | RecordFriend Elpees | recordfriendamsterdam.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4383 |  | 4390 | Record Mania | recordmania.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 4384 | 53 | 4391 | Velvet Music (Amsterdam) | velvetamsterdam.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4385 | 53 | 4392 | Waxwell Records | waxwell.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4386 | 53 | 4393 | Grey Vinyl Treasures | greyrecords.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4387 | 53 | 4394 | Plato (Apeldoorn, Mansion 24) | mansion24.com | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_429 |
+| 4387 |  | 4394 | Plato (Apeldoorn, Mansion 24) | mansion24.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4388 | 53 | 4395 | Waaghals (Arnhem) | waaghals.com | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4389 | 53 | 4396 | Hip! Handel in Platen | api.chsanime.in |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
-| 4390 | 53 | 4397 | Art  Music | artetmusic.be | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_401 |
+| 4389 |  | 4396 | Hip! Handel in Platen | api.chsanime.in |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 4390 |  | 4397 | Art  Music | artetmusic.be | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_401 |
 | 4391 | 53 | 4398 | Stockenhof Muziek | stockenhofmuziek.nl | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 4392 | 53 | 4399 | De Waterput | waterput.nl | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4392 |  | 4399 | De Waterput | waterput.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 4393 | 53 | 4400 | BMM Games n Vinyl | bmmgames.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4394 | 53 | 4401 | Green Vinyl | green-vinyl.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4395 | 53 | 4402 | Groove Records | grooverecords.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 4395 |  | 4402 | Groove Records | grooverecords.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 4396 | 53 | 4403 | Memories and Music Brielle | memoriesandmusic.nl | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 4397 | 53 | 4404 | Gooisch Vinyl | gooischvinyl.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4398 | 53 | 4405 | Platen Paradijs | platen-paradijs.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4399 | 53 | 4406 | Nieuw Vinyl  More | nieuwvinyl.nl | shopify | SCRAPER_BUILT_TESTED | 19 | 0/2 geldig | private QA en marktgate beoordelen |
 | 4400 | 53 | 4407 | Crazy Horse Recordstore | crazyhorserecordstore.nl | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 4401 | 53 | 4408 | Bennies Fifties / Fifties Store | fiftiesstore.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4401 |  | 4408 | Bennies Fifties / Fifties Store | fiftiesstore.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 4402 | 53 | 4409 | Variaworld | variaworld.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4403 | 53 | 4410 | Vintage Vinyl  Audio | vintagevinylenaudio.nl | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
-| 4404 | 53 | 4411 | Get Back Music | getbackmusic.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 4403 |  | 4410 | Vintage Vinyl  Audio | vintagevinylenaudio.nl | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4404 |  | 4411 | Get Back Music | getbackmusic.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 4405 | 53 | 4412 | Velvet Music (Dordrecht) | velvetdordrecht.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4406 | 53 | 4413 | Artline | cd-artline.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4407 | 53 | 4414 | CD Teek | cdteek.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 4407 |  | 4414 | CD Teek | cdteek.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 4408 | 53 | 4415 | Crash Vinyl  Booze | crashvinyl.nl | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 4409 | 53 | 4416 | Mollema Music World | mollemamusicworld.nl | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 4410 | 53 | 4417 | Vinylparadijs | vinylparadijs.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -4446,7 +4446,7 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 4413 | 53 | 4420 | Free Music High Fidelity | freemusicgouda.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4414 | 53 | 4421 | Rock Maniac Records | rockmaniacrecords.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4415 | 53 | 4422 | Elpee | elpee-groningen.nl | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 4416 | 53 | 4423 | Artistic Recordstore | artistic-recordstore.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
+| 4416 |  | 4423 | Artistic Recordstore | artistic-recordstore.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
 | 4417 | 53 | 4424 | De Platenslager | platenslager.nl | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 4418 | 53 | 4425 | Sounds Haarlem | soundshaarlem.nl | shopify | SCRAPER_BUILT_TESTED | 15 | 2/2 geldig | private QA en marktgate beoordelen |
 | 4419 | 53 | 4426 | VinylFreaks | vinyl-freaks.nl | woocommerce | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
@@ -4454,9 +4454,9 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 4421 | 53 | 4428 | Didi Recordshop | didirecordshop.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4422 | 53 | 4429 | Satisfaction Recordshop | satisfactionrecords.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4423 | 53 | 4430 | RockArt Shop XL | shop.rockart.nl | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4424 | 53 | 4431 | In Front Records | infrontrecords.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
+| 4424 |  | 4431 | In Front Records | infrontrecords.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
 | 4425 | 53 | 4432 | My Way Recordshop | mywayrecordshop.nl | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 4426 | 53 | 4433 | Home of Entertainment | hoeshop.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4426 |  | 4433 | Home of Entertainment | hoeshop.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 4427 | 53 | 4434 | Big Bad Wolf Records | bigbadwolfrecords.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4428 | 53 | 4435 | Boeijenga muziek | boeijengamusic.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 4429 | 53 | 4436 | Discus / Universe Productions | discusmusic.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -4466,29 +4466,29 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 4433 | 53 | 4440 | Velvet Music (Donner) | velvetdonner.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4434 | 53 | 4441 | Demonfuzz Records | demonfuzz.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4435 | 53 | 4442 | CD Hal Ruinen | cdhal.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4436 | 53 | 4443 | Doogan Records | dooganrecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_400 |
+| 4436 |  | 4443 | Doogan Records | dooganrecords.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4437 | 53 | 4444 | Stichting De Langspeelplaat | delangspeelplaat.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4438 | 53 | 4445 | Music Machine | musicmac.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4439 | 53 | 4446 | Vip records | viprecords.nl | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4439 |  | 4446 | Vip records | viprecords.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: RemoteDisconnected |
 | 4440 | 53 | 4447 | Spijk Records | spijk-records.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4441 | 53 | 4448 | Plato (Utrecht) | platomania.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4442 | 53 | 4449 | Reset Records | resetrecords.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4443 | 53 | 4450 | Broese | broese.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
+| 4443 |  | 4450 | Broese | broese.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
 | 4444 | 53 | 4451 | De Plaatboef (Utrecht) | plaatboef.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4445 | 53 | 4452 | Vinyl24 | vinyl24.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4446 | 53 | 4453 | Midway Store | lpmidway.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_401 |
+| 4446 |  | 4453 | Midway Store | lpmidway.nl | woocommerce | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_401 |
 | 4447 | 53 | 4454 | Sounds Record Shop | sounds-venlo.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4448 | 53 | 4455 | De Platenbaas (Boekhandel t Spui) | deplatenbaas.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_404 |
+| 4448 |  | 4455 | De Platenbaas (Boekhandel t Spui) | deplatenbaas.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 4449 | 53 | 4456 | Ray's Boutique | raysboutique.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4450 | 53 | 4457 | Kay´s Odyssey | kayvinyl.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4451 | 53 | 4458 | WWRecords | wwrecords.nl | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4452 | 53 | 4459 | Yuppe Fish | yuppefish.nl | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 4453 | 54 | 4460 | No Dust Records | nodustrecords.com | shopify | SCRAPER_BUILT_TESTED | 20 | 0/2 geldig | private QA en marktgate beoordelen |
 | 4454 | 54 | 4461 | Handelskoning | handelskoning.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4455 | 54 | 4462 | Hekman Muziek | hekmanmuziek.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_400 |
+| 4455 |  | 4462 | Hekman Muziek | hekmanmuziek.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4456 | 54 | 4463 | BasVinyl | basvinyl.nl | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 4457 | 54 | 4464 | Music  More (Wormerveer) | music-more.nl | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4458 | 54 | 4465 | Coco Records | coco-records.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 4458 |  | 4465 | Coco Records | coco-records.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 4459 | 54 | 4466 | The Music Fool | themusicfool.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4460 | 54 | 4467 | De Platenlounge (Voorheen MarmurGo) | marmur.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4461 | 54 | 4468 | Minstrel Music | minstrel.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -4511,14 +4511,14 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 4478 | 54 | 4485 | EnjoyTheMusic | enjoythemusic.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4479 | 54 | 4486 | Evelyn Novacek | cdenlp.nl | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4480 | 54 | 4487 | iorr.nl | iorr.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4481 | 54 | 4488 | lp-2.nl | lp-2.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 4481 |  | 4488 | lp-2.nl | lp-2.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 4482 | 54 | 4489 | No.1 Hotwax Records | no1hotwaxrecords.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4483 | 54 | 4490 | northendhaarlem.nl | northendhaarlem.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4483 |  | 4490 | northendhaarlem.nl | northendhaarlem.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 4484 | 54 | 4491 | Online Webwinkel voor cd's, lp's en dvd's | kroese-online.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4485 | 54 | 4492 | Parkstad Recordshop | parkstadrecordshop.nl | woocommerce | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4486 | 54 | 4493 | Planet of Sound | planetofsound.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4487 | 54 | 4494 | PLATENHUIS 'T OOR | platenhuis-het-oor.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
-| 4488 | 54 | 4495 | retroloes.nl | retroloes.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4487 |  | 4494 | PLATENHUIS 'T OOR | platenhuis-het-oor.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 4488 |  | 4495 | retroloes.nl | retroloes.nl |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 4489 | 54 | 4496 | Riddim Record Store | riddimrecordstore.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4490 | 54 | 4497 | Roots Mail Music Internet Shop | rootsmailmusic.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4491 | 54 | 4498 | sounds.nl | sounds.nl | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
@@ -4527,20 +4527,20 @@ Tellingen betreffen lijstvermeldingen, niet noodzakelijk unieke winkels of uniek
 | 4494 | 54 | 4501 | Vinyl Plaatjes | vinylplaatjes.nl | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 4495 | 54 | 4502 | Southbound Record Shop | southbound.co.nz | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 4496 | 54 | 4503 | Tron Records | tronrecords.nz | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4497 | 54 | 4504 | Just For The Record | justfortherecord.co.nz |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
-| 4498 | 54 | 4505 | Flying Nun Records | flyingnun.co.nz |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
+| 4497 |  | 4504 | Just For The Record | justfortherecord.co.nz |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4498 |  | 4505 | Flying Nun Records | flyingnun.co.nz |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Response size limit |
 | 4499 | 54 | 4506 | Slow Boat Records | slowboatrecords.co.nz | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
-| 4500 | 54 | 4507 | realgroovy.co.nz | realgroovy.co.nz |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
+| 4500 |  | 4507 | realgroovy.co.nz | realgroovy.co.nz |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: Invalid public source |
 | 4501 | 54 | 4508 | Katakomben | katakomben.no | shopify | SCRAPER_BUILT_TESTED | 14 | 0/2 geldig | private QA en marktgate beoordelen |
 | 4502 | 54 | 4509 | Neseblod Records | neseblodrecords.bigcartel.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4503 | 54 | 4510 | Tiger Records | tigernet.no | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
+| 4503 |  | 4510 | Tiger Records | tigernet.no | unknown | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: HTTP_403 |
 | 4504 | 54 | 4511 | Aftermath Music | aftermath-music.com | shopify | SCRAPER_BUILT_TESTED | 7 | 0/2 geldig | private QA en marktgate beoordelen |
 | 4505 | 54 | 4512 | All Good Clean Records | allgoodcleanrecords.com | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 4506 | 54 | 4513 | Backbeat | backbeat-tromso.no | squarespace | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4507 | 54 | 4514 | Retrovinyl | retrovinyl.no | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4508 | 54 | 4515 | Apollon Platebar | apollon.no | woocommerce | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
 | 4509 | 54 | 4516 | Moderne Vintage | modernevintage.no | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
-| 4510 | 54 | 4517 | Bowie Records | bowierecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
+| 4510 |  | 4517 | Bowie Records | bowierecords.com |  | SOURCE_BLOCKED |  | — | toegang gericht hercontroleren: URLError |
 | 4511 | 54 | 4518 | Tercer Ojo Record Store | tercer-ojo.pe | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4512 | 54 | 4519 | ProThrowbacks #1 Sports, Music, and Collectibles and a big Golf Store | prothrowbacks.com | unknown | ROUTE_REVIEW |  | — | catalogusroute beoordelen: no public catalog route passed an adapter contract |
 | 4513 | 54 | 4520 | DrumStore | drumstore.pl | shopify | ADAPTER_TESTED | 0 | — | detailproef en EAN controleren: no confirmed new vinyl on bounded page |
