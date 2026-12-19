@@ -5206,7 +5206,7 @@ Prijs en valuta zijn vergeleken met dezelfde productvariant; EANs zijn checksumg
 | booboorecords.com | 1 | APPROVED | 0 | 11 | 3/3 | ACTIVE (run 50462055489) | ACTIVE (run 50469757809) | run 39155794450 |
 | bordelloaparigi.com | 48 | FROZEN | 3 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
 | bororecords.com | 1 | APPROVED | 0 | 13 | 1/3 | ACTIVE (run 50462055489) | ACTIVE (run 50469757809) | run 39155794450 |
-| bruiserrecordsjax.com | 1 | APPROVED | 0 | 20 | 3/3 | ACTIVE (run 50462055489) | ACTIVE | run 39155794450 |
+| bruiserrecordsjax.com | 1 | APPROVED | 0 | 20 | 3/3 | ACTIVE (run 50462055489) | ACTIVE (run 50469757809) | run 39155794450 |
 | butterbeatsrecordstore.com | 48 | FROZEN | 3 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
 | cameronrecords.com | 17 | APPROVED | 1 | 16 | 3/3 | ACTIVE (run 50462055489) | ACTIVE | run 40828686930 |
 | capsulerecords.co.uk | 67 | REVIEW | 2 | 0 | 0/0 | ACTIVE | REPAIR_REQUIRED | market_eligibility_unknown_review |
