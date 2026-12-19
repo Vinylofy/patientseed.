@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-24T04:57:52.805339+00:00",
   "domain": "soldoutvinylrecords.com",
-  "last_run_id": "50268395503",
-  "observed_at": "2026-12-18T09:44:54.264988+00:00",
-  "records": 14,
-  "ean_records": 14,
+  "last_run_id": "50469757809",
+  "observed_at": "2026-12-19T09:21:06.488573+00:00",
+  "records": 8,
+  "ean_records": 8,
   "reason": null,
-  "updated_at": "2026-12-18T09:45:09+00:00"
+  "updated_at": "2026-12-19T09:21:15+00:00"
 }
