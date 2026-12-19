@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "batch": 66,
+  "batch": 67,
   "shops": {
     "10000hzrecords_com": {
       "fingerprint": "bd851743c2eee03c427913ea2a88bc94dfb0e74b1f11366277a07532ffcd9e33",
@@ -25325,17 +25325,17 @@
     "audiolab_com": {
       "fingerprint": "ade67915a10f06c7d062b4e7ac863a55ccfee4923b94970f05bd7785f1f73315",
       "domain": "audiolab.com",
-      "batch": 66,
-      "repair_attempts": 1,
+      "batch": 67,
+      "repair_attempts": 2,
       "repair_modes": [],
       "admitted": false,
       "status": "REVIEW",
-      "run_id": "50235160881",
-      "updated_at": "2026-12-18T05:49:45.406717+00:00",
+      "run_id": "50450000429",
+      "updated_at": "2026-12-19T05:39:35.495184+00:00",
       "evidence": {
         "domain": "audiolab.com",
         "route": "https://audiolab.com/products.json?limit=20&page=1",
-        "observed_at": "2026-12-18T05:49:45.406675+00:00",
+        "observed_at": "2026-12-19T05:39:35.495150+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -25369,6 +25369,12 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "50235160881"
+        },
+        {
+          "batch": 67,
+          "status": "REVIEW",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "50450000429"
         }
       ]
     },
@@ -26493,19 +26499,19 @@
     "capsulerecords_co_uk": {
       "fingerprint": "799766d63d83a3d7778de10fc2b996e309d0d56c619b97788cf0e0a0d75d9755",
       "domain": "capsulerecords.co.uk",
-      "batch": 66,
-      "repair_attempts": 1,
+      "batch": 67,
+      "repair_attempts": 2,
       "repair_modes": [
         "ean"
       ],
       "admitted": true,
       "status": "REVIEW",
-      "run_id": "50235160881",
-      "updated_at": "2026-12-18T05:49:45.368142+00:00",
+      "run_id": "50450000429",
+      "updated_at": "2026-12-19T05:39:35.457414+00:00",
       "evidence": {
         "domain": "capsulerecords.co.uk",
         "route": "https://capsulerecords.co.uk/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-18T05:49:45.368016+00:00",
+        "observed_at": "2026-12-19T05:39:35.457306+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -26539,6 +26545,12 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "50235160881"
+        },
+        {
+          "batch": 67,
+          "status": "REVIEW",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "50450000429"
         }
       ],
       "admission_evidence": {
@@ -42387,6 +42399,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-18T05:49:45.406744+00:00",
-  "last_run_id": "50235160881"
+  "updated_at": "2026-12-19T05:39:35.495208+00:00",
+  "last_run_id": "50450000429"
 }
