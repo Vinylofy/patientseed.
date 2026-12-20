@@ -1,16 +1,16 @@
 {
-  "status": "ACTIVE",
-  "consecutive_failures": 0,
+  "status": "INCIDENT",
+  "consecutive_failures": 1,
   "repair_attempts": 0,
   "last_known_good": "2026-10-26T05:12:47.079282+00:00",
   "last_good_run_id": "40272946607",
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-26T05:12:47.079285+00:00",
   "domain": "trustyspot.com",
-  "last_run_id": "50469757809",
-  "observed_at": "2026-12-19T09:21:45.270082+00:00",
-  "records": 19,
-  "ean_records": 19,
-  "reason": null,
-  "updated_at": "2026-12-19T09:22:05+00:00"
+  "last_run_id": "50607458630",
+  "observed_at": "2026-12-20T09:31:38.777705+00:00",
+  "records": 0,
+  "ean_records": 0,
+  "reason": "bounded_worker_quality_failed",
+  "updated_at": "2026-12-20T09:31:39+00:00"
 }
