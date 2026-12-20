@@ -1,0 +1,125 @@
+{
+  "fingerprint": "799766d63d83a3d7778de10fc2b996e309d0d56c619b97788cf0e0a0d75d9755",
+  "domain": "capsulerecords.co.uk",
+  "batch": 68,
+  "repair_attempts": 3,
+  "repair_modes": [
+    "ean"
+  ],
+  "admitted": true,
+  "status": "FROZEN",
+  "run_id": "50586476540",
+  "updated_at": "2026-12-20T05:33:02.057057+00:00",
+  "evidence": {
+    "domain": "capsulerecords.co.uk",
+    "route": "https://capsulerecords.co.uk/collections/all/products.json?limit=20&page=1",
+    "observed_at": "2026-12-20T05:33:02.056947+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 39,
+      "status": "APPROVED",
+      "reason": null,
+      "run_id": "44696709935"
+    },
+    {
+      "batch": 66,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "50235160881"
+    },
+    {
+      "batch": 67,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "50450000429"
+    },
+    {
+      "batch": 68,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "50586476540"
+    }
+  ],
+  "admission_evidence": {
+    "domain": "capsulerecords.co.uk",
+    "route": "https://capsulerecords.co.uk/products.json?limit=20&page=1",
+    "observed_at": "2026-11-20T07:41:32.089310+00:00",
+    "requests": [
+      {
+        "url": "https://capsulerecords.co.uk/products.json?limit=20&page=1",
+        "sha256": "2b3541e679b4dd1022459820edefade8a27d600be9c23f6848e45e18817a3bd0"
+      },
+      {
+        "url": "https://capsulerecords.co.uk/products/stone-flower?variant=59126764274045",
+        "sha256": "525bf7400c9f07d23d96773114a43be4b278601aa84855c025e5992fa88bfbb4"
+      },
+      {
+        "url": "https://capsulerecords.co.uk/products/release-date-04-12-26-ii-blue-vinyl?variant=59126589129085",
+        "sha256": "5bf4f677be17fd448b39a2d8dcb6b4327c22b7f819a18c831910e40f482fe84e"
+      },
+      {
+        "url": "https://capsulerecords.co.uk/products/release-date-11-12-26-npr-tiny-desk-concert-scarface-smoke-signal-vinyl?variant=59120330178941",
+        "sha256": "e69609cf9707f3f7b0b3d42d8c67999afba346c9ccdc6c294e16c5b93d24c3be"
+      }
+    ],
+    "listing_records": 3,
+    "detail_checked": 3,
+    "valid_eans": 3,
+    "details": [
+      {
+        "url": "https://capsulerecords.co.uk/products/stone-flower?variant=59126764274045",
+        "price": "32.00",
+        "currency": "GBP",
+        "ean": "08719262046955",
+        "condition": "new"
+      },
+      {
+        "url": "https://capsulerecords.co.uk/products/release-date-04-12-26-ii-blue-vinyl?variant=59126589129085",
+        "price": "34.00",
+        "currency": "GBP",
+        "ean": "00888072827264",
+        "condition": "new"
+      },
+      {
+        "url": "https://capsulerecords.co.uk/products/release-date-11-12-26-npr-tiny-desk-concert-scarface-smoke-signal-vinyl?variant=59120330178941",
+        "price": "26.00",
+        "currency": "GBP",
+        "ean": "00823375436546",
+        "condition": "new"
+      }
+    ],
+    "database_write": false,
+    "price_quality": {
+      "status": "pass",
+      "flags": [],
+      "records_checked": 3,
+      "unique_prices": 3,
+      "shipping_hits": 0,
+      "currencies": [
+        "GBP"
+      ]
+    },
+    "status": "APPROVED"
+  }
+}
