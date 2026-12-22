@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "batch": 69,
+  "batch": 70,
   "shops": {
     "10000hzrecords_com": {
       "fingerprint": "bd851743c2eee03c427913ea2a88bc94dfb0e74b1f11366277a07532ffcd9e33",
@@ -21801,73 +21801,39 @@
     "trustyspot_com": {
       "fingerprint": "0dec47e237e7ad8f253f05417b98a65dd455a6afdd4ff4c8a936a37ccbc4958d",
       "domain": "trustyspot.com",
-      "batch": 14,
-      "repair_attempts": 0,
-      "repair_modes": [],
+      "batch": 70,
+      "repair_attempts": 1,
+      "repair_modes": [
+        "ean"
+      ],
       "admitted": true,
-      "status": "APPROVED",
-      "run_id": "40272946607",
-      "updated_at": "2026-10-26T05:12:47.078989+00:00",
+      "status": "REVIEW",
+      "run_id": "50995400360",
+      "updated_at": "2026-12-22T06:58:34.302558+00:00",
       "evidence": {
         "domain": "trustyspot.com",
-        "route": "https://trustyspot.com/products.json?limit=20&page=1",
-        "observed_at": "2026-10-26T05:12:43.582146+00:00",
-        "requests": [
-          {
-            "url": "https://trustyspot.com/products.json?limit=20&page=1",
-            "sha256": "cefc6f22a7e0bb7816e3ec4ef4e22a8c4ce10acdde2a0f15ea6a658f8be1e86a"
-          },
-          {
-            "url": "https://trustyspot.com/products/all-them-witches-house-of-mirrors-apple-black-wave-vinyl?variant=48569060032756",
-            "sha256": "beafdadcf053330403de334d06ec1be2b7835c6690a46eed7f22afcb7e2e66ff"
-          },
-          {
-            "url": "https://trustyspot.com/products/motorhead-lost-tapes-vol-7-lemmys-50th-birthday-live-in?variant=48008382578932",
-            "sha256": "c556cb1bcb9e42d377ae81cdf5964245d1afa7d027a05fc7f9cfc6b2e3d73e00"
-          },
-          {
-            "url": "https://trustyspot.com/products/orange-goblin-science-not-fiction-clear-vinyl?variant=47881828958452",
-            "sha256": "1534a76e871367fcbfe65a14ea81b054ff9ce6e16c90454c0620cbb6b5d92b69"
-          }
-        ],
-        "listing_records": 19,
-        "detail_checked": 3,
-        "valid_eans": 3,
-        "details": [
-          {
-            "url": "https://trustyspot.com/products/all-them-witches-house-of-mirrors-apple-black-wave-vinyl?variant=48569060032756",
-            "price": "30.99",
-            "currency": "USD",
-            "ean": "04099964236002",
-            "condition": "new"
-          },
-          {
-            "url": "https://trustyspot.com/products/motorhead-lost-tapes-vol-7-lemmys-50th-birthday-live-in?variant=48008382578932",
-            "price": "41.99",
-            "currency": "USD",
-            "ean": "04099964212112",
-            "condition": "new"
-          },
-          {
-            "url": "https://trustyspot.com/products/orange-goblin-science-not-fiction-clear-vinyl?variant=47881828958452",
-            "price": "48.99",
-            "currency": "USD",
-            "ean": "00801056814210",
-            "condition": "new"
-          }
-        ],
+        "route": "https://trustyspot.com/collections/all/products.json?limit=20&page=1",
+        "observed_at": "2026-12-22T06:58:34.302506+00:00",
+        "requests": [],
+        "listing_records": 0,
+        "detail_checked": 0,
+        "valid_eans": 0,
+        "details": [],
         "database_write": false,
-        "price_quality": {
-          "status": "pass",
-          "flags": [],
-          "records_checked": 19,
-          "unique_prices": 14,
-          "shipping_hits": 0,
-          "currencies": [
-            "USD"
-          ]
+        "market_eligibility": {
+          "status": "UNKNOWN_REVIEW",
+          "target_markets": [
+            "NL"
+          ],
+          "origin_country": null,
+          "origin_source": null,
+          "shipping_countries": [],
+          "shipping_source": null,
+          "reason": "origin_country_missing_or_invalid"
         },
-        "status": "APPROVED"
+        "status": "REVIEW",
+        "reason": "market_eligibility_unknown_review",
+        "error_type": "CollectionBlocked"
       },
       "history": [
         {
@@ -21875,6 +21841,12 @@
           "status": "APPROVED",
           "reason": null,
           "run_id": "40272946607"
+        },
+        {
+          "batch": 70,
+          "status": "REVIEW",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "50995400360"
         }
       ],
       "admission_evidence": {
@@ -29978,19 +29950,19 @@
     "goldendiscs_ie": {
       "fingerprint": "a8f5803067dce7dcdb2ea836297a2a242c90d06d9373880d6f86a7767b4a8a25",
       "domain": "goldendiscs.ie",
-      "batch": 69,
-      "repair_attempts": 1,
+      "batch": 70,
+      "repair_attempts": 2,
       "repair_modes": [
         "ean"
       ],
       "admitted": true,
       "status": "REVIEW",
-      "run_id": "50740642836",
-      "updated_at": "2026-12-21T06:09:17.840263+00:00",
+      "run_id": "50995400360",
+      "updated_at": "2026-12-22T06:58:34.252023+00:00",
       "evidence": {
         "domain": "goldendiscs.ie",
         "route": "https://goldendiscs.ie/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-21T06:09:17.840102+00:00",
+        "observed_at": "2026-12-22T06:58:34.251873+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -30024,6 +29996,12 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "50740642836"
+        },
+        {
+          "batch": 70,
+          "status": "REVIEW",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "50995400360"
         }
       ],
       "admission_evidence": {
@@ -42383,6 +42361,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-21T06:09:17.840311+00:00",
-  "last_run_id": "50740642836"
+  "updated_at": "2026-12-22T06:58:34.302598+00:00",
+  "last_run_id": "50995400360"
 }
