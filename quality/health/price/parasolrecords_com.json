@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-22T05:17:05.182326+00:00",
   "domain": "parasolrecords.com",
-  "last_run_id": "50763960232",
-  "observed_at": "2026-12-21T08:53:56.957761+00:00",
-  "records": 6,
+  "last_run_id": "51289902951",
+  "observed_at": "2026-12-23T08:47:51.061852+00:00",
+  "records": 7,
   "ean_records": 0,
   "reason": null,
-  "updated_at": "2026-12-21T08:53:57+00:00"
+  "updated_at": "2026-12-23T08:47:51+00:00"
 }
