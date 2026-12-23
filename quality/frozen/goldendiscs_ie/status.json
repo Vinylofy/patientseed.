@@ -1,0 +1,125 @@
+{
+  "fingerprint": "a8f5803067dce7dcdb2ea836297a2a242c90d06d9373880d6f86a7767b4a8a25",
+  "domain": "goldendiscs.ie",
+  "batch": 71,
+  "repair_attempts": 3,
+  "repair_modes": [
+    "ean"
+  ],
+  "admitted": true,
+  "status": "FROZEN",
+  "run_id": "51265839567",
+  "updated_at": "2026-12-23T06:27:00.798384+00:00",
+  "evidence": {
+    "domain": "goldendiscs.ie",
+    "route": "https://goldendiscs.ie/collections/all/products.json?limit=20&page=1",
+    "observed_at": "2026-12-23T06:27:00.798275+00:00",
+    "requests": [],
+    "listing_records": 0,
+    "detail_checked": 0,
+    "valid_eans": 0,
+    "details": [],
+    "database_write": false,
+    "market_eligibility": {
+      "status": "UNKNOWN_REVIEW",
+      "target_markets": [
+        "NL"
+      ],
+      "origin_country": null,
+      "origin_source": null,
+      "shipping_countries": [],
+      "shipping_source": null,
+      "reason": "origin_country_missing_or_invalid"
+    },
+    "status": "REVIEW",
+    "reason": "market_eligibility_unknown_review",
+    "error_type": "CollectionBlocked"
+  },
+  "history": [
+    {
+      "batch": 41,
+      "status": "APPROVED",
+      "reason": null,
+      "run_id": "44997810130"
+    },
+    {
+      "batch": 69,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "50740642836"
+    },
+    {
+      "batch": 70,
+      "status": "REVIEW",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "50995400360"
+    },
+    {
+      "batch": 71,
+      "status": "FROZEN",
+      "reason": "market_eligibility_unknown_review",
+      "run_id": "51265839567"
+    }
+  ],
+  "admission_evidence": {
+    "domain": "goldendiscs.ie",
+    "route": "https://goldendiscs.ie/products.json?limit=20&page=1",
+    "observed_at": "2026-11-22T07:21:31.062722+00:00",
+    "requests": [
+      {
+        "url": "https://goldendiscs.ie/products.json?limit=20&page=1",
+        "sha256": "402e246b426b43015e118e99ac9a0b0ace8eb15de55759dd8d498358704dda02"
+      },
+      {
+        "url": "https://goldendiscs.ie/products/air-col-lp-moon-safari-rsd-exclu-pre-order-vinyl?variant=55252438679899",
+        "sha256": "a1ccdb5e024ded3c73a0eceea303bbfbb21995f725cd3c28f89eeaf6040898b3"
+      },
+      {
+        "url": "https://goldendiscs.ie/products/stoney-10-year-anniversary-post-malone-vinyl?variant=55229972119899",
+        "sha256": "5b3c314823318f4789959a7e761e62fe8b803b969ba761a67862e15189ce24d1"
+      },
+      {
+        "url": "https://goldendiscs.ie/products/project-hail-mary-daniel-pemberton-vinyl-1?variant=53832229519707",
+        "sha256": "d2a2e7ee9f4d6ae19a0860e7d16b814b94dc3018f6efae3f9c1a8e46d6065c03"
+      }
+    ],
+    "listing_records": 12,
+    "detail_checked": 3,
+    "valid_eans": 3,
+    "details": [
+      {
+        "url": "https://goldendiscs.ie/products/air-col-lp-moon-safari-rsd-exclu-pre-order-vinyl?variant=55252438679899",
+        "price": "30.00",
+        "currency": "EUR",
+        "ean": "05026854565057",
+        "condition": "new"
+      },
+      {
+        "url": "https://goldendiscs.ie/products/stoney-10-year-anniversary-post-malone-vinyl?variant=55229972119899",
+        "price": "42.00",
+        "currency": "EUR",
+        "ean": "00881061349693",
+        "condition": "new"
+      },
+      {
+        "url": "https://goldendiscs.ie/products/project-hail-mary-daniel-pemberton-vinyl-1?variant=53832229519707",
+        "price": "170.00",
+        "currency": "EUR",
+        "ean": "00810155842222",
+        "condition": "new"
+      }
+    ],
+    "database_write": false,
+    "price_quality": {
+      "status": "pass",
+      "flags": [],
+      "records_checked": 12,
+      "unique_prices": 8,
+      "shipping_hits": 0,
+      "currencies": [
+        "EUR"
+      ]
+    },
+    "status": "APPROVED"
+  }
+}
