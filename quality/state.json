@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "batch": 70,
+  "batch": 71,
   "shops": {
     "10000hzrecords_com": {
       "fingerprint": "bd851743c2eee03c427913ea2a88bc94dfb0e74b1f11366277a07532ffcd9e33",
@@ -21801,19 +21801,19 @@
     "trustyspot_com": {
       "fingerprint": "0dec47e237e7ad8f253f05417b98a65dd455a6afdd4ff4c8a936a37ccbc4958d",
       "domain": "trustyspot.com",
-      "batch": 70,
-      "repair_attempts": 1,
+      "batch": 71,
+      "repair_attempts": 2,
       "repair_modes": [
         "ean"
       ],
       "admitted": true,
       "status": "REVIEW",
-      "run_id": "50995400360",
-      "updated_at": "2026-12-22T06:58:34.302558+00:00",
+      "run_id": "51265839567",
+      "updated_at": "2026-12-23T06:27:00.837403+00:00",
       "evidence": {
         "domain": "trustyspot.com",
         "route": "https://trustyspot.com/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-22T06:58:34.302506+00:00",
+        "observed_at": "2026-12-23T06:27:00.837368+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -21847,6 +21847,12 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "50995400360"
+        },
+        {
+          "batch": 71,
+          "status": "REVIEW",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "51265839567"
         }
       ],
       "admission_evidence": {
@@ -29950,19 +29956,19 @@
     "goldendiscs_ie": {
       "fingerprint": "a8f5803067dce7dcdb2ea836297a2a242c90d06d9373880d6f86a7767b4a8a25",
       "domain": "goldendiscs.ie",
-      "batch": 70,
-      "repair_attempts": 2,
+      "batch": 71,
+      "repair_attempts": 3,
       "repair_modes": [
         "ean"
       ],
       "admitted": true,
-      "status": "REVIEW",
-      "run_id": "50995400360",
-      "updated_at": "2026-12-22T06:58:34.252023+00:00",
+      "status": "FROZEN",
+      "run_id": "51265839567",
+      "updated_at": "2026-12-23T06:27:00.798384+00:00",
       "evidence": {
         "domain": "goldendiscs.ie",
         "route": "https://goldendiscs.ie/collections/all/products.json?limit=20&page=1",
-        "observed_at": "2026-12-22T06:58:34.251873+00:00",
+        "observed_at": "2026-12-23T06:27:00.798275+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -30002,6 +30008,12 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "50995400360"
+        },
+        {
+          "batch": 71,
+          "status": "FROZEN",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "51265839567"
         }
       ],
       "admission_evidence": {
@@ -42361,6 +42373,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-22T06:58:34.302598+00:00",
-  "last_run_id": "50995400360"
+  "updated_at": "2026-12-23T06:27:00.837429+00:00",
+  "last_run_id": "51265839567"
 }
