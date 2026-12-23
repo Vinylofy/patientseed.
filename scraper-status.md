@@ -5673,7 +5673,7 @@ Prijs en valuta zijn vergeleken met dezelfde productvariant; EANs zijn checksumg
 | waxmoonrecords.com | 62 | FROZEN | 3 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
 | waxmuseumrecords.com | 63 | FROZEN | 3 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
 | waxtraxrecords.com | 15 | APPROVED | 0 | 11 | 3/3 | ACTIVE (run 51289902951) | ACTIVE (run 51305760909) | run 40455623960 |
-| wearepopstore.com | 10 | APPROVED | 0 | 20 | 3/3 | ACTIVE (run 51289902951) | INCIDENT | run 40239702760 |
+| wearepopstore.com | 10 | APPROVED | 0 | 20 | 3/3 | ACTIVE (run 51289902951) | ACTIVE (run 51305760909) | run 40239702760 |
 | weirdfishrecords.com | 63 | FROZEN | 3 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
 | wickstreetvinyl.com | 63 | FROZEN | 3 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
 | witsendrecords.com | 63 | FROZEN | 3 | 0 | 0/0 | NOT_RUN | NOT_RUN | market_eligibility_unknown_review |
