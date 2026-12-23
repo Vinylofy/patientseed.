@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-19T05:12:29.255743+00:00",
   "domain": "erodingwinds.com",
-  "last_run_id": "51032193588",
-  "observed_at": "2026-12-22T10:19:56.152252+00:00",
-  "records": 5,
-  "ean_records": 5,
+  "last_run_id": "51305760909",
+  "observed_at": "2026-12-23T10:10:36.491330+00:00",
+  "records": 17,
+  "ean_records": 17,
   "reason": null,
-  "updated_at": "2026-12-22T10:20:01+00:00"
+  "updated_at": "2026-12-23T10:10:54+00:00"
 }
