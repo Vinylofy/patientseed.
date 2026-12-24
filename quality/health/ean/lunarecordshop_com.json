@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-21T05:13:57.080764+00:00",
   "domain": "lunarecordshop.com",
-  "last_run_id": "51305760909",
-  "observed_at": "2026-12-23T10:12:18.659234+00:00",
+  "last_run_id": "51565487143",
+  "observed_at": "2026-12-24T10:30:14.905145+00:00",
   "records": 15,
   "ean_records": 11,
   "reason": null,
-  "updated_at": "2026-12-23T10:12:34+00:00"
+  "updated_at": "2026-12-24T10:30:30+00:00"
 }
