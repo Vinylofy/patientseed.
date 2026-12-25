@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-21T05:13:45.930202+00:00",
   "domain": "latchkeyrecords.com",
-  "last_run_id": "51289902951",
-  "observed_at": "2026-12-23T08:47:32.931890+00:00",
-  "records": 10,
+  "last_run_id": "51759205114",
+  "observed_at": "2026-12-25T09:00:46.440950+00:00",
+  "records": 15,
   "ean_records": 0,
   "reason": null,
-  "updated_at": "2026-12-23T08:47:33+00:00"
+  "updated_at": "2026-12-25T09:00:47+00:00"
 }
