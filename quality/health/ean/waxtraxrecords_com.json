@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-27T05:30:43.956542+00:00",
   "domain": "waxtraxrecords.com",
-  "last_run_id": "51565487143",
-  "observed_at": "2026-12-24T10:32:48.562597+00:00",
+  "last_run_id": "51716502402",
+  "observed_at": "2026-12-25T03:28:56.381711+00:00",
   "records": 10,
   "ean_records": 10,
   "reason": null,
-  "updated_at": "2026-12-24T10:32:59+00:00"
+  "updated_at": "2026-12-25T03:29:07+00:00"
 }
