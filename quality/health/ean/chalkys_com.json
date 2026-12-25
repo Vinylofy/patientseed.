@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-11-09T07:05:18.669499+00:00",
   "domain": "chalkys.com",
-  "last_run_id": "51565487143",
-  "observed_at": "2026-12-24T10:27:52.661903+00:00",
+  "last_run_id": "51716502402",
+  "observed_at": "2026-12-25T03:24:00.457331+00:00",
   "records": 7,
   "ean_records": 6,
   "reason": null,
-  "updated_at": "2026-12-24T10:28:00+00:00"
+  "updated_at": "2026-12-25T03:24:08+00:00"
 }
