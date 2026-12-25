@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "batch": 72,
+  "batch": 73,
   "shops": {
     "10000hzrecords_com": {
       "fingerprint": "bd851743c2eee03c427913ea2a88bc94dfb0e74b1f11366277a07532ffcd9e33",
@@ -11572,73 +11572,39 @@
     "queenbvinylcafe_com": {
       "fingerprint": "3f75467aba36b20e143516b52a052ace9f579aeb6e1f576bcd1354fabc957708",
       "domain": "queenbvinylcafe.com",
-      "batch": 27,
+      "batch": 73,
       "repair_attempts": 1,
-      "repair_modes": [],
+      "repair_modes": [
+        "ean"
+      ],
       "admitted": true,
-      "status": "APPROVED",
-      "run_id": "42455433568",
-      "updated_at": "2026-11-08T06:37:18.428873+00:00",
+      "status": "REVIEW",
+      "run_id": "51696612500",
+      "updated_at": "2026-12-25T00:47:53.958444+00:00",
       "evidence": {
         "domain": "queenbvinylcafe.com",
         "route": "https://queenbvinylcafe.com/products.json?limit=20&page=1",
-        "observed_at": "2026-11-08T06:37:15.080521+00:00",
-        "requests": [
-          {
-            "url": "https://queenbvinylcafe.com/products.json?limit=20&page=1",
-            "sha256": "b98683eb3ffb0509c2dcfb6585baa87f9e33f313a7baf854fb38184897ff4291"
-          },
-          {
-            "url": "https://queenbvinylcafe.com/products/qbvc-where-vinyl-is-queen-pint-glass?variant=53721157501109",
-            "sha256": "bc0363d1ad6ce84ca1aa34c1e051e0d6efce495d0816e11fce76f0a3bd0139a6"
-          },
-          {
-            "url": "https://queenbvinylcafe.com/products/vitalic-ok-cowboy-2lp?variant=53715156369589",
-            "sha256": "9efdc353db164b24cf619da00057ed04e7a8970b25b10189271c87f3d2934411"
-          },
-          {
-            "url": "https://queenbvinylcafe.com/products/rush2theunknown-ancient-lp?variant=53715171934389",
-            "sha256": "e82188d0d9f85230f20bd74f6e3b7a6b2e74901b7cb9358eda3ff54d295863fd"
-          }
-        ],
-        "listing_records": 12,
-        "detail_checked": 3,
-        "valid_eans": 3,
-        "details": [
-          {
-            "url": "https://queenbvinylcafe.com/products/qbvc-where-vinyl-is-queen-pint-glass?variant=53721157501109",
-            "price": "17.99",
-            "currency": "USD",
-            "ean": "00448792243074",
-            "condition": "new"
-          },
-          {
-            "url": "https://queenbvinylcafe.com/products/vitalic-ok-cowboy-2lp?variant=53715156369589",
-            "price": "55.98",
-            "currency": "USD",
-            "ean": "03516628520914",
-            "condition": "new"
-          },
-          {
-            "url": "https://queenbvinylcafe.com/products/rush2theunknown-ancient-lp?variant=53715171934389",
-            "price": "19.58",
-            "currency": "USD",
-            "ean": "04070209021447",
-            "condition": "new"
-          }
-        ],
+        "observed_at": "2026-12-25T00:47:53.958318+00:00",
+        "requests": [],
+        "listing_records": 0,
+        "detail_checked": 0,
+        "valid_eans": 0,
+        "details": [],
         "database_write": false,
-        "price_quality": {
-          "status": "pass",
-          "flags": [],
-          "records_checked": 12,
-          "unique_prices": 11,
-          "shipping_hits": 0,
-          "currencies": [
-            "USD"
-          ]
+        "market_eligibility": {
+          "status": "UNKNOWN_REVIEW",
+          "target_markets": [
+            "NL"
+          ],
+          "origin_country": null,
+          "origin_source": null,
+          "shipping_countries": [],
+          "shipping_source": null,
+          "reason": "origin_country_missing_or_invalid"
         },
-        "status": "APPROVED"
+        "status": "REVIEW",
+        "reason": "market_eligibility_unknown_review",
+        "error_type": "CollectionBlocked"
       },
       "history": [
         {
@@ -11652,8 +11618,15 @@
           "status": "APPROVED",
           "reason": null,
           "run_id": "42455433568"
+        },
+        {
+          "batch": 73,
+          "status": "REVIEW",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "51696612500"
         }
       ],
+      "approved_route": "https://queenbvinylcafe.com/products.json?limit=20&page=1",
       "admission_evidence": {
         "domain": "queenbvinylcafe.com",
         "route": "https://queenbvinylcafe.com/products.json?limit=20&page=1",
@@ -11714,8 +11687,7 @@
           ]
         },
         "status": "APPROVED"
-      },
-      "approved_route": "https://queenbvinylcafe.com/products.json?limit=20&page=1"
+      }
     },
     "rebrecordsmd_com": {
       "fingerprint": "47d5584952563d6872835b7ee32891ba3f2c077116d64392e7689c6561775bf6",
@@ -42379,6 +42351,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-24T06:37:37.221134+00:00",
-  "last_run_id": "51528235764"
+  "updated_at": "2026-12-25T00:47:53.958487+00:00",
+  "last_run_id": "51696612500"
 }
