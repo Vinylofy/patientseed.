@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-23T05:15:37.431250+00:00",
   "domain": "producerpluguni.com",
-  "last_run_id": "51565487143",
-  "observed_at": "2026-12-24T10:30:53.052132+00:00",
+  "last_run_id": "51716502402",
+  "observed_at": "2026-12-25T03:27:20.527219+00:00",
   "records": 17,
   "ean_records": 1,
   "reason": null,
-  "updated_at": "2026-12-24T10:31:10+00:00"
+  "updated_at": "2026-12-25T03:27:38+00:00"
 }
