@@ -1,16 +1,16 @@
 {
-  "status": "INCIDENT",
-  "consecutive_failures": 1,
+  "status": "ACTIVE",
+  "consecutive_failures": 0,
   "repair_attempts": 0,
   "last_known_good": "2026-10-25T22:20:24.642829+00:00",
   "last_good_run_id": "40239702760",
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-25T22:20:24.642834+00:00",
   "domain": "wearepopstore.com",
-  "last_run_id": "51565487143",
-  "observed_at": "2026-12-24T10:33:04.513336+00:00",
-  "records": 0,
-  "ean_records": 0,
-  "reason": "bounded_worker_quality_failed",
-  "updated_at": "2026-12-24T10:33:07+00:00"
+  "last_run_id": "51716502402",
+  "observed_at": "2026-12-25T03:29:02.110382+00:00",
+  "records": 20,
+  "ean_records": 20,
+  "reason": null,
+  "updated_at": "2026-12-25T03:29:22+00:00"
 }
