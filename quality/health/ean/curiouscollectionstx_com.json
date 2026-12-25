@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-19T05:11:57.102914+00:00",
   "domain": "curiouscollectionstx.com",
-  "last_run_id": "51565487143",
-  "observed_at": "2026-12-24T10:28:09.054383+00:00",
+  "last_run_id": "51716502402",
+  "observed_at": "2026-12-25T03:24:23.298986+00:00",
   "records": 10,
   "ean_records": 10,
   "reason": null,
-  "updated_at": "2026-12-24T10:28:21+00:00"
+  "updated_at": "2026-12-25T03:24:33+00:00"
 }
