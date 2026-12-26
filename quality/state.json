@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "batch": 73,
+  "batch": 74,
   "shops": {
     "10000hzrecords_com": {
       "fingerprint": "bd851743c2eee03c427913ea2a88bc94dfb0e74b1f11366277a07532ffcd9e33",
@@ -11572,19 +11572,19 @@
     "queenbvinylcafe_com": {
       "fingerprint": "3f75467aba36b20e143516b52a052ace9f579aeb6e1f576bcd1354fabc957708",
       "domain": "queenbvinylcafe.com",
-      "batch": 73,
-      "repair_attempts": 1,
+      "batch": 74,
+      "repair_attempts": 2,
       "repair_modes": [
         "ean"
       ],
       "admitted": true,
       "status": "REVIEW",
-      "run_id": "51696612500",
-      "updated_at": "2026-12-25T00:47:53.958444+00:00",
+      "run_id": "51872985475",
+      "updated_at": "2026-12-26T00:47:09.478933+00:00",
       "evidence": {
         "domain": "queenbvinylcafe.com",
         "route": "https://queenbvinylcafe.com/products.json?limit=20&page=1",
-        "observed_at": "2026-12-25T00:47:53.958318+00:00",
+        "observed_at": "2026-12-26T00:47:09.478781+00:00",
         "requests": [],
         "listing_records": 0,
         "detail_checked": 0,
@@ -11624,6 +11624,12 @@
           "status": "REVIEW",
           "reason": "market_eligibility_unknown_review",
           "run_id": "51696612500"
+        },
+        {
+          "batch": 74,
+          "status": "REVIEW",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "51872985475"
         }
       ],
       "approved_route": "https://queenbvinylcafe.com/products.json?limit=20&page=1",
@@ -42351,6 +42357,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-25T00:47:53.958487+00:00",
-  "last_run_id": "51696612500"
+  "updated_at": "2026-12-26T00:47:09.478992+00:00",
+  "last_run_id": "51872985475"
 }
