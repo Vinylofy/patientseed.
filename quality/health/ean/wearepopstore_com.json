@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-25T22:20:24.642834+00:00",
   "domain": "wearepopstore.com",
-  "last_run_id": "52050202318",
-  "observed_at": "2026-12-27T03:29:29.304482+00:00",
+  "last_run_id": "52216691444",
+  "observed_at": "2026-12-28T03:30:49.123263+00:00",
   "records": 20,
   "ean_records": 20,
   "reason": null,
-  "updated_at": "2026-12-27T03:29:49+00:00"
+  "updated_at": "2026-12-28T03:31:09+00:00"
 }
