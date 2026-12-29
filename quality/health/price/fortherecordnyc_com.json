@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-20T05:11:16.831578+00:00",
   "domain": "fortherecordnyc.com",
-  "last_run_id": "52043826691",
-  "observed_at": "2026-12-27T02:23:41.230627+00:00",
+  "last_run_id": "52434131153",
+  "observed_at": "2026-12-29T02:35:58.470493+00:00",
   "records": 20,
   "ean_records": 0,
   "reason": null,
-  "updated_at": "2026-12-27T02:23:42+00:00"
+  "updated_at": "2026-12-29T02:36:01+00:00"
 }
