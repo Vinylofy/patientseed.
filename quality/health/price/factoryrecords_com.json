@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-20T05:11:04.064116+00:00",
   "domain": "factoryrecords.com",
-  "last_run_id": "52043826691",
-  "observed_at": "2026-12-27T02:23:36.633244+00:00",
-  "records": 14,
+  "last_run_id": "52434131153",
+  "observed_at": "2026-12-29T02:35:45.534292+00:00",
+  "records": 9,
   "ean_records": 0,
   "reason": null,
-  "updated_at": "2026-12-27T02:23:39+00:00"
+  "updated_at": "2026-12-29T02:35:46+00:00"
 }
