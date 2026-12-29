@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-11-19T07:50:17.183858+00:00",
   "domain": "vinyljunkies.net",
-  "last_run_id": "52216691444",
-  "observed_at": "2026-12-28T03:30:20.481486+00:00",
-  "records": 8,
-  "ean_records": 8,
+  "last_run_id": "52441376375",
+  "observed_at": "2026-12-29T03:35:14.400380+00:00",
+  "records": 19,
+  "ean_records": 17,
   "reason": null,
-  "updated_at": "2026-12-28T03:30:29+00:00"
+  "updated_at": "2026-12-29T03:35:34+00:00"
 }
