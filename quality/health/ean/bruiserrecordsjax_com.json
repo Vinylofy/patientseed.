@@ -6,10 +6,10 @@
   "last_good_run_id": "39155794450",
   "last_evidence": "bounded_quality_gate",
   "domain": "bruiserrecordsjax.com",
-  "last_run_id": "52441376375",
-  "observed_at": "2026-12-29T03:30:18.782366+00:00",
-  "records": 19,
-  "ean_records": 17,
+  "last_run_id": "52670575495",
+  "observed_at": "2026-12-30T03:24:13.680464+00:00",
+  "records": 18,
+  "ean_records": 16,
   "reason": null,
-  "updated_at": "2026-12-29T03:30:38+00:00"
+  "updated_at": "2026-12-30T03:24:32+00:00"
 }
