@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "batch": 75,
+  "batch": 76,
   "shops": {
     "10000hzrecords_com": {
       "fingerprint": "bd851743c2eee03c427913ea2a88bc94dfb0e74b1f11366277a07532ffcd9e33",
@@ -14910,73 +14910,39 @@
     "soldoutvinylrecords_com": {
       "fingerprint": "a0ead5b65abbfeacedd55f62a116050eab3a7f66c173aee3406bfd0f7cdc3f89",
       "domain": "soldoutvinylrecords.com",
-      "batch": 7,
-      "repair_attempts": 0,
-      "repair_modes": [],
+      "batch": 76,
+      "repair_attempts": 1,
+      "repair_modes": [
+        "ean"
+      ],
       "admitted": true,
-      "status": "APPROVED",
-      "run_id": "40064351096",
-      "updated_at": "2026-10-24T04:57:52.804989+00:00",
+      "status": "REVIEW",
+      "run_id": "52649014867",
+      "updated_at": "2026-12-30T00:48:44.722584+00:00",
       "evidence": {
         "domain": "soldoutvinylrecords.com",
-        "route": "https://soldoutvinylrecords.com/products.json?limit=20&page=1",
-        "observed_at": "2026-10-24T04:57:49.492129+00:00",
-        "requests": [
-          {
-            "url": "https://soldoutvinylrecords.com/products.json?limit=20&page=1",
-            "sha256": "c79e9ff2d1afb4a05662d6cf257fff8574d54e1b7db5aea6bbe8fa0bc787e98b"
-          },
-          {
-            "url": "https://soldoutvinylrecords.com/products/creedence-clearwater-revival-cosmo-s-factory-mint-m-rock-lp-album-re-red?variant=49823289049384",
-            "sha256": "08b678d9547c32b5b84492c15e4e65371688d4eb8e66d53c1efd988f60a1f6c5"
-          },
-          {
-            "url": "https://soldoutvinylrecords.com/products/louis-armstrong-louis-wishes-you-a-cool-yule-mint-m-jazz-lp-comp-ltd-gre?variant=67962173030696",
-            "sha256": "d242cadeef32362c339dd1c957c0fb50075e717608f5cec3d708b13fbaf019a0"
-          },
-          {
-            "url": "https://soldoutvinylrecords.com/products/chet-baker-quartet-chet-baker-quartet-mint-m-jazz-lp-album-mono-ltd-re-rm-180?variant=67962170671400",
-            "sha256": "428af9f07549a210cbb6f43ceb5b063601751b95609298fc9a526a2a9d63e2ed"
-          }
-        ],
-        "listing_records": 6,
-        "detail_checked": 3,
-        "valid_eans": 3,
-        "details": [
-          {
-            "url": "https://soldoutvinylrecords.com/products/creedence-clearwater-revival-cosmo-s-factory-mint-m-rock-lp-album-re-red?variant=49823289049384",
-            "price": "25.98",
-            "currency": "USD",
-            "ean": "00888072643703",
-            "condition": "new"
-          },
-          {
-            "url": "https://soldoutvinylrecords.com/products/louis-armstrong-louis-wishes-you-a-cool-yule-mint-m-jazz-lp-comp-ltd-gre?variant=67962173030696",
-            "price": "42.98",
-            "currency": "USD",
-            "ean": "00602455735706",
-            "condition": "new"
-          },
-          {
-            "url": "https://soldoutvinylrecords.com/products/chet-baker-quartet-chet-baker-quartet-mint-m-jazz-lp-album-mono-ltd-re-rm-180?variant=67962170671400",
-            "price": "32.98",
-            "currency": "USD",
-            "ean": "00602465347180",
-            "condition": "new"
-          }
-        ],
+        "route": "https://soldoutvinylrecords.com/collections/all/products.json?limit=20&page=1",
+        "observed_at": "2026-12-30T00:48:44.722404+00:00",
+        "requests": [],
+        "listing_records": 0,
+        "detail_checked": 0,
+        "valid_eans": 0,
+        "details": [],
         "database_write": false,
-        "price_quality": {
-          "status": "pass",
-          "flags": [],
-          "records_checked": 6,
-          "unique_prices": 5,
-          "shipping_hits": 0,
-          "currencies": [
-            "USD"
-          ]
+        "market_eligibility": {
+          "status": "UNKNOWN_REVIEW",
+          "target_markets": [
+            "NL"
+          ],
+          "origin_country": null,
+          "origin_source": null,
+          "shipping_countries": [],
+          "shipping_source": null,
+          "reason": "origin_country_missing_or_invalid"
         },
-        "status": "APPROVED"
+        "status": "REVIEW",
+        "reason": "market_eligibility_unknown_review",
+        "error_type": "CollectionBlocked"
       },
       "history": [
         {
@@ -14984,6 +14950,12 @@
           "status": "APPROVED",
           "reason": null,
           "run_id": "40064351096"
+        },
+        {
+          "batch": 76,
+          "status": "REVIEW",
+          "reason": "market_eligibility_unknown_review",
+          "run_id": "52649014867"
         }
       ],
       "admission_evidence": {
@@ -42363,6 +42335,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-27T00:49:12.988099+00:00",
-  "last_run_id": "52033837009"
+  "updated_at": "2026-12-30T00:48:44.722652+00:00",
+  "last_run_id": "52649014867"
 }
