@@ -1,4 +1,4 @@
-"""Render and send the twice-daily scraper status email."""
+"""Render and send the daily scraper status email."""
 from __future__ import annotations
 
 import argparse
@@ -50,7 +50,7 @@ def render(status: Path, lifecycle: Path, health: Path, runs: Path) -> str:
     for run in run_data.get("workflow_runs", [])[:10]:
         recent.append(f"- {run.get('name', 'workflow')}: {run.get('status')}/{run.get('conclusion') or '—'}")
     lines = [
-        "Vinylofy scraper status",
+        "Vinylofy scraper daily status",
         f"Rapporttijd: {now:%Y-%m-%d %H:%M} Europe/Amsterdam",
         "",
         "CENTRALE QUEUE",
@@ -100,7 +100,7 @@ def main() -> int:
     args = parser.parse_args()
     body = render(args.status, args.lifecycle, args.health, args.runs)
     now = datetime.now(ZoneInfo("Europe/Amsterdam"))
-    send(body, subject=f"Vinylofy scraper update — {now:%Y-%m-%d %H:%M}")
+    send(body, subject=f"Vinylofy scraper daily digest — {now:%Y-%m-%d}")
     print("Status email sent")
     return 0
 

@@ -1,7 +1,7 @@
 name: REPORT | Daily scraper status email
 
 on:
-  # Hourly trigger plus a local-time gate keeps 07:00/19:00 correct through DST.
+  # Hourly trigger plus a local-time gate keeps one 07:00 mail correct through DST.
   schedule:
     - cron: "0 * * * *"
   workflow_dispatch:
@@ -19,11 +19,11 @@ jobs:
         id: window
         run: |
           hour="$(TZ=Europe/Amsterdam date +%H)"
-          if [[ "$hour" == "07" || "$hour" == "19" ]]; then
+          if [[ "$hour" == "07" ]]; then
             echo "send=true" >> "$GITHUB_OUTPUT"
           else
             echo "send=false" >> "$GITHUB_OUTPUT"
-            echo "Outside the 07:00/19:00 Europe/Amsterdam window ($hour:00)."
+          echo "Outside the 07:00 Europe/Amsterdam window ($hour:00)."
           fi
       - name: Load recent Actions
         if: steps.window.outputs.send == 'true'
