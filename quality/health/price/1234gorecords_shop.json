@@ -6,10 +6,10 @@
   "last_good_run_id": "39155794450",
   "last_evidence": "bounded_quality_gate",
   "domain": "1234gorecords.shop",
-  "last_run_id": "52434131153",
-  "observed_at": "2026-12-29T02:35:00.857906+00:00",
-  "records": 11,
+  "last_run_id": "52885816885",
+  "observed_at": "2026-12-31T02:23:09.353665+00:00",
+  "records": 18,
   "ean_records": 0,
   "reason": null,
-  "updated_at": "2026-12-29T02:35:03+00:00"
+  "updated_at": "2026-12-31T02:23:10+00:00"
 }
