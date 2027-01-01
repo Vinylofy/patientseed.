@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-26T05:12:36.926279+00:00",
   "domain": "toadhallonline.com",
-  "last_run_id": "52885816885",
-  "observed_at": "2026-12-31T02:26:07.709399+00:00",
-  "records": 6,
+  "last_run_id": "53075375497",
+  "observed_at": "2027-01-01T02:26:30.415024+00:00",
+  "records": 13,
   "ean_records": 0,
   "reason": null,
-  "updated_at": "2026-12-31T02:26:08+00:00"
+  "updated_at": "2027-01-01T02:26:32+00:00"
 }
