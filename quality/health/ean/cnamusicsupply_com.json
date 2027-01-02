@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-10-19T05:11:38.705952+00:00",
   "domain": "cnamusicsupply.com",
-  "last_run_id": "53081966329",
-  "observed_at": "2027-01-01T03:26:10.728565+00:00",
+  "last_run_id": "53284611333",
+  "observed_at": "2027-01-02T10:28:28.138588+00:00",
   "records": 10,
   "ean_records": 10,
   "reason": null,
-  "updated_at": "2027-01-01T03:26:21+00:00"
+  "updated_at": "2027-01-02T10:28:38+00:00"
 }
