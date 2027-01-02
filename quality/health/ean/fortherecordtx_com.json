@@ -7,10 +7,10 @@
   "last_evidence": "bounded_quality_gate",
   "last_quality_check_at": "2026-11-22T07:21:17.064962+00:00",
   "domain": "fortherecordtx.com",
-  "last_run_id": "53081966329",
-  "observed_at": "2027-01-01T03:27:28.056020+00:00",
+  "last_run_id": "53284611333",
+  "observed_at": "2027-01-02T10:29:43.197365+00:00",
   "records": 16,
   "ean_records": 12,
   "reason": null,
-  "updated_at": "2027-01-01T03:27:44+00:00"
+  "updated_at": "2027-01-02T10:29:59+00:00"
 }
